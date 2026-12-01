@@ -1,156 +1,156 @@
 {
-  "updated_at": "2026-11-30T05:08:48.247Z",
+  "updated_at": "2026-12-01T05:08:51.496Z",
   "sources": {
     "fc": {
       "key": "fc",
       "name": "FantasyCalc",
       "status": "success",
-      "last_attempt_at": "2026-11-30T05:06:18.920Z",
-      "last_success_at": "2026-11-30T05:06:18.920Z",
+      "last_attempt_at": "2026-12-01T05:06:21.454Z",
+      "last_success_at": "2026-12-01T05:06:21.454Z",
       "last_error": ""
     },
     "dp": {
       "key": "dp",
       "name": "DynastyProcess",
       "status": "success",
-      "last_attempt_at": "2026-11-30T05:06:18.977Z",
-      "last_success_at": "2026-11-30T05:06:18.977Z",
+      "last_attempt_at": "2026-12-01T05:06:21.515Z",
+      "last_success_at": "2026-12-01T05:06:21.515Z",
       "last_error": ""
     },
     "ktc": {
       "key": "ktc",
       "name": "KeepTradeCut",
       "status": "success",
-      "last_attempt_at": "2026-11-30T05:06:46.521Z",
-      "last_success_at": "2026-11-30T05:06:46.521Z",
+      "last_attempt_at": "2026-12-01T05:06:50.238Z",
+      "last_success_at": "2026-12-01T05:06:50.238Z",
       "last_error": ""
     },
     "fn": {
       "key": "fn",
       "name": "FantasyNavigator",
       "status": "success",
-      "last_attempt_at": "2026-11-30T05:06:47.885Z",
-      "last_success_at": "2026-11-30T05:06:47.885Z",
+      "last_attempt_at": "2026-12-01T05:06:51.607Z",
+      "last_success_at": "2026-12-01T05:06:51.607Z",
       "last_error": ""
     },
     "idp": {
       "key": "idp",
       "name": "IDynastyP",
       "status": "success",
-      "last_attempt_at": "2026-11-30T05:07:41.634Z",
-      "last_success_at": "2026-11-30T05:07:41.634Z",
+      "last_attempt_at": "2026-12-01T05:07:46.175Z",
+      "last_success_at": "2026-12-01T05:07:46.175Z",
       "last_error": ""
     },
     "idpshow": {
       "key": "idpshow",
       "name": "The IDP Show",
       "status": "success",
-      "last_attempt_at": "2026-11-30T05:07:46.206Z",
-      "last_success_at": "2026-11-30T05:07:46.206Z",
+      "last_attempt_at": "2026-12-01T05:07:49.385Z",
+      "last_success_at": "2026-12-01T05:07:49.385Z",
       "last_error": ""
     },
     "sp": {
       "key": "sp",
       "name": "StickyPicky",
       "status": "success",
-      "last_attempt_at": "2026-11-30T05:07:46.407Z",
-      "last_success_at": "2026-11-30T05:07:46.407Z",
+      "last_attempt_at": "2026-12-01T05:07:49.633Z",
+      "last_success_at": "2026-12-01T05:07:49.633Z",
       "last_error": ""
     },
     "proj": {
       "key": "proj",
       "name": "Projections",
       "status": "success",
-      "last_attempt_at": "2026-11-30T05:07:46.628Z",
-      "last_success_at": "2026-11-30T05:07:46.628Z",
+      "last_attempt_at": "2026-12-01T05:07:49.895Z",
+      "last_success_at": "2026-12-01T05:07:49.895Z",
       "last_error": ""
     },
     "sleeper_proj": {
       "key": "sleeper_proj",
       "name": "Sleeper Projections",
       "status": "success",
-      "last_attempt_at": "2026-11-30T05:07:47.547Z",
-      "last_success_at": "2026-11-30T05:07:47.547Z",
+      "last_attempt_at": "2026-12-01T05:07:50.659Z",
+      "last_success_at": "2026-12-01T05:07:50.659Z",
       "last_error": ""
     },
     "fantasysharks_proj": {
       "key": "fantasysharks_proj",
       "name": "FantasySharks Projections",
       "status": "success",
-      "last_attempt_at": "2026-11-30T05:08:05.407Z",
-      "last_success_at": "2026-11-30T05:08:05.407Z",
+      "last_attempt_at": "2026-12-01T05:08:08.121Z",
+      "last_success_at": "2026-12-01T05:08:08.121Z",
       "last_error": ""
     },
     "draftsharks_proj": {
       "key": "draftsharks_proj",
       "name": "DraftSharks Projections",
       "status": "success",
-      "last_attempt_at": "2026-11-30T05:08:05.955Z",
-      "last_success_at": "2026-11-30T05:08:05.955Z",
+      "last_attempt_at": "2026-12-01T05:08:08.682Z",
+      "last_success_at": "2026-12-01T05:08:08.682Z",
       "last_error": ""
     },
     "espn_proj": {
       "key": "espn_proj",
       "name": "ESPN Projections",
       "status": "success",
-      "last_attempt_at": "2026-11-30T05:08:09.954Z",
-      "last_success_at": "2026-11-30T05:08:09.954Z",
+      "last_attempt_at": "2026-12-01T05:08:13.113Z",
+      "last_success_at": "2026-12-01T05:08:13.113Z",
       "last_error": ""
     },
     "cbs_proj": {
       "key": "cbs_proj",
       "name": "CBS Projections",
       "status": "success",
-      "last_attempt_at": "2026-11-30T05:08:32.790Z",
-      "last_success_at": "2026-11-30T05:08:32.790Z",
+      "last_attempt_at": "2026-12-01T05:08:38.673Z",
+      "last_success_at": "2026-12-01T05:08:38.673Z",
       "last_error": ""
     },
     "arsenal_proj": {
       "key": "arsenal_proj",
       "name": "Average of All Projections",
       "status": "success",
-      "last_attempt_at": "2026-11-30T05:08:48.247Z",
-      "last_success_at": "2026-11-30T05:08:48.247Z",
+      "last_attempt_at": "2026-12-01T05:08:51.496Z",
+      "last_success_at": "2026-12-01T05:08:51.496Z",
       "last_error": ""
     },
     "fp": {
       "key": "fp",
       "name": "FantasyPros",
       "status": "success",
-      "last_attempt_at": "2026-11-30T05:06:49.038Z",
-      "last_success_at": "2026-11-30T05:06:49.038Z",
+      "last_attempt_at": "2026-12-01T05:06:51.819Z",
+      "last_success_at": "2026-12-01T05:06:51.819Z",
       "last_error": ""
     },
     "fantasypros_proj": {
       "key": "fantasypros_proj",
       "name": "FantasyPros Projections",
       "status": "success",
-      "last_attempt_at": "2026-11-30T05:08:06.150Z",
-      "last_success_at": "2026-11-30T05:08:06.150Z",
+      "last_attempt_at": "2026-12-01T05:08:08.982Z",
+      "last_success_at": "2026-12-01T05:08:08.982Z",
       "last_error": ""
     },
     "fantasypros_ecr": {
       "key": "fantasypros_ecr",
       "name": "FantasyPros ECR Rank Score",
       "status": "success",
-      "last_attempt_at": "2026-11-30T05:07:38.405Z",
-      "last_success_at": "2026-11-30T05:07:38.405Z",
+      "last_attempt_at": "2026-12-01T05:07:41.279Z",
+      "last_success_at": "2026-12-01T05:07:41.279Z",
       "last_error": ""
     },
     "projection_anchor": {
       "key": "projection_anchor",
       "name": "Projection Model Input Anchor",
       "status": "success",
-      "last_attempt_at": "2026-11-30T05:08:33.278Z",
-      "last_success_at": "2026-11-30T05:08:33.278Z",
+      "last_attempt_at": "2026-12-01T05:08:39.253Z",
+      "last_success_at": "2026-12-01T05:08:39.253Z",
       "last_error": ""
     },
     "arsenal_model_proj": {
       "key": "arsenal_model_proj",
       "name": "The Fantasy Arsenal Projections",
       "status": "success",
-      "last_attempt_at": "2026-11-30T05:08:46.623Z",
-      "last_success_at": "2026-11-30T05:08:46.623Z",
+      "last_attempt_at": "2026-12-01T05:08:49.352Z",
+      "last_success_at": "2026-12-01T05:08:49.352Z",
       "last_error": ""
     }
   }

@@ -1,6 +1,6 @@
 {
   "source": "The Fantasy Arsenal forward challenger evaluator",
-  "generated_at": "2026-11-30T05:10:01.816Z",
+  "generated_at": "2026-12-01T05:10:22.665Z",
   "challenger": "manual-stat-trend-v1",
   "season": 2026,
   "definition_sha256": "62ea9cf0946c8b557dc157ad6a34fa1d2fae7d6952b4793993d7f722c6c90b3c",
@@ -11,17 +11,34 @@
     "manual_stat_trend",
     "combined_adaptation_manual"
   ],
-  "completed_forward_test_weeks": [],
-  "completed_forward_test_week_count": 0,
+  "completed_forward_test_weeks": [
+    12
+  ],
+  "completed_forward_test_week_count": 1,
   "required_forward_test_weeks": 4,
   "required_forward_player_games": 600,
-  "remaining_forward_test_weeks": 4,
-  "paired_games": 0,
-  "total_available_paired_games": 1237,
+  "remaining_forward_test_weeks": 3,
+  "paired_games": 196,
+  "total_available_paired_games": 1433,
   "metrics_by_arm": {
-    "incumbent": null,
-    "manual_stat_trend": null,
-    "combined_adaptation_manual": null
+    "incumbent": {
+      "sample": 196,
+      "mae": 7.1692,
+      "rmse": 9.4136,
+      "bias": 0.4622
+    },
+    "manual_stat_trend": {
+      "sample": 196,
+      "mae": 6.493,
+      "rmse": 8.7406,
+      "bias": -0.6664
+    },
+    "combined_adaptation_manual": {
+      "sample": 196,
+      "mae": 6.4008,
+      "rmse": 8.5409,
+      "bias": -0.8584
+    }
   },
   "retrospective_evidence": {
     "evidence_class": "recovered_retrospective",
@@ -59,29 +76,104 @@
   },
   "by_position": {
     "QB": {
-      "incumbent": null,
-      "manual_stat_trend": null,
-      "combined_adaptation_manual": null
+      "incumbent": {
+        "sample": 25,
+        "mae": 8.0284,
+        "rmse": 9.874,
+        "bias": 2.7971
+      },
+      "manual_stat_trend": {
+        "sample": 25,
+        "mae": 6.8056,
+        "rmse": 8.6345,
+        "bias": 1.9592
+      },
+      "combined_adaptation_manual": {
+        "sample": 25,
+        "mae": 6.6788,
+        "rmse": 8.1068,
+        "bias": 1.1968
+      }
     },
     "RB": {
-      "incumbent": null,
-      "manual_stat_trend": null,
-      "combined_adaptation_manual": null
+      "incumbent": {
+        "sample": 48,
+        "mae": 9.6371,
+        "rmse": 12.981,
+        "bias": -3.3663
+      },
+      "manual_stat_trend": {
+        "sample": 48,
+        "mae": 8.717,
+        "rmse": 12.2432,
+        "bias": -4.6665
+      },
+      "combined_adaptation_manual": {
+        "sample": 48,
+        "mae": 8.4065,
+        "rmse": 11.8495,
+        "bias": -5.0534
+      }
     },
     "WR": {
-      "incumbent": null,
-      "manual_stat_trend": null,
-      "combined_adaptation_manual": null
+      "incumbent": {
+        "sample": 70,
+        "mae": 6.8854,
+        "rmse": 8.4626,
+        "bias": 1.6232
+      },
+      "manual_stat_trend": {
+        "sample": 70,
+        "mae": 6.3362,
+        "rmse": 7.8795,
+        "bias": 0.2416
+      },
+      "combined_adaptation_manual": {
+        "sample": 70,
+        "mae": 6.3362,
+        "rmse": 7.8795,
+        "bias": 0.2416
+      }
     },
     "TE": {
-      "incumbent": null,
-      "manual_stat_trend": null,
-      "combined_adaptation_manual": null
+      "incumbent": {
+        "sample": 31,
+        "mae": 5.8045,
+        "rmse": 6.7394,
+        "bias": 2.4567
+      },
+      "manual_stat_trend": {
+        "sample": 31,
+        "mae": 5.1798,
+        "rmse": 6.0824,
+        "bias": 1.13
+      },
+      "combined_adaptation_manual": {
+        "sample": 31,
+        "mae": 5.1798,
+        "rmse": 6.0824,
+        "bias": 1.13
+      }
     },
     "K": {
-      "incumbent": null,
-      "manual_stat_trend": null,
-      "combined_adaptation_manual": null
+      "incumbent": {
+        "sample": 22,
+        "mae": 3.6347,
+        "rmse": 4.3802,
+        "bias": -0.3425
+      },
+      "manual_stat_trend": {
+        "sample": 22,
+        "mae": 3.6347,
+        "rmse": 4.3802,
+        "bias": -0.3425
+      },
+      "combined_adaptation_manual": {
+        "sample": 22,
+        "mae": 3.6347,
+        "rmse": 4.3802,
+        "bias": -0.3425
+      }
     }
   },
   "role_redistribution_evidence": {
@@ -99,13 +191,18 @@
   },
   "arm_decisions": {
     "manual_stat_trend": {
-      "metrics": null,
+      "metrics": {
+        "sample": 196,
+        "mae": 6.493,
+        "rmse": 8.7406,
+        "bias": -0.6664
+      },
       "comparison_arm": "incumbent",
-      "mae_improvement": null,
-      "mae_improvement_rate": 0,
-      "rmse_change": null,
-      "rmse_change_rate": 0,
-      "bias_absolute_change": 0,
+      "mae_improvement": 0.6762,
+      "mae_improvement_rate": 0.0943,
+      "rmse_change": -0.673,
+      "rmse_change_rate": -0.0715,
+      "bias_absolute_change": 0.2042,
       "position_regressions": [],
       "affected_metrics": null,
       "affected_mae_change_rate": 0,
@@ -115,13 +212,18 @@
       "recommendation": "keep_incumbent"
     },
     "combined_adaptation_manual": {
-      "metrics": null,
+      "metrics": {
+        "sample": 196,
+        "mae": 6.4008,
+        "rmse": 8.5409,
+        "bias": -0.8584
+      },
       "comparison_arm": "incumbent",
-      "mae_improvement": null,
-      "mae_improvement_rate": 0,
-      "rmse_change": null,
-      "rmse_change_rate": 0,
-      "bias_absolute_change": 0,
+      "mae_improvement": 0.7684,
+      "mae_improvement_rate": 0.1072,
+      "rmse_change": -0.8727,
+      "rmse_change_rate": -0.0927,
+      "bias_absolute_change": 0.3962,
       "position_regressions": [],
       "affected_metrics": null,
       "affected_mae_change_rate": 0,
@@ -145,5 +247,5 @@
     "minimum_role_absence_events": 8,
     "minimum_role_affected_player_games": 30
   },
-  "note": "0/4 fully final completed weeks captured; 4 remaining."
+  "note": "1/4 fully final completed weeks captured; 3 remaining."
 }
