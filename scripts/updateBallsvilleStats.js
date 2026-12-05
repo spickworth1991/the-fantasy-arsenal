@@ -612,6 +612,7 @@ fs.writeFileSync(
     generatedAt: output.generatedAt,
     source: path.basename(outputFile),
     leagueIds: [...includedLeagueIds].map(String).sort(),
+    managerUsernames: [...new Set(teamRows.map((row) => clean(row.owner?.username || row.owner?.name).toLowerCase()).filter(Boolean))].sort(),
   })}\n`,
 );
 console.log(

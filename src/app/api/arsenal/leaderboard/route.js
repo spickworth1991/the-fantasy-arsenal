@@ -153,14 +153,17 @@ const refreshVerifiedRecord = async (db, account, season, ballsvilleLeagueIds = 
     .run();
 };
 
-const ballsvilleLeagueIdsFor = async (request, season) => {
+const ballsvilleDirectoryFor = async (request, season) => {
   try {
     const response = await fetch(new URL(`/data/ballsville-leagues-${season}.json`, request.url), { cache: "no-store" });
-    if (!response.ok) return new Set();
+    if (!response.ok) return { leagueIds: new Set(), managerUsernames: new Set() };
     const payload = await response.json();
-    return new Set((payload.leagueIds || []).map(String));
+    return {
+      leagueIds: new Set((payload.leagueIds || []).map(String)),
+      managerUsernames: new Set((payload.managerUsernames || []).map((value) => String(value).trim().toLowerCase())),
+    };
   } catch {
-    return new Set();
+    return { leagueIds: new Set(), managerUsernames: new Set() };
   }
 };
 
@@ -183,7 +186,8 @@ export async function GET(request) {
     const db = arsenalDb();
     await ensureArsenalSchema(db);
     const season = await nflSeason();
-    const ballsvilleLeagueIds = await ballsvilleLeagueIdsFor(request, season);
+    const ballsvilleDirectory = await ballsvilleDirectoryFor(request, season);
+    const ballsvilleLeagueIds = ballsvilleDirectory.leagueIds;
     const initial = await leaderboardRows(db, season);
     const weeklyRefresh =
       new URL(request.url).searchParams.get("refresh") === "weekly";
@@ -241,7 +245,10 @@ export async function GET(request) {
       ballsvilleLeagueCount: ballsvilleLeagueIds.size,
       accounts:(rows?.results || []).map((row) => {
         const profile = publicProfile(row);
-        return profile;
+        return {
+          ...profile,
+          ballsvilleMember: ballsvilleDirectory.managerUsernames.has(String(profile?.sleeperUsername || "").trim().toLowerCase()),
+        };
       }),
     });
   } catch (error) {
@@ -256,8 +263,8 @@ export async function POST(request) {
     const account = await authenticateArsenal(request, db);
     if (!account) return new NextResponse("Sign in to refresh your verified record.", { status:401 });
     const season = await nflSeason();
-    const ballsvilleLeagueIds = await ballsvilleLeagueIdsFor(request, season);
-    await refreshVerifiedRecord(db, account, season, ballsvilleLeagueIds);
+    const ballsvilleDirectory = await ballsvilleDirectoryFor(request, season);
+    await refreshVerifiedRecord(db, account, season, ballsvilleDirectory.leagueIds);
     const updated=await db.prepare(`SELECT * FROM arsenal_accounts WHERE account_id=?`).bind(account.account_id).first();
     return NextResponse.json({ok:true,account:publicAccount(updated)});
   } catch (error) {
