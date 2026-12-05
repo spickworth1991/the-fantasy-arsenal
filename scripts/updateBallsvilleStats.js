@@ -4,10 +4,21 @@ import { fileURLToPath } from "url";
 import { createHash } from "crypto";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
-const season = Number(
-  process.argv.find((arg) => /^--season=/.test(arg))?.split("=")[1] ||
-    new Date().getFullYear(),
-);
+const requestedSeason = Number(process.argv.find((arg) => /^--season=/.test(arg))?.split("=")[1]);
+const resolveNflSeason = async () => {
+  if (Number.isInteger(requestedSeason) && requestedSeason >= 2000) return requestedSeason;
+  try {
+    const response = await fetch("https://api.sleeper.app/v1/state/nfl");
+    if (response.ok) {
+      const state = await response.json();
+      const season = Number(state?.season);
+      if (Number.isInteger(season) && season >= 2000) return season;
+    }
+  } catch {}
+  const now = new Date();
+  return now.getUTCMonth() === 0 ? now.getUTCFullYear() - 1 : now.getUTCFullYear();
+};
+const season = await resolveNflSeason();
 const outputFile = path.join(
   root,
   "public",
@@ -587,6 +598,22 @@ const output = {
 };
 fs.mkdirSync(path.dirname(outputFile), { recursive: true });
 fs.writeFileSync(outputFile, `${JSON.stringify(output, null, 2)}\n`);
+const leagueDirectoryFile = path.join(
+  root,
+  "public",
+  "data",
+  `ballsville-leagues-${season}.json`,
+);
+fs.writeFileSync(
+  leagueDirectoryFile,
+  `${JSON.stringify({
+    schemaVersion: 1,
+    season,
+    generatedAt: output.generatedAt,
+    source: path.basename(outputFile),
+    leagueIds: [...includedLeagueIds].map(String).sort(),
+  })}\n`,
+);
 console.log(
   `Wrote ${path.relative(root, outputFile)} (${playerRows.length} players, ${allOwners.size} unique managers).`,
 );

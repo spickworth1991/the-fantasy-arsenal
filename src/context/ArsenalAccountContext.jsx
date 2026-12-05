@@ -375,7 +375,8 @@ export function ArsenalAccountProvider({ children }) {
     if (!token || !account?.accountId) return;
     const key = `${RECORD_REFRESH_KEY}:${account.accountId}`;
     const lastAttempt = Number(localStorage.getItem(key) || 0);
-    const currentSeason = new Date().getFullYear();
+    const now = new Date();
+    const currentSeason = now.getMonth() === 0 ? now.getFullYear() - 1 : now.getFullYear();
     const recordIsCurrent = Number(account.record?.season) === currentSeason;
     const recordIsFresh = Date.now() - Number(account.record?.updatedAt || 0) < 12 * 60 * 60 * 1000;
     if (recordIsCurrent && recordIsFresh && Date.now() - lastAttempt < 12 * 60 * 60 * 1000) return;

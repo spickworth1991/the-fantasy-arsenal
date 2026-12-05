@@ -1,10 +1,10 @@
-import PropLabClient from "./PropLabClient";
+import PropDfsHub from "./PropDfsHub";
 
 export const metadata = {
-  title: "Prop Lab | The Fantasy Arsenal",
+  title: "Prop & DFS Lab | The Fantasy Arsenal",
   robots: { index: false, follow: false },
 };
 
 export default function PropLabPage() {
-  return <PropLabClient />;
+  return <PropDfsHub />;
 }

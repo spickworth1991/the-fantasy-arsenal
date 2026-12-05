@@ -81,7 +81,7 @@ function TicketCard({ ticket, index, stale, trackingAvailable, stake, odds, setO
   </Panel>;
 }
 
-export default function PropLabClient() {
+export default function PropLabClient({ embedded = false }) {
   const { isConnected, ready, accountRequest } = useArsenalAccount();
   const [board, setBoard] = useState(null), [accuracy, setAccuracy] = useState(null), [tickets, setTickets] = useState([]);
   const [saved, setSaved] = useState([]), [legacy, setLegacy] = useState([]), [selectedGames, setSelectedGames] = useState(new Set());
@@ -217,7 +217,7 @@ export default function PropLabClient() {
     return maximum === 1 ? "One per game" : maximum === 2 ? "Up to 2/game" : "3+ in a game";
   };
 
-  return <><div aria-hidden className="h-[35px]" /><Navbar pageTitle="Prop Lab" /><BackgroundParticles /><div aria-hidden className="h-[50px]" /><main className="mx-auto max-w-7xl px-4 pb-14">
+  return <>{embedded ? null : <><div aria-hidden className="h-[35px]" /><Navbar pageTitle="Prop Lab" /><BackgroundParticles /><div aria-hidden className="h-[50px]" /></>}<main className={embedded ? "" : "mx-auto max-w-7xl px-4 pb-14"}>
     <div className="mb-6 rounded-[2rem] border border-amber-300/15 bg-[radial-gradient(circle_at_85%_0%,rgba(251,191,36,.16),transparent_38%),rgba(2,6,23,.9)] p-6 sm:p-8"><div className="text-[11px] font-bold uppercase tracking-[.28em] text-amber-200/60">Arsenal high-chance ticket builder</div><h1 className="mt-2 text-3xl font-black sm:text-5xl">Prop Lab</h1><p className="mt-3 max-w-3xl text-sm leading-6 text-white/50">Build large, low-stake DraftKings tickets from strong player props. Ticket probability includes historically measured relationships between props in the same game.</p>{board ? <div className={`mt-4 rounded-xl border p-3 text-xs ${actionable ? "border-emerald-300/20 bg-emerald-300/[.06] text-emerald-100/75" : "border-amber-300/25 bg-amber-300/[.07] text-amber-100/80"}`}><b className="block text-white">{actionable ? "Sportsbook data recently captured" : "Draft only — refresh sportsbook data"}</b>Odds captured {new Date(board.capturedAt).toLocaleString()} · model {board.modelVersion}. {actionable ? "Confirm every offer and the final combined price in DraftKings." : "Run npm run bets:update before placing a ticket."}</div> : null}</div>
     {!ready ? <Panel className="p-6 text-white/50">Checking Arsenal account…</Panel> : !isConnected && !localPreview ? <Panel className="p-6"><h2 className="text-xl font-black">Arsenal account required</h2><p className="mt-2 text-sm text-white/50">Sign in from My Arsenal to build and track tickets.</p><a href="/account" className="mt-4 inline-block rounded-xl bg-amber-300/15 px-4 py-2 text-sm font-bold text-amber-100">Open My Arsenal</a></Panel> : <>
       {localPreview ? <div className="mb-4 rounded-xl border border-cyan-300/20 bg-cyan-300/[.06] p-3 text-sm text-cyan-100/75"><b className="text-white">Local preview mode.</b> Building, filters, locking, replacement, and copying work locally. Saving tickets is disabled until the account API has a D1 connection.</div> : null}

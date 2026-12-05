@@ -1,0 +1,130 @@
+import fs from "fs";
+import path from "path";
+import { gzipSync } from "zlib";
+
+const root = process.cwd();
+const arg = (name) => process.argv.find((value) => value.startsWith(`--${name}=`))?.split("=")[1];
+const season = Number(arg("season")) || new Date().getUTCFullYear();
+const projectionRoot = path.join(root, "public", "stats", "projections", String(season));
+const historyFile = path.join(root, "public", "stats", "history", String(season), "sleeper.json");
+const scheduleFile = path.join(projectionRoot, "schedule.json");
+const outputDir = path.join(root, "public", "data", "dfs");
+const read = (file, fallback = null) => { try { return JSON.parse(fs.readFileSync(file, "utf8")); } catch { return fallback; } };
+const round = (value, places = 3) => Number(Number(value || 0).toFixed(places));
+const average = (rows) => rows.length ? rows.reduce((sum, value) => sum + Number(value || 0), 0) / rows.length : 0;
+const quantile = (values, q) => {
+  const sorted = values.filter(Number.isFinite).sort((a, b) => a - b);
+  if (!sorted.length) return 0;
+  const index = (sorted.length - 1) * q;
+  const lower = Math.floor(index), upper = Math.ceil(index);
+  return sorted[lower] + (sorted[upper] - sorted[lower]) * (index - lower);
+};
+
+function scoreDraftKings(line = {}, position = "") {
+  if (position === "K") {
+    const made = Number(line.fgm || 0);
+    // Historical NFL field-goal distance mix. The simulator can vary this;
+    // the compact expected score must not pretend every make is worth 3.
+    return made * 3.62 + Number(line.xpm || 0);
+  }
+  return Number(line.pass_yd || 0) * 0.04 + Number(line.pass_td || 0) * 4 - Number(line.pass_int || 0)
+    + Number(line.rush_yd || 0) * 0.1 + Number(line.rush_td || 0) * 6
+    + Number(line.rec || 0) + Number(line.rec_yd || 0) * 0.1 + Number(line.rec_td || 0) * 6
+    - Number(line.fum_lost || 0)
+    + (Number(line.pass_yd || 0) >= 300 ? 3 : 0)
+    + (Number(line.rush_yd || 0) >= 100 ? 3 : 0)
+    + (Number(line.rec_yd || 0) >= 100 ? 3 : 0);
+}
+
+const meta = read(path.join(projectionRoot, "current.json"));
+const schedule = read(scheduleFile, { weeks: [] });
+const history = read(historyFile, { players: [] });
+if (!meta?.model_build_id) throw new Error(`No current ${season} projection model was found.`);
+
+const shards = (meta.player_shards || []).map((entry) => read(path.join(root, "public", entry.path.replace(/^\//, "")), { players: [] }));
+const sourcePlayers = shards.flatMap((entry) => entry.players || []);
+const now = Date.now();
+const futureWeeks = sourcePlayers.flatMap((player) => player.weeks || [])
+  .filter((week) => !week.completed && !week.bye && Date.parse(week.kickoff || "") > now - 6 * 3600000)
+  .map((week) => Number(week.week)).filter(Number.isFinite);
+const forecastWeek = futureWeeks.length ? Math.min(...futureWeeks) : Number(meta.forecast_week || 1);
+const gameRows = schedule.weeks?.find((entry) => Number(entry.week) === forecastWeek)?.games || [];
+const gameKey = (team, opponent, kickoff) => [team, opponent].sort().join("-") + `:${kickoff || ""}`;
+
+const players = [];
+const marketByTeam = new Map();
+for (const player of sourcePlayers) {
+  const week = (player.weeks || []).find((entry) => Number(entry.week) === forecastWeek && !entry.completed && !entry.bye);
+  if (!week) continue;
+  const projection = scoreDraftKings(week.stat_line || {}, player.position);
+  const profile = week.outcome_profile || {};
+  const p10 = Number(profile.p10 ?? profile.simulation?.p10 ?? projection * 0.48);
+  const p90 = Number(profile.p90 ?? profile.simulation?.p90 ?? projection * 1.58);
+  const status = String(week.availability?.status || "").toLowerCase() || null;
+  if (week.market) marketByTeam.set(player.team, week.market);
+  players.push({
+    playerId: String(player.player_id), name: player.name, team: player.team, opponent: week.opponent,
+    position: player.position, week: forecastWeek, kickoff: week.kickoff,
+    gameKey: gameKey(player.team, week.opponent, week.kickoff), projection: round(projection),
+    p10: round(Math.max(player.position === "K" ? 0 : -2, p10)), median: round(Number(profile.median ?? projection)),
+    p90: round(Math.max(projection, p90)), confidence: Number(player.confidence || 0),
+    evidenceGames: Number(player.volatility?.games || profile.sample || 0), volatility: round(Number(player.volatility?.cv || profile.historical_cv || 0.45)),
+    boomProbability: round(Number(profile.boom_probability || 0)), bustProbability: round(Number(profile.bust_probability || 0)),
+    status, available: !["out", "ir", "pup", "suspended", "inactive"].includes(status),
+    depth: player.depth_chart_order ?? null, statLine: week.stat_line || {}, opportunity: week.opportunity_projection || null,
+    market: week.market || null, weather: week.weather || null, venue: week.venue || null,
+  });
+}
+
+const defenses = (history.players || []).filter((player) => ["DEF", "DST"].includes(String(player.position).toUpperCase()));
+const leagueDefenseScores = defenses.flatMap((defense) => Object.values(defense.weeks || {}).map((week) => Number(week.ppr ?? week.std)).filter(Number.isFinite));
+const leagueMean = average(leagueDefenseScores) || 6;
+for (const game of gameRows) {
+  for (const team of [game.home, game.away]) {
+    const opponent = team === game.home ? game.away : game.home;
+    const defense = defenses.find((row) => row.team === team || row.player_id === team);
+    const own = Object.entries(defense?.weeks || {}).filter(([week]) => Number(week) < forecastWeek)
+      .sort((a, b) => Number(b[0]) - Number(a[0])).map(([, value]) => Number(value.ppr ?? value.std)).filter(Number.isFinite);
+    const opponentAllowed = defenses.flatMap((row) => Object.entries(row.weekly_stats || {}).map(([week, stats]) => {
+      const scheduled = schedule.weeks?.find((entry) => Number(entry.week) === Number(week))?.games?.find((item) => [item.home, item.away].includes(row.team));
+      const faced = scheduled ? (scheduled.home === row.team ? scheduled.away : scheduled.home) : null;
+      return faced === opponent ? Number(row.weeks?.[week]?.ppr ?? row.weeks?.[week]?.std) : null;
+    })).filter(Number.isFinite);
+    const market = marketByTeam.get(team) || marketByTeam.get(opponent) || null;
+    const teamSpread = Number(market?.team_spread ?? 0);
+    const opponentImplied = market?.total != null ? Number(market.total) / 2 + teamSpread / 2 : 22;
+    const base = 0.42 * average(own.slice(0, 5)) + 0.23 * average(own) + 0.2 * average(opponentAllowed.slice(-8)) + 0.15 * leagueMean;
+    const projection = Math.max(0, base + (22 - opponentImplied) * 0.16);
+    const sample = own.length ? own : leagueDefenseScores;
+    const kickoff = game.date;
+    players.push({
+      playerId: team, name: `${team} Defense`, team, opponent, position: "DST", week: forecastWeek,
+      kickoff, gameKey: gameKey(team, opponent, kickoff), projection: round(projection),
+      p10: round(Math.max(-4, quantile(sample, 0.1))), median: round(projection), p90: round(Math.max(projection, quantile(sample, 0.9))),
+      confidence: Math.min(92, 48 + own.length * 4), evidenceGames: own.length, volatility: 0.72,
+      boomProbability: 0, bustProbability: 0, status: null, available: true, depth: 1,
+      statLine: {}, opportunity: null, market, weather: null, venue: null,
+      projectionMethod: "team defense form + opponent allowance + market regression",
+    });
+  }
+}
+
+const output = {
+  schemaVersion: 1, source: "The Fantasy Arsenal DFS context", season, week: forecastWeek,
+  generatedAt: new Date().toISOString(), modelGeneratedAt: meta.generated_at, modelVersion: meta.model_version,
+  modelBuildId: meta.model_build_id, salarySource: "DraftKings CSV import required", scoring: "DraftKings NFL",
+  rules: { salaryCap: 50000, classic: ["QB", "RB", "RB", "WR", "WR", "WR", "TE", "FLEX", "DST"], showdown: ["CPT", "FLEX", "FLEX", "FLEX", "FLEX", "FLEX"] },
+  games: gameRows.map((game) => ({ home: game.home, away: game.away, kickoff: game.date, completed: Boolean(game.completed) })),
+  players: players.sort((a, b) => b.projection - a.projection || a.name.localeCompare(b.name)),
+};
+fs.mkdirSync(outputDir, { recursive: true });
+const destination = path.join(outputDir, "nfl-current.json");
+fs.writeFileSync(destination, JSON.stringify(output));
+if (process.argv.includes("--archive")) {
+  const archiveDir = path.join(root, "public", "archive", "dfs", String(season), `week-${forecastWeek}`);
+  fs.mkdirSync(archiveDir, { recursive: true });
+  const archiveFile = path.join(archiveDir, `${output.generatedAt.replace(/[:.]/g, "-")}.json.gz`);
+  fs.writeFileSync(archiveFile, gzipSync(JSON.stringify(output)));
+}
+console.log(`Saved DraftKings DFS context for ${season} Week ${forecastWeek}: ${players.length} players (${meta.model_build_id}).`);
+

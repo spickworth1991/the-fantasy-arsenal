@@ -145,5 +145,8 @@ for (const candidate of eligibleShadowCandidates) {
 const positionLabCapture = runStep("capturePositionModelLab.mjs", [`--season=${season}`]);
 if (positionLabCapture.status !== 0)
   console.warn("The incumbent snapshot completed, but the private Position Model Lab snapshot failed. Published projections were not affected.");
+const dfsContext = runStep("buildDfsContext.js", [`--season=${season}`, "--archive"]);
+if (dfsContext.status !== 0)
+  console.warn("The pre-kickoff projection snapshot completed, but the compact DFS context failed to refresh.");
 if (shadowCandidates.length && !eligibleShadowCandidates.length)
   console.warn("No frozen shadow definition matched the current model inputs. Incumbent pre-kickoff capture completed without shadow data.");

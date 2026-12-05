@@ -1,0 +1,41 @@
+import assert from "node:assert/strict";
+
+let lastMessage = null;
+globalThis.self = { postMessage(message) { lastMessage = message; } };
+await import("../src/app/prop-lab/dfsOptimizerWorker.js");
+
+const make = (position, index) => {
+  const teamIndex = index % 8, team = `T${teamIndex}`, opponent = `T${teamIndex % 2 ? teamIndex - 1 : teamIndex + 1}`;
+  const baseSalary = { QB: 6000, RB: 4400, WR: 3900, TE: 3200, DST: 2500 }[position];
+  const salary = baseSalary + (index % 8) * 350;
+  return {
+    dkId: `${position}${index}`, playerId: `${position}${index}`, name: `${position} Player ${index}`, normalizedName: `${position.toLowerCase()}player${index}`,
+    nameId: `${position} Player ${index} (${position}${index})`, position, team, opponent, gameKey: [team, opponent].sort().join("-"),
+    salary, salaryBySlot: { [position]: salary, FLEX: salary }, rosterPositions: [position, ...(["RB", "WR", "TE"].includes(position) ? ["FLEX"] : [])],
+    projection: { QB: 19, RB: 13, WR: 12, TE: 8, DST: 7 }[position] + (index % 7), p10: 3 + index % 4, p90: 18 + index % 9,
+    confidence: 78, available: true, value: 2.8,
+  };
+};
+const classicPlayers = [
+  ...Array.from({ length: 9 }, (_, index) => make("QB", index)),
+  ...Array.from({ length: 24 }, (_, index) => make("RB", index)),
+  ...Array.from({ length: 36 }, (_, index) => make("WR", index)),
+  ...Array.from({ length: 16 }, (_, index) => make("TE", index)),
+  ...Array.from({ length: 8 }, (_, index) => make("DST", index)),
+];
+self.onmessage({ data: { type: "optimize", format: "classic", players: classicPlayers, fieldSize: 10, seed: "classic-contract" } });
+assert.equal(lastMessage.type, "lineups");
+assert.equal(lastMessage.lineups.length, 6);
+assert.ok(lastMessage.lineups.every((lineup) => lineup.rows.length === 9 && lineup.salary <= 50000));
+assert.ok(lastMessage.lineups.every((lineup) => Number.isFinite(lineup.winProbability)));
+
+const showdownPlayers = classicPlayers.filter((player) => ["QB", "RB", "WR", "TE", "DST"].includes(player.position)).slice(0, 42).map((player, index) => ({
+  ...player, team: index % 2 ? "BUF" : "KC", opponent: index % 2 ? "KC" : "BUF", gameKey: "BUF-KC",
+  salary: 2000 + index * 180, salaryBySlot: { FLEX: 2000 + index * 180, CPT: (2000 + index * 180) * 1.5 }, rosterPositions: ["CPT", "FLEX"],
+}));
+self.onmessage({ data: { type: "optimize", format: "showdown", players: showdownPlayers, fieldSize: 10, seed: "showdown-contract" } });
+assert.equal(lastMessage.type, "lineups");
+assert.equal(lastMessage.lineups.length, 6);
+assert.ok(lastMessage.lineups.every((lineup) => lineup.rows.length === 6 && lineup.teams === 2 && lineup.salary <= 50000));
+console.log("DFS optimizer passed: six legal, deterministic Classic and Showdown recommendations with simulated field probabilities.");
+

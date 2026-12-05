@@ -66,6 +66,10 @@ backup.zip
 !/scripts/buildPropBoard.js
 !/scripts/updatePropLab.js
 !/scripts/evaluatePropLab.js
+!/scripts/buildDfsContext.js
+!/scripts/buildBallsvilleLeagueDirectory.js
+!/scripts/testDfsLab.mjs
+!/scripts/testDfsOptimizer.mjs
 !/scripts/lib/
 !/scripts/lib/projectionFinality.mjs
 !/scripts/lib/trainedProjectionModel.mjs
