@@ -544,6 +544,30 @@ const uniqueRosterSeats = new Set(teamRows.map((row) => row.key));
 const includedLeagueIds = new Set(
   joined.map((row) => clean(row.league?.leagueId)).filter(Boolean),
 );
+const managerRecordMap = new Map(), seenManagerSeats = new Set();
+joined.forEach(({ league, users, rosters }) => {
+  const userMap = new Map(users.map((user) => [clean(user?.user_id), publicOwner(user)]));
+  rosters.forEach((roster) => {
+    const settings = roster?.settings || {};
+    const managerIds = [clean(roster?.owner_id), ...asArray(roster?.co_owners).map(clean)].filter(Boolean);
+    managerIds.forEach((managerId) => {
+      const owner = userMap.get(managerId) || ownersById.get(managerId);
+      const username = clean(owner?.username || owner?.name).toLowerCase();
+      if (!username) return;
+      const seatKey = `${username}:${clean(league?.leagueId)}:${clean(roster?.roster_id)}`;
+      if (seenManagerSeats.has(seatKey)) return;
+      seenManagerSeats.add(seatKey);
+      const record = managerRecordMap.get(username) || { username, wins: 0, losses: 0, ties: 0, pointsFor: 0, leagues: 0 };
+      record.wins += num(settings.wins);
+      record.losses += num(settings.losses);
+      record.ties += num(settings.ties);
+      record.pointsFor += num(settings.fpts) + num(settings.fpts_decimal) / 100;
+      record.leagues += 1;
+      managerRecordMap.set(username, record);
+    });
+  });
+});
+const managerRecords = [...managerRecordMap.values()].sort((a, b) => a.username.localeCompare(b.username));
 const missingCoverageRows = [
   ...missingLeaderboardLeagues,
   ...unavailableDraftRows,
@@ -593,6 +617,7 @@ const output = {
   modes: modeRows,
   leaderboardModes,
   scorecards,
+  managerRecords,
   players: playerRows,
   teams: teamRows,
 };
@@ -613,6 +638,7 @@ fs.writeFileSync(
     source: path.basename(outputFile),
     leagueIds: [...includedLeagueIds].map(String).sort(),
     managerUsernames: [...new Set(teamRows.map((row) => clean(row.owner?.username || row.owner?.name).toLowerCase()).filter(Boolean))].sort(),
+    managerRecords,
   })}\n`,
 );
 console.log(

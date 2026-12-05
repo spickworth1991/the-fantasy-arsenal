@@ -65,6 +65,7 @@
     "model:contracts:test": "node --no-warnings ./scripts/testProjectionContracts.mjs",
     "build:stat-insights": "node --no-warnings ./scripts/buildStatInsights.js",
     "update:ballsville-stats": "node --no-warnings ./scripts/updateBallsvilleStats.js && node --no-warnings ./scripts/buildPlayerStockDrafters.js",
+    "update:ballsville-leaderboard": "node --no-warnings ./scripts/updateBallsvilleLeaderboardRecords.js",
     "build:player-stock-drafters": "node --no-warnings ./scripts/buildPlayerStockDrafters.js",
     "archive:values": "node ./scripts/updateValues.js --archive-only",
     "update2": "node scripts/updateValues --show-browser --devtools --slowmo=200 --shots --keep-open",

@@ -8,6 +8,9 @@ const files = fs.readdirSync(dataDir).filter((name) => /^ballsville-stats-\d{4}\
 for (const file of files) {
   const source = JSON.parse(fs.readFileSync(path.join(dataDir, file), "utf8"));
   const season = Number(source.season || file.match(/(\d{4})/)?.[1]);
+  const outputFile = path.join(dataDir, `ballsville-leagues-${season}.json`);
+  let existing = {};
+  try { existing = JSON.parse(fs.readFileSync(outputFile, "utf8")); } catch {}
   const leagueIds = [...new Set([
     ...(source.scorecards || []).map((row) => String(row.leagueId || "")),
     ...(source.teams || []).map((row) => String(row.leagueId || "")),
@@ -23,7 +26,9 @@ for (const file of files) {
     source: file,
     leagueIds,
     managerUsernames,
+    managerRecords: source.managerRecords?.length ? source.managerRecords : existing.managerRecords || [],
   };
-  fs.writeFileSync(path.join(dataDir, `ballsville-leagues-${season}.json`), `${JSON.stringify(output)}\n`);
+  if (!source.managerRecords?.length && existing.managerRecords?.length) output.generatedAt = existing.generatedAt || output.generatedAt;
+  fs.writeFileSync(outputFile, `${JSON.stringify(output)}\n`);
   console.log(`Saved ${leagueIds.length} Ballsville league IDs and ${managerUsernames.length} managers for ${season}.`);
 }

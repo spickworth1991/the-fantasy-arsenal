@@ -156,14 +156,16 @@ const refreshVerifiedRecord = async (db, account, season, ballsvilleLeagueIds = 
 const ballsvilleDirectoryFor = async (request, season) => {
   try {
     const response = await fetch(new URL(`/data/ballsville-leagues-${season}.json`, request.url), { cache: "no-store" });
-    if (!response.ok) return { leagueIds: new Set(), managerUsernames: new Set() };
+    if (!response.ok) return { leagueIds: new Set(), managerUsernames: new Set(), recordsByUsername: new Map(), generatedAt: 0 };
     const payload = await response.json();
     return {
       leagueIds: new Set((payload.leagueIds || []).map(String)),
       managerUsernames: new Set((payload.managerUsernames || []).map((value) => String(value).trim().toLowerCase())),
+      recordsByUsername: new Map((payload.managerRecords || []).map((record) => [String(record.username || "").trim().toLowerCase(), record])),
+      generatedAt: Date.parse(payload.generatedAt || "") || 0,
     };
   } catch {
-    return { leagueIds: new Set(), managerUsernames: new Set() };
+    return { leagueIds: new Set(), managerUsernames: new Set(), recordsByUsername: new Map(), generatedAt: 0 };
   }
 };
 
@@ -215,7 +217,6 @@ export async function GET(request) {
       .filter(
         (row) =>
           weeklyRefresh ||
-          !row.ballsville_record_json ||
           Number(row.record_season) !== season ||
           Date.now() - Number(row.record_updated_at || 0) > refreshAfter,
       );
@@ -245,9 +246,20 @@ export async function GET(request) {
       ballsvilleLeagueCount: ballsvilleLeagueIds.size,
       accounts:(rows?.results || []).map((row) => {
         const profile = publicProfile(row);
+        const username = String(profile?.sleeperUsername || "").trim().toLowerCase();
+        const indexedRecord = ballsvilleDirectory.recordsByUsername.get(username);
         return {
           ...profile,
-          ballsvilleMember: ballsvilleDirectory.managerUsernames.has(String(profile?.sleeperUsername || "").trim().toLowerCase()),
+          ballsvilleMember: ballsvilleDirectory.managerUsernames.has(username),
+          ballsvilleRecord: indexedRecord ? {
+            season,
+            wins: number(indexedRecord.wins),
+            losses: number(indexedRecord.losses),
+            ties: number(indexedRecord.ties),
+            pointsFor: number(indexedRecord.pointsFor),
+            leagues: number(indexedRecord.leagues),
+            updatedAt: Number(indexedRecord.updatedAt || 0) || ballsvilleDirectory.generatedAt,
+          } : profile.ballsvilleRecord,
         };
       }),
     });
