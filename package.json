@@ -20,6 +20,7 @@
     "update:stat-model": "node --no-warnings ./scripts/updateValues.js --only=projection_anchor && node --no-warnings ./scripts/buildStatProjectionModel.js --archive && node --no-warnings ./scripts/buildDfsContext.js && node --no-warnings ./scripts/updateValues.js --only=arsenal_proj --archive && node --no-warnings ./scripts/auditProjectionPipeline.js && node --no-warnings ./scripts/evaluateStatProjectionModel.js",
     "audit:stat-model": "node --no-warnings ./scripts/auditProjectionPipeline.js",
     "bets:update": "node --no-warnings ./scripts/updatePropLab.js --mode=auto",
+    "bets:update:120": "node --no-warnings ./scripts/updatePropLab.js --mode=auto --window-minutes=120",
     "bets:update:auto": "node --no-warnings ./scripts/updatePropLab.js --mode=auto",
     "bets:update:manual": "node --no-warnings ./scripts/updatePropLab.js --mode=manual",
     "bets:list": "node --no-warnings ./scripts/fetchSportsGameOddsSnapshot.js --list",
