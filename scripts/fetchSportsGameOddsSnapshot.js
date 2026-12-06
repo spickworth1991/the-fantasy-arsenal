@@ -74,7 +74,7 @@ if (args.date) {
   if (!indexes.length || indexes.some((index) => !Number.isInteger(index) || !menuGames[index])) throw new Error("Enter valid matchup numbers, for example --games=1,3.");
   selectedGames = indexes.map((index) => menuGames[index]);
 } else if (!explicitEventIDs.length) {
-  const windowMinutes = Math.max(1, Number(args["window-minutes"] ?? 45));
+  const windowMinutes = Math.max(1, Number(args["window-minutes"] ?? 120));
   const end = now.getTime() + windowMinutes * 60000;
   selectedGames = scheduledGames.filter((game) => Date.parse(game.date) > now.getTime() && Date.parse(game.date) <= end);
   console.log(`Automatic mode: checking only games kicking off in the next ${windowMinutes} minutes.`);

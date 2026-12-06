@@ -63,8 +63,10 @@ function TicketCard({ ticket, index, stale, trackingAvailable, stake, odds, setO
   const groups = new Map();
   ticket.legs.forEach((leg) => { if (!groups.has(leg.gameKey)) groups.set(leg.gameKey, []); groups.get(leg.gameKey).push(leg); });
   const weakest = [...ticket.legs].sort((a, b) => a.probability - b.probability).slice(0, 3);
-  const enteredOdds = Number(odds);
-  const returns = enteredOdds ? stake + profit(enteredOdds, stake) : null;
+  const enteredOdds = String(odds ?? "").trim() === "" ? null : Number(odds);
+  const validOdds = Number.isFinite(enteredOdds) && enteredOdds !== 0;
+  const returns = validOdds ? stake + profit(enteredOdds, stake) : null;
+  const trackingLabel = tracked ? "Tracked" : !trackingAvailable ? "Preview only" : busy ? "Saving..." : stale ? "Track placed bet" : "I took this bet";
   return <Panel className="overflow-hidden">
     <div className="border-b border-white/[.07] bg-[radial-gradient(circle_at_90%_0%,rgba(34,211,238,.12),transparent_38%)] p-5">
       <div className="flex items-start justify-between gap-3"><div><div className="text-[10px] font-bold uppercase tracking-[.2em] text-cyan-200/55">Ticket {index + 1} · {ticket.legCount} legs</div><h2 className="mt-1 text-xl font-black">{pct(ticket.probability)} estimated chance</h2><p className="mt-1 text-xs text-white/40">{groups.size} games · up to {ticket.maxLegsInGame} legs in one game</p></div><div className="rounded-xl bg-black/20 px-3 py-2 text-right"><b>{Math.round(ticket.evidenceScore * 100)}%</b><small className="block text-[9px] text-white/35">Evidence</small></div></div>
@@ -75,8 +77,10 @@ function TicketCard({ ticket, index, stale, trackingAvailable, stake, odds, setO
       <div className="space-y-2">{legs.map((leg) => <div key={leg.id} className="rounded-xl border border-white/[.07] bg-white/[.025] p-3"><div className="flex flex-col gap-3 sm:flex-row sm:items-start"><div className="min-w-0 flex-1"><div className="flex flex-wrap items-center gap-2"><b className="text-sm">{leg.playerName}</b><Evidence leg={leg} /></div><div className="mt-1 text-xs text-white/50">{lineText(leg)} {leg.statLabel} · projection {leg.projection} · {pct(leg.probability)}</div><div className="mt-1 text-[10px] text-white/30">{leg.roleConcern || `${leg.position} role stable`} · updated {new Date(leg.offerUpdatedAt).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })}</div></div><div className="flex shrink-0 flex-wrap gap-1 sm:justify-end"><button type="button" onClick={() => edit(ticket, leg)} className="rounded-lg bg-cyan-300/[.08] px-2 py-1 text-[10px] font-bold text-cyan-100/70">Edit line</button><button type="button" onClick={() => toggleLock(leg.id)} className={`rounded-lg px-2 py-1 text-[10px] font-bold ${locked.has(leg.id) ? "bg-cyan-300/15 text-cyan-100" : "bg-white/[.05] text-white/45"}`}>{locked.has(leg.id) ? "Locked" : "Lock"}</button><button type="button" onClick={() => remove(leg.id)} className="rounded-lg bg-white/[.05] px-2 py-1 text-[10px] text-white/45">Remove</button><button type="button" onClick={() => replace(leg.id, ticket)} className="rounded-lg bg-rose-300/[.08] px-2 py-1 text-[10px] font-bold text-rose-100/70">Replace</button></div></div></div>)}</div>
     </div>)}
       <div className="rounded-xl bg-white/[.03] p-3 text-xs text-white/45"><b className="text-white/70">Weakest:</b> {weakest.map((leg) => `${leg.playerName} ${pct(leg.probability)}`).join(" · ")}</div>
-      <div className="grid gap-2 sm:grid-cols-[1fr_auto_auto]"><label className="text-[10px] uppercase tracking-wider text-white/35">Actual ticket odds<input value={odds} onChange={(event) => setOdds(event.target.value)} placeholder="Example: +2500" type="number" className="mt-1 w-full rounded-xl border border-white/10 bg-slate-900 px-3 py-2 text-sm text-white" /></label><button type="button" onClick={() => copy(ticket)} className="self-end rounded-xl bg-white/[.06] px-4 py-2 text-sm font-bold text-white/70">Copy legs</button><button type="button" disabled={busy || stale || tracked || !enteredOdds || !trackingAvailable} onClick={() => save(ticket)} className="self-end rounded-xl bg-amber-300/15 px-4 py-2 text-sm font-bold text-amber-100 disabled:opacity-35">{tracked ? "Tracked" : !trackingAvailable ? "Preview only" : stale ? "Refresh first" : "I took this bet"}</button></div>
+      <div className="grid gap-2 sm:grid-cols-[1fr_auto_auto]"><label className="text-[10px] uppercase tracking-wider text-white/35">Actual ticket odds <span className="normal-case text-white/25">(optional)</span><input value={odds} onChange={(event) => setOdds(event.target.value)} placeholder="Example: +2500" type="number" className="mt-1 w-full rounded-xl border border-white/10 bg-slate-900 px-3 py-2 text-sm text-white" /></label><button type="button" onClick={() => copy(ticket)} className="self-end rounded-xl bg-white/[.06] px-4 py-2 text-sm font-bold text-white/70">Copy legs</button><button type="button" disabled={busy || tracked || !trackingAvailable} onClick={() => save(ticket)} className="self-end rounded-xl bg-amber-300/15 px-4 py-2 text-sm font-bold text-amber-100 disabled:opacity-35">{trackingLabel}</button></div>
       {returns != null ? <p className="text-xs text-emerald-200/65">${stake.toFixed(2)} would return ${returns.toFixed(2)} at the entered odds.</p> : null}
+      {stale && !tracked ? <p className="text-xs text-amber-100/65">This snapshot is too old for a new recommendation. Only track it if you already placed this exact ticket.</p> : null}
+      {!validOdds ? <p className="text-xs text-white/35">You can track the bet without odds. Its legs will still grade automatically; profit cannot be calculated until a price is recorded.</p> : null}
     </div>
   </Panel>;
 }
@@ -151,8 +155,11 @@ export default function PropLabClient({ embedded = false }) {
   }, [appliedFilters, board, excluded, locked]);
   useEffect(() => {
     if (!isConnected || dbUnavailable || !board || !tickets.length) return;
-    const key = tickets.map((ticket) => ticket.recommendationId).join("|"); if (recordedRef.current === key) return; recordedRef.current = key;
-    accountRequest("/api/arsenal/prop-recommendations", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ snapshotId: board.capturedAt, tickets }) }).catch(() => {});
+    const key = tickets.map((ticket) => ticket.recommendationId).join("|");
+    if (recordedRef.current === key) return;
+    accountRequest("/api/arsenal/prop-recommendations", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ snapshotId: board.capturedAt, tickets }) })
+      .then(() => { recordedRef.current = key; })
+      .catch((error) => setMessage(error?.message || "Generated tickets could not be archived to your account."));
   }, [accountRequest, board, dbUnavailable, isConnected, tickets]);
 
   const toggle = (setter, key) => setter((current) => { const next = new Set(current); next.has(key) ? next.delete(key) : next.add(key); return next; });
@@ -190,7 +197,9 @@ export default function PropLabClient({ embedded = false }) {
   const copy = async (ticket) => { await navigator.clipboard.writeText(ticket.legs.map((leg, index) => `${index + 1}. ${leg.playerName} — ${lineText(leg)} ${leg.statLabel}`).join("\n")); setMessage("Ticket copied for DraftKings."); };
   const save = async (ticket) => {
     setBusy(true); setMessage("");
-    try { await accountRequest("/api/arsenal/prop-bets", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...ticket, season: board.season, week: ticket.legs[0]?.week, sportsbook: "DraftKings", stake, actualTicketOdds: Number(actualOdds[ticket.id]), capturedAt: board.capturedAt, modelVersion: board.modelVersion }) }); await loadHistory(); }
+    const oddsText = String(actualOdds[ticket.id] ?? "").trim();
+    const ticketOdds = oddsText === "" ? null : Number(oddsText);
+    try { await accountRequest("/api/arsenal/prop-bets", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...ticket, season: board.season, week: ticket.legs[0]?.week, sportsbook: "DraftKings", stake, actualTicketOdds: Number.isFinite(ticketOdds) && ticketOdds !== 0 ? ticketOdds : null, capturedAt: board.capturedAt, modelVersion: board.modelVersion }) }); await loadHistory(); setMessage(ticketOdds == null ? "Bet tracked. Every leg will grade automatically; add the actual odds before saving next time to calculate returns." : "Bet tracked and ready for automatic grading."); }
     catch (error) { setMessage(error?.message || "Ticket could not be saved."); } finally { setBusy(false); }
   };
   const snapshotTime = Date.parse(board?.capturedAt || "");

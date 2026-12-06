@@ -286,8 +286,8 @@ export async function POST(request) {
       const week = Number(body.week);
       const probability = Number(body.probability);
       const capturedAt = Date.parse(body.capturedAt || "");
-      if (!Number.isFinite(capturedAt) || now - capturedAt < 0 || now - capturedAt > 30 * 60 * 1000)
-        return new NextResponse("Refresh sportsbook data before saving this ticket.", { status: 409 });
+      if (!Number.isFinite(capturedAt) || now - capturedAt < 0)
+        return new NextResponse("This ticket does not have a valid frozen sportsbook capture.", { status: 409 });
       if (!Number.isFinite(season) || !Number.isFinite(week) || !Number.isFinite(probability) || legs.some((leg) => !leg.playerId || !leg.statKey || !["over", "under"].includes(leg.direction) || !Number.isFinite(Number(leg.line)) || Date.parse(leg.kickoff || "") <= now))
         return new NextResponse("Invalid structured prop ticket.", { status: 400 });
       const ticketStatements = [db.prepare(`INSERT INTO arsenal_prop_tickets
