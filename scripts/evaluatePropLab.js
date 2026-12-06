@@ -50,21 +50,32 @@ function summarize(rows) {
     if (!weighted.has(key)) weighted.set(key, []);
     weighted.get(key).push(row);
   });
-  let wins = 0, weight = 0, predicted = 0, market = 0;
+  let wins = 0, weight = 0, predicted = 0, market = 0, brier = 0;
   for (const group of weighted.values()) for (const row of group) {
     const rowWeight = 1 / group.length;
+    const outcome = row.result === "won" ? 1 : 0;
+    const probability = Number(row.probability || 0);
     weight += rowWeight;
-    wins += rowWeight * (row.result === "won" ? 1 : 0);
-    predicted += rowWeight * Number(row.probability || 0);
+    wins += rowWeight * outcome;
+    predicted += rowWeight * probability;
+    brier += rowWeight * (probability - outcome) ** 2;
     const odds = Number(row.sportsbookOdds || 0);
     market += rowWeight * (odds > 0 ? 100 / (odds + 100) : Math.abs(odds) / (Math.abs(odds) + 100));
   }
+  const hitRate = weight ? wins / weight : null;
+  const averagePredicted = weight ? predicted / weight : null;
+  const averageMarketImplied = weight ? market / weight : null;
   return {
     observations: rows.length, settled: settled.length, groups: weighted.size,
-    hitRate: weight ? round(wins / weight) : null,
-    averagePredicted: weight ? round(predicted / weight) : null,
-    averageMarketImplied: weight ? round(market / weight) : null,
-    calibrationError: weight ? round(Math.abs(wins / weight - predicted / weight)) : null,
+    correct: settled.filter((row) => row.result === "won").length,
+    wrong: settled.filter((row) => row.result === "lost").length,
+    hitRate: hitRate == null ? null : round(hitRate),
+    averagePredicted: averagePredicted == null ? null : round(averagePredicted),
+    averageMarketImplied: averageMarketImplied == null ? null : round(averageMarketImplied),
+    calibrationGap: weight ? round(hitRate - averagePredicted) : null,
+    calibrationError: weight ? round(Math.abs(hitRate - averagePredicted)) : null,
+    marketGap: weight ? round(hitRate - averageMarketImplied) : null,
+    brierScore: weight ? round(brier / weight) : null,
   };
 }
 
@@ -79,6 +90,10 @@ const output = {
   overall: summarize(resultRows),
   probabilityBands: grouped((row) => bandKey(row.probability)),
   markets: grouped((row) => row.market),
+  marketDirections: grouped((row) => `${row.market}|${row.direction}`),
+  positions: grouped((row) => row.position || "Unknown"),
+  directions: grouped((row) => row.direction),
+  weeks: grouped((row) => `${row.season} Week ${row.week}`),
   evidence: grouped((row) => row.evidenceLabel),
   highEstimatedChance: summarize(resultRows.filter((row) => row.highEstimatedChance)),
   pending: resultRows.filter((row) => row.result === "pending").length,

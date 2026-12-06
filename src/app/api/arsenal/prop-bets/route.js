@@ -107,7 +107,7 @@ const finiteNumber = (value) =>
     ? Number(value)
     : null;
 
-async function readSeasonArtifact(request, season, file) {
+export async function readSeasonArtifact(request, season, file) {
   const url = request.nextUrl.clone();
   url.pathname = `/stats/history/${season}/${file}.json`;
   url.search = "";
@@ -120,7 +120,7 @@ async function readSeasonArtifact(request, season, file) {
   }
 }
 
-function finalGameForLeg(schedule, leg, week) {
+export function finalGameForLeg(schedule, leg, week) {
   const normalizeTeam = (value) =>
     String(value || "").toUpperCase() === "WAS"
       ? "WSH"
@@ -135,7 +135,7 @@ function finalGameForLeg(schedule, leg, week) {
     });
 }
 
-function gradeLeg(leg, player, game) {
+export function gradeLeg(leg, player, game) {
   if (!game?.completed && !String(game?.status || "").includes("FINAL"))
     return { result: "pending", actual: null };
   const stats = player?.weekly_stats?.[String(leg.week)];
@@ -157,7 +157,7 @@ function gradeLeg(leg, player, game) {
   return { result, actual };
 }
 
-function ticketResult(legs) {
+export function ticketResult(legs) {
   if (!legs.length || legs.some((leg) => leg.result === "pending")) return "pending";
   if (legs.some((leg) => leg.result === "lost")) return "lost";
   if (legs.some((leg) => leg.result === "won")) return "won";

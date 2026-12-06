@@ -115,6 +115,21 @@ function simulateTicket(legs, model, seed) {
   return { probability: ticketProbability, supported, dependencySample: Number.isFinite(dependencySample) ? dependencySample : 0 };
 }
 
+function selectDistinctTickets(candidates, limit, size) {
+  const selected = [];
+  const minimumReplacements = Math.max(2, Math.ceil(size * 0.2));
+  for (const candidate of candidates) {
+    const ids = new Set(candidate.legs.map((leg) => leg.id));
+    const distinctEnough = selected.every((prior) => {
+      const shared = prior.legs.reduce((count, leg) => count + (ids.has(leg.id) ? 1 : 0), 0);
+      return size - shared >= minimumReplacements;
+    });
+    if (distinctEnough) selected.push(candidate);
+    if (selected.length >= limit) break;
+  }
+  return selected;
+}
+
 function buildForSize(pool, size, lockedIds, excludedIds, model, seed, alternatives) {
   const locked = pool.filter((row) => lockedIds.includes(row.id));
   if (locked.length > size || new Set(locked.map((row) => row.playerId)).size !== locked.length) return [];
@@ -143,7 +158,7 @@ function buildForSize(pool, size, lockedIds, excludedIds, model, seed, alternati
     beam = [...unique.values()].slice(0, 36);
     if (!beam.length) break;
   }
-  return beam.slice(0, Math.max(12, alternatives * 5)).map((state) => {
+  const scored = beam.slice(0, Math.max(24, alternatives * 12)).map((state) => {
     const simulation = simulateTicket(state.legs, model, seed);
     const evidenceScore = state.legs.reduce((sum, leg) => sum + Number(leg.evidenceScore || 0), 0) / state.legs.length;
     const gameCounts = state.legs.reduce((counts, leg) => ({ ...counts, [leg.gameKey]: (counts[leg.gameKey] || 0) + 1 }), {});
@@ -155,8 +170,8 @@ function buildForSize(pool, size, lockedIds, excludedIds, model, seed, alternati
       evidenceScore, gameCounts, maxLegsInGame: Math.max(...Object.values(gameCounts)),
     };
   }).filter((ticket) => ticket.supported && Number.isFinite(ticket.probability))
-    .sort((a, b) => b.probability - a.probability || b.evidenceScore - a.evidenceScore)
-    .slice(0, alternatives);
+    .sort((a, b) => b.probability - a.probability || b.evidenceScore - a.evidenceScore);
+  return selectDistinctTickets(scored, alternatives, size);
 }
 
 function rescoreTicket(ticket, replacement, replacedLegId, model, seed) {
