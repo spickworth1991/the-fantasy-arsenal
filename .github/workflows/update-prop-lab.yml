@@ -1,0 +1,74 @@
+name: Refresh Prop Lab near kickoff
+
+on:
+  workflow_dispatch:
+    inputs:
+      window_minutes:
+        description: Only refresh games kicking off within this many minutes
+        required: false
+        default: "120"
+        type: string
+  schedule:
+    # These windows cover normal, international, Saturday, holiday, and
+    # primetime NFL kickoffs in both EDT and EST. The updater checks the saved
+    # schedule first and makes no provider request when no game is close.
+    - cron: "30 15,19,22,23 * 1-2,9-12 2-5"
+    - cron: "30 15,19,22 * 1-2,9-12 6"
+    - cron: "15 15,16 * 1-2,9-12 0"
+    - cron: "30 18,19,22,23 * 1-2,9-12 0"
+    - cron: "30 22,23 * 1-2,9-12 1"
+
+concurrency:
+  group: prop-lab-odds-refresh
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Refresh only games near kickoff
+        env:
+          SPORTSGAMEODDS_API_KEY: ${{ secrets.SPORTSGAMEODDS_API_KEY }}
+          WINDOW_MINUTES: ${{ inputs.window_minutes || '120' }}
+        shell: bash
+        run: npm run bets:update -- --window-minutes="$WINDOW_MINUTES"
+
+      - name: Evaluate frozen offers when the board changed
+        shell: bash
+        run: |
+          changes="$(git status --porcelain -- public/data/odds/nfl-props-snapshot.json public/data/odds/nfl-prop-board.json public/archive/prop-lab)"
+          if [ -z "$changes" ]; then
+            echo "No NFL matchup was inside the refresh window; evaluation is unchanged."
+            exit 0
+          fi
+          npm run bets:evaluate
+
+      - name: Commit refreshed Prop Lab data
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/odds/nfl-props-snapshot.json public/data/odds/nfl-prop-board.json public/data/odds/prop-lab-accuracy.json public/archive/prop-lab
+          if git diff --cached --quiet; then
+            echo "No Prop Lab changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: refresh Prop Lab $(date -u +%FT%H:%MZ)"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
