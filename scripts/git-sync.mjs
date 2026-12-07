@@ -34,6 +34,7 @@ function generatedDataFile(file) {
     normalized.startsWith("public/archive/") ||
     /^public\/data\/ballsville-stats-\d{4}\.json$/i.test(normalized) ||
     /^public\/data\/player-stock-drafters-\d{4}\.json$/i.test(normalized) ||
+    /^public\/data\/dfs\/[^/]+\.json$/i.test(normalized) ||
     /^public\/data\/odds\/(?:nfl-prop-board|nfl-props-snapshot|prop-lab-accuracy)\.json$/i.test(normalized) ||
     normalized === "public/data/sleeper-roster-percentages.json" ||
     /^public\/(?:[^/]+_cache|source-freshness|value-cache-version)\.json$/i.test(normalized) ||
@@ -99,6 +100,27 @@ function resolveGeneratedConflicts() {
     git(["add", "--", file]);
   }
   conflicts = conflicts.filter((file) => !ballsvilleConflicts.includes(file));
+  if (!conflicts.length) return true;
+
+  const dfsConflicts = conflicts.filter((file) =>
+    /^public\/data\/dfs\/[^/]+\.json$/i.test(file.replaceAll("\\", "/")),
+  );
+  if (dfsConflicts.length) {
+    console.log("DFS artifact conflict: rebuilding from the rebased source code and newest projection inputs.");
+    const rebuilt = spawnSync(process.execPath, ["--no-warnings", "./scripts/buildDfsContext.js"], {
+      cwd: process.cwd(),
+      encoding: "utf8",
+      stdio: "inherit",
+      env: process.env,
+      maxBuffer: 64 * 1024 * 1024,
+    });
+    if (rebuilt.status !== 0) {
+      console.error("DFS artifact rebuild failed; leaving the conflict for manual review.");
+      return false;
+    }
+    git(["add", "--", ...dfsConflicts]);
+  }
+  conflicts = conflicts.filter((file) => !dfsConflicts.includes(file));
   if (!conflicts.length) return true;
 
   const upstreamTime = freshnessTime(2);
