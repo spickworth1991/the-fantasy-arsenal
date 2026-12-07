@@ -17,6 +17,7 @@ const make = (position, index) => {
   };
 };
 const classicPlayers = [
+  { ...make("QB", 99), dkId: "backup-qb", playerId: "backup-qb", name: "Explicit QB3", projection: 99, p90: 120, depth: 3 },
   ...Array.from({ length: 9 }, (_, index) => make("QB", index)),
   ...Array.from({ length: 24 }, (_, index) => make("RB", index)),
   ...Array.from({ length: 36 }, (_, index) => make("WR", index)),
@@ -28,6 +29,7 @@ assert.equal(lastMessage.type, "lineups");
 assert.equal(lastMessage.lineups.length, 6);
 assert.ok(lastMessage.lineups.every((lineup) => lineup.rows.length === 9 && lineup.salary <= 50000));
 assert.ok(lastMessage.lineups.every((lineup) => Number.isFinite(lineup.winProbability)));
+assert.ok(lastMessage.lineups.every((lineup) => lineup.rows.every((row) => row.player.dkId !== "backup-qb")), "an explicit backup QB must never be recommended");
 
 const showdownPlayers = classicPlayers.filter((player) => ["QB", "RB", "WR", "TE", "DST"].includes(player.position)).slice(0, 42).map((player, index) => ({
   ...player, team: index % 2 ? "BUF" : "KC", opponent: index % 2 ? "KC" : "BUF", gameKey: "BUF-KC",

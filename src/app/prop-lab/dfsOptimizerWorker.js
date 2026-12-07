@@ -55,7 +55,7 @@ function makeCandidates(players, format, seed, constraints = {}) {
   const rules = DK_RULES[format];
   const random = randomFactory(seed);
   const locked = new Set(constraints.lockedIds || []), excluded = new Set(constraints.excludedIds || []);
-  const pool = players.filter((player) => !excluded.has(player.dkId) && player.available && !player.started && !(Number.isFinite(Date.parse(player.kickoff || "")) && Date.parse(player.kickoff) <= Date.now()) && Number(player.projection) > 0);
+  const pool = players.filter((player) => !excluded.has(player.dkId) && player.available && !(player.position === "QB" && Number.isFinite(Number(player.depth)) && Number(player.depth) > 1) && !player.started && !(Number.isFinite(Date.parse(player.kickoff || "")) && Date.parse(player.kickoff) <= Date.now()) && Number(player.projection) > 0);
   const candidates = new Map();
   const variants = format === "showdown" ? 18 : 22;
   for (let variant = 0; variant < variants; variant += 1) {
@@ -172,7 +172,7 @@ function swapOptions(lineup, targetId, allPlayers, format) {
   const target = lineup.rows[targetIndex];
   if (target.player.started || (Number.isFinite(Date.parse(target.player.kickoff || "")) && Date.parse(target.player.kickoff) <= Date.now())) return [];
   const currentIds = new Set(lineup.rows.map((row) => row.player.dkId));
-  return allPlayers.filter((player) => !currentIds.has(player.dkId) && !player.started && !(Number.isFinite(Date.parse(player.kickoff || "")) && Date.parse(player.kickoff) <= Date.now()) && eligibleFor(player, target.slot, format)).map((player) => {
+  return allPlayers.filter((player) => player.available && !(player.position === "QB" && Number.isFinite(Number(player.depth)) && Number(player.depth) > 1) && !currentIds.has(player.dkId) && !player.started && !(Number.isFinite(Date.parse(player.kickoff || "")) && Date.parse(player.kickoff) <= Date.now()) && eligibleFor(player, target.slot, format)).map((player) => {
     const rows = lineup.rows.map((row, index) => index === targetIndex ? { slot: target.slot, player } : row);
     const validation = validateDfsLineup(rows, format);
     if (!validation.valid) return null;
