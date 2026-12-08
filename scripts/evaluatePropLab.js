@@ -25,21 +25,34 @@ if (fs.existsSync(archiveRoot)) for (const seasonName of fs.readdirSync(archiveR
 }
 
 const historyBySeason = new Map();
+const scheduleBySeason = new Map();
+const normalizeTeam = (value) => String(value || "").toUpperCase() === "WAS" ? "WSH" : String(value || "").toUpperCase();
+const finalGame = (schedule, prediction) => {
+  const team = normalizeTeam(prediction.team);
+  const opponent = normalizeTeam(prediction.opponent);
+  const game = (schedule?.weeks || []).find((row) => Number(row.week) === Number(prediction.week))?.games?.find((row) => {
+    const teams = [normalizeTeam(row.home), normalizeTeam(row.away)];
+    return teams.includes(team) && (!opponent || teams.includes(opponent));
+  });
+  return Boolean(game?.completed || /FINAL/i.test(String(game?.status || "")));
+};
 const resultRows = [];
 for (const prediction of latestByOffer.values()) {
   if (!historyBySeason.has(prediction.season)) {
     const data = readJson(path.join(root, "public", "stats", "history", String(prediction.season), "sleeper.json"));
     historyBySeason.set(prediction.season, new Map((data?.players || []).map((player) => [String(player.player_id), player])));
+    scheduleBySeason.set(prediction.season, readJson(path.join(root, "public", "stats", "history", String(prediction.season), "schedule.json"), { weeks: [] }));
   }
   const player = historyBySeason.get(prediction.season).get(String(prediction.playerId));
   const stats = player?.weekly_stats?.[String(prediction.week)];
   const actual = number(stats?.[prediction.statKey]);
   let result = "pending";
-  if (stats && Number(stats.gp ?? stats.gms_active ?? 0) <= 0) result = "void";
-  else if (actual != null) result = actual === Number(prediction.line) ? "push" :
+  const gameIsFinal = finalGame(scheduleBySeason.get(prediction.season), prediction);
+  if (gameIsFinal && stats && Number(stats.gp ?? stats.gms_active ?? 0) <= 0) result = "void";
+  else if (gameIsFinal && actual != null) result = actual === Number(prediction.line) ? "push" :
     prediction.direction === "over" ? (actual > Number(prediction.line) ? "won" : "lost") :
       (actual < Number(prediction.line) ? "won" : "lost");
-  resultRows.push({ ...prediction, actual, result });
+  resultRows.push({ ...prediction, actual: gameIsFinal ? actual : null, result });
 }
 
 function summarize(rows) {

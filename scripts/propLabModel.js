@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 import { gzipSync } from "node:zlib";
+import { loadPropLabShadowArtifact, scorePropLabShadows } from "./propLabShadowModel.js";
 
 export const PROP_MARKETS = {
   player_pass_yds: { stat: "pass_yd", label: "Passing yards", positions: ["QB"] },
@@ -187,6 +188,7 @@ export function buildPropBoard({ root = process.cwd(), season = new Date().getUT
   if (!model.players.length) throw new Error(`Full ${season} stat-model shards are unavailable.`);
   const historicalSeasons = [season - 3, season - 2, season - 1, season].filter((year) => fs.existsSync(path.join(root, "public", "stats", "history", String(year), "sleeper.json")));
   const history = historicalSamples(root, historicalSeasons);
+  const shadowArtifact = loadPropLabShadowArtifact(root);
   const playersByName = new Map();
   model.players.forEach((player) => {
     const key = normalizeName(player.name);
@@ -232,6 +234,10 @@ export function buildPropBoard({ root = process.cwd(), season = new Date().getUT
     const gameKey = `${offer.eventId || `${offer.away}-${offer.home}-${offer.kickoff}`}`;
     const id = hash([offer.capturedAt, gameKey, player.player_id, definition.stat, offer.side, offer.line, offer.sportsbookKey].join("|"));
     if (estimate.probability < 0.5) continue;
+    const shadowModels = scorePropLabShadows({
+      artifact: shadowArtifact, incumbent: estimate.probability, sportsbookOdds: offer.price,
+      position: player.position, statKey: definition.stat, projection, line: offer.line, direction: offer.side,
+    });
     predictions.push({
       id, evaluationGroup: `${season}:${forecast.week}:${player.player_id}:${definition.stat}`,
       season, week: Number(forecast.week), gameKey, eventId: offer.eventId,
@@ -250,6 +256,7 @@ export function buildPropBoard({ root = process.cwd(), season = new Date().getUT
       opportunity: forecast.opportunity_projection || null, availability: forecast.availability || null,
       sportsbook: offer.sportsbook, sportsbookKey: offer.sportsbookKey, sportsbookOdds: offer.price,
       alternate: offer.alternate, deeplink: offer.deeplink,
+      shadowModels,
     });
   }
   const uniquePredictions = [...new Map(predictions.map((prediction) => [prediction.id, prediction])).values()];
@@ -259,6 +266,7 @@ export function buildPropBoard({ root = process.cwd(), season = new Date().getUT
     modelGeneratedAt: model.generated_at, modelVersion: model.model_version, modelBuildId: model.model_build_id,
     source: snapshot.provider, quota: snapshot.quota, historicalSeasons,
     dependencyModel: { source: "historical same-game normalized player-stat outcomes", pairs: history.dependencies },
+    shadowModel: shadowArtifact ? { modelVersion: shadowArtifact.modelVersion, trainedThroughWeek: shadowArtifact.evidenceThroughWeek, published: false } : null,
     predictionCount: uniquePredictions.length, rejectedCount: uniqueRejected.length, predictions: uniquePredictions, rejected: uniqueRejected.slice(0, 200),
   };
   const destination = path.join(root, "public", "data", "odds", "nfl-prop-board.json");

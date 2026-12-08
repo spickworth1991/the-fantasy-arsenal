@@ -35,6 +35,8 @@ backup.zip
 !/scripts/evaluateStatProjectionModel.js
 !/scripts/evaluateProjectionChallenger.js
 !/scripts/evaluateAllProjectionChallengers.js
+!/scripts/evaluatePropLabChallengers.mjs
+!/scripts/propLabShadowModel.js
 !/scripts/backfillProjectionChallenger.mjs
 !/scripts/promoteProjectionChallenger.js
 !/scripts/backtest-stat-model.mjs
