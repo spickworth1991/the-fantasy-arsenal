@@ -1,6 +1,6 @@
 {
   "source": "The Fantasy Arsenal forward challenger evaluator",
-  "generated_at": "2026-12-07T05:10:20.008Z",
+  "generated_at": "2026-12-08T05:09:39.812Z",
   "challenger": "manual-stat-trend-v1",
   "season": 2026,
   "definition_sha256": "62ea9cf0946c8b557dc157ad6a34fa1d2fae7d6952b4793993d7f722c6c90b3c",
@@ -12,32 +12,33 @@
     "combined_adaptation_manual"
   ],
   "completed_forward_test_weeks": [
-    12
+    12,
+    13
   ],
-  "completed_forward_test_week_count": 1,
+  "completed_forward_test_week_count": 2,
   "required_forward_test_weeks": 4,
   "required_forward_player_games": 600,
-  "remaining_forward_test_weeks": 3,
-  "paired_games": 196,
-  "total_available_paired_games": 1433,
+  "remaining_forward_test_weeks": 2,
+  "paired_games": 220,
+  "total_available_paired_games": 1457,
   "metrics_by_arm": {
     "incumbent": {
-      "sample": 196,
-      "mae": 7.1692,
-      "rmse": 9.4136,
-      "bias": 0.4622
+      "sample": 220,
+      "mae": 7.1789,
+      "rmse": 9.3188,
+      "bias": 0.7535
     },
     "manual_stat_trend": {
-      "sample": 196,
-      "mae": 6.493,
-      "rmse": 8.7406,
-      "bias": -0.6664
+      "sample": 220,
+      "mae": 6.4579,
+      "rmse": 8.5837,
+      "bias": -0.3611
     },
     "combined_adaptation_manual": {
-      "sample": 196,
-      "mae": 6.4008,
-      "rmse": 8.5409,
-      "bias": -0.8584
+      "sample": 220,
+      "mae": 6.3672,
+      "rmse": 8.4052,
+      "bias": -0.5604
     }
   },
   "retrospective_evidence": {
@@ -77,102 +78,102 @@
   "by_position": {
     "QB": {
       "incumbent": {
-        "sample": 25,
-        "mae": 8.0284,
-        "rmse": 9.874,
-        "bias": 2.7971
+        "sample": 28,
+        "mae": 7.9758,
+        "rmse": 9.8538,
+        "bias": 3.2644
       },
       "manual_stat_trend": {
-        "sample": 25,
-        "mae": 6.8056,
-        "rmse": 8.6345,
-        "bias": 1.9592
+        "sample": 28,
+        "mae": 6.8207,
+        "rmse": 8.6307,
+        "bias": 2.4935
       },
       "combined_adaptation_manual": {
-        "sample": 25,
-        "mae": 6.6788,
-        "rmse": 8.1068,
-        "bias": 1.1968
+        "sample": 28,
+        "mae": 6.6214,
+        "rmse": 8.0101,
+        "bias": 1.7268
       }
     },
     "RB": {
       "incumbent": {
-        "sample": 48,
-        "mae": 9.6371,
-        "rmse": 12.981,
-        "bias": -3.3663
+        "sample": 54,
+        "mae": 9.3405,
+        "rmse": 12.5735,
+        "bias": -2.94
       },
       "manual_stat_trend": {
-        "sample": 48,
-        "mae": 8.717,
-        "rmse": 12.2432,
-        "bias": -4.6665
+        "sample": 54,
+        "mae": 8.3554,
+        "rmse": 11.7839,
+        "bias": -4.2491
       },
       "combined_adaptation_manual": {
-        "sample": 48,
-        "mae": 8.4065,
-        "rmse": 11.8495,
-        "bias": -5.0534
+        "sample": 54,
+        "mae": 8.0891,
+        "rmse": 11.4831,
+        "bias": -4.6636
       }
     },
     "WR": {
       "incumbent": {
-        "sample": 70,
-        "mae": 6.8854,
-        "rmse": 8.4626,
-        "bias": 1.6232
+        "sample": 79,
+        "mae": 7.0764,
+        "rmse": 8.5864,
+        "bias": 2.0713
       },
       "manual_stat_trend": {
-        "sample": 70,
-        "mae": 6.3362,
-        "rmse": 7.8795,
-        "bias": 0.2416
+        "sample": 79,
+        "mae": 6.4031,
+        "rmse": 7.8483,
+        "bias": 0.6787
       },
       "combined_adaptation_manual": {
-        "sample": 70,
-        "mae": 6.3362,
-        "rmse": 7.8795,
-        "bias": 0.2416
+        "sample": 79,
+        "mae": 6.4031,
+        "rmse": 7.8483,
+        "bias": 0.6787
       }
     },
     "TE": {
       "incumbent": {
-        "sample": 31,
-        "mae": 5.8045,
-        "rmse": 6.7394,
-        "bias": 2.4567
+        "sample": 34,
+        "mae": 5.8656,
+        "rmse": 6.7238,
+        "bias": 2.0181
       },
       "manual_stat_trend": {
-        "sample": 31,
-        "mae": 5.1798,
-        "rmse": 6.0824,
-        "bias": 1.13
+        "sample": 34,
+        "mae": 5.2804,
+        "rmse": 6.1169,
+        "bias": 0.7561
       },
       "combined_adaptation_manual": {
-        "sample": 31,
-        "mae": 5.1798,
-        "rmse": 6.0824,
-        "bias": 1.13
+        "sample": 34,
+        "mae": 5.2804,
+        "rmse": 6.1169,
+        "bias": 0.7561
       }
     },
     "K": {
       "incumbent": {
-        "sample": 22,
-        "mae": 3.6347,
-        "rmse": 4.3802,
-        "bias": -0.3425
+        "sample": 25,
+        "mae": 3.7276,
+        "rmse": 4.4153,
+        "bias": 0.035
       },
       "manual_stat_trend": {
-        "sample": 22,
-        "mae": 3.6347,
-        "rmse": 4.3802,
-        "bias": -0.3425
+        "sample": 25,
+        "mae": 3.7276,
+        "rmse": 4.4153,
+        "bias": 0.035
       },
       "combined_adaptation_manual": {
-        "sample": 22,
-        "mae": 3.6347,
-        "rmse": 4.3802,
-        "bias": -0.3425
+        "sample": 25,
+        "mae": 3.7276,
+        "rmse": 4.4153,
+        "bias": 0.035
       }
     }
   },
@@ -192,17 +193,17 @@
   "arm_decisions": {
     "manual_stat_trend": {
       "metrics": {
-        "sample": 196,
-        "mae": 6.493,
-        "rmse": 8.7406,
-        "bias": -0.6664
+        "sample": 220,
+        "mae": 6.4579,
+        "rmse": 8.5837,
+        "bias": -0.3611
       },
       "comparison_arm": "incumbent",
-      "mae_improvement": 0.6762,
-      "mae_improvement_rate": 0.0943,
-      "rmse_change": -0.673,
-      "rmse_change_rate": -0.0715,
-      "bias_absolute_change": 0.2042,
+      "mae_improvement": 0.721,
+      "mae_improvement_rate": 0.1004,
+      "rmse_change": -0.7351,
+      "rmse_change_rate": -0.0789,
+      "bias_absolute_change": -0.3924,
       "position_regressions": [],
       "affected_metrics": null,
       "affected_mae_change_rate": 0,
@@ -213,17 +214,17 @@
     },
     "combined_adaptation_manual": {
       "metrics": {
-        "sample": 196,
-        "mae": 6.4008,
-        "rmse": 8.5409,
-        "bias": -0.8584
+        "sample": 220,
+        "mae": 6.3672,
+        "rmse": 8.4052,
+        "bias": -0.5604
       },
       "comparison_arm": "incumbent",
-      "mae_improvement": 0.7684,
-      "mae_improvement_rate": 0.1072,
-      "rmse_change": -0.8727,
-      "rmse_change_rate": -0.0927,
-      "bias_absolute_change": 0.3962,
+      "mae_improvement": 0.8117,
+      "mae_improvement_rate": 0.1131,
+      "rmse_change": -0.9136,
+      "rmse_change_rate": -0.098,
+      "bias_absolute_change": -0.1931,
       "position_regressions": [],
       "affected_metrics": null,
       "affected_mae_change_rate": 0,
@@ -247,5 +248,5 @@
     "minimum_role_absence_events": 8,
     "minimum_role_affected_player_games": 30
   },
-  "note": "1/4 fully final completed weeks captured; 3 remaining."
+  "note": "2/4 fully final completed weeks captured; 2 remaining."
 }
