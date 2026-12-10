@@ -54,6 +54,9 @@ export async function ensurePropSchema(db) {
   )`).run();
   await db.prepare(`CREATE INDEX IF NOT EXISTS arsenal_prop_tickets_account
     ON arsenal_prop_tickets(account_id, created_at DESC)`).run();
+  try {
+    await db.prepare(`ALTER TABLE arsenal_prop_tickets ADD COLUMN source TEXT NOT NULL DEFAULT 'arsenal'`).run();
+  } catch {}
   await db.prepare(`CREATE TABLE IF NOT EXISTS arsenal_prop_ticket_legs (
     ticket_id TEXT NOT NULL,
     leg_index INTEGER NOT NULL,
@@ -280,7 +283,7 @@ export async function POST(request) {
     const now = Date.now();
     const id = crypto.randomUUID();
     const legs = Array.isArray(body.legs) ? body.legs.slice(0, 25) : [];
-    if (legs.length > 1) {
+    if (legs.length) {
       const recommendationId = String(body.recommendationId || body.id || "").slice(0, 160) || null;
       const season = Number(body.season);
       const week = Number(body.week);
@@ -290,9 +293,10 @@ export async function POST(request) {
         return new NextResponse("This ticket does not have a valid frozen sportsbook capture.", { status: 409 });
       if (!Number.isFinite(season) || !Number.isFinite(week) || !Number.isFinite(probability) || legs.some((leg) => !leg.playerId || !leg.statKey || !["over", "under"].includes(leg.direction) || !Number.isFinite(Number(leg.line)) || Date.parse(leg.kickoff || "") <= now))
         return new NextResponse("Invalid structured prop ticket.", { status: 400 });
+      const source = body.source === "user" ? "user" : "arsenal";
       const ticketStatements = [db.prepare(`INSERT INTO arsenal_prop_tickets
-        (ticket_id,account_id,recommendation_id,season,week,sportsbook,leg_count,model_probability,evidence_score,sportsbook_odds,stake,result,created_at)
-        VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)`).bind(id, account.account_id, recommendationId, season, week, String(body.sportsbook || "DraftKings").slice(0, 40), legs.length, probability, Number(body.evidenceScore || 0), body.actualTicketOdds == null || body.actualTicketOdds === "" ? null : Math.round(Number(body.actualTicketOdds)), Math.max(0.01, Number(body.stake) || 10), "pending", now)];
+        (ticket_id,account_id,recommendation_id,season,week,sportsbook,leg_count,model_probability,evidence_score,sportsbook_odds,stake,result,created_at,source)
+        VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)`).bind(id, account.account_id, recommendationId, season, week, String(body.sportsbook || "DraftKings").slice(0, 40), legs.length, probability, Number(body.evidenceScore || 0), body.actualTicketOdds == null || body.actualTicketOdds === "" ? null : Math.round(Number(body.actualTicketOdds)), Math.max(0.01, Number(body.stake) || 10), "pending", now, source)];
       legs.forEach((leg, index) => ticketStatements.push(db.prepare(`INSERT INTO arsenal_prop_ticket_legs
         (ticket_id,leg_index,prediction_id,event_id,kickoff,player_id,player_name,team,opponent,stat_key,stat_label,direction,line,model_projection,model_probability,evidence_score,historical_sample,sportsbook_odds,model_version,captured_at,result)
         VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)`).bind(id, index, String(leg.id || "").slice(0, 160), String(leg.eventId || "").slice(0, 100), String(leg.kickoff || ""), String(leg.playerId), String(leg.playerName || "").slice(0, 100), String(leg.team || "").slice(0, 10), String(leg.opponent || "").slice(0, 10), String(leg.statKey).slice(0, 40), String(leg.statLabel || "").slice(0, 80), leg.direction, Number(leg.line), Number(leg.projection || 0), Number(leg.probability || 0), Number(leg.evidenceScore || 0), Number(leg.historicalSample || 0), Number(leg.sportsbookOdds || 0), String(leg.modelVersion || body.modelVersion || "").slice(0, 80), String(leg.capturedAt || body.capturedAt || ""), "pending")));
