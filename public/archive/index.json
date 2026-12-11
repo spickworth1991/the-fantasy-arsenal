@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-10T05:08:57.243Z",
+  "updated_at": "2026-12-11T05:08:51.600Z",
   "archives": [
+    {
+      "date": "2026-12-11",
+      "created_at": "2026-12-11T05:08:51.600Z",
+      "season": 2026,
+      "manifest": "manifest_2026-12-11.json",
+      "files": 20,
+      "partial_update": false,
+      "stale_sources": []
+    },
     {
       "date": "2026-12-10",
       "created_at": "2026-12-10T05:08:57.243Z",

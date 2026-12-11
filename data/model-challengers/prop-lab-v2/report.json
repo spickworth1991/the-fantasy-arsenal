@@ -1,179 +1,180 @@
 {
-  "generatedAt": "2026-12-10T05:10:54.525Z",
+  "generatedAt": "2026-12-11T05:10:36.026Z",
   "methodology": "Chronological weekly replay. Every target offer is scored using only frozen projection errors and settled offers from earlier weeks. Alternate lines are equally weighted within player-game-market groups.",
   "completedWeeks": [
     3,
     4,
-    13
+    13,
+    14
   ],
-  "statProjectionRows": 6313,
-  "settledOffers": 2779,
+  "statProjectionRows": 6345,
+  "settledOffers": 2870,
   "arms": {
     "incumbent": {
-      "observations": 2779,
-      "groups": 903,
-      "brier": 0.2473,
-      "logLoss": 0.76566,
-      "calibrationError": 0.10382,
-      "averagePredicted": 0.7309,
-      "actualHitRate": 0.6496
+      "observations": 2870,
+      "groups": 936,
+      "brier": 0.24574,
+      "logLoss": 0.76481,
+      "calibrationError": 0.10327,
+      "averagePredicted": 0.7335,
+      "actualHitRate": 0.6539
     },
     "residualDistributionV2": {
-      "observations": 2779,
-      "groups": 903,
-      "brier": 0.22094,
-      "logLoss": 0.64081,
-      "calibrationError": 0.07506,
-      "averagePredicted": 0.6686,
-      "actualHitRate": 0.6496
+      "observations": 2870,
+      "groups": 936,
+      "brier": 0.21777,
+      "logLoss": 0.63293,
+      "calibrationError": 0.07045,
+      "averagePredicted": 0.6707,
+      "actualHitRate": 0.6539
     },
     "marketCalibrationV1": {
-      "observations": 2779,
-      "groups": 903,
-      "brier": 0.20395,
-      "logLoss": 0.59172,
-      "calibrationError": 0.02261,
-      "averagePredicted": 0.6599,
-      "actualHitRate": 0.6496
+      "observations": 2870,
+      "groups": 936,
+      "brier": 0.20291,
+      "logLoss": 0.58925,
+      "calibrationError": 0.02106,
+      "averagePredicted": 0.6586,
+      "actualHitRate": 0.6539
     },
     "combinedV1": {
-      "observations": 2779,
-      "groups": 903,
-      "brier": 0.20266,
-      "logLoss": 0.59003,
-      "calibrationError": 0.05488,
-      "averagePredicted": 0.6103,
-      "actualHitRate": 0.6496
+      "observations": 2870,
+      "groups": 936,
+      "brier": 0.20185,
+      "logLoss": 0.58811,
+      "calibrationError": 0.06044,
+      "averagePredicted": 0.6093,
+      "actualHitRate": 0.6539
     }
   },
   "highChance": {
     "incumbent": {
       "at80": {
-        "observations": 809,
-        "groups": 567,
-        "brier": 0.20355,
-        "logLoss": 0.71562,
-        "calibrationError": 0.12498,
-        "averagePredicted": 0.8945,
-        "actualHitRate": 0.7695,
+        "observations": 844,
+        "groups": 591,
+        "brier": 0.20318,
+        "logLoss": 0.71778,
+        "calibrationError": 0.12529,
+        "averagePredicted": 0.8957,
+        "actualHitRate": 0.7704,
         "threshold": 0.8,
-        "selectionRate": 0.2911
+        "selectionRate": 0.2941
       },
       "at85": {
-        "observations": 553,
-        "groups": 434,
-        "brier": 0.22026,
-        "logLoss": 0.78721,
-        "calibrationError": 0.16954,
-        "averagePredicted": 0.9223,
-        "actualHitRate": 0.7528,
+        "observations": 580,
+        "groups": 454,
+        "brier": 0.21903,
+        "logLoss": 0.78762,
+        "calibrationError": 0.16856,
+        "averagePredicted": 0.9234,
+        "actualHitRate": 0.7549,
         "threshold": 0.85,
-        "selectionRate": 0.199
+        "selectionRate": 0.2021
       },
       "at90": {
-        "observations": 340,
-        "groups": 288,
-        "brier": 0.23426,
-        "logLoss": 0.88714,
-        "calibrationError": 0.20171,
-        "averagePredicted": 0.9494,
-        "actualHitRate": 0.7477,
+        "observations": 363,
+        "groups": 305,
+        "brier": 0.23363,
+        "logLoss": 0.8884,
+        "calibrationError": 0.20154,
+        "averagePredicted": 0.9502,
+        "actualHitRate": 0.7486,
         "threshold": 0.9,
-        "selectionRate": 0.1223
+        "selectionRate": 0.1265
       }
     },
     "residualDistributionV2": {
       "at80": {
-        "observations": 902,
-        "groups": 541,
-        "brier": 0.13732,
-        "logLoss": 0.44833,
-        "calibrationError": 0.02575,
-        "averagePredicted": 0.8618,
-        "actualHitRate": 0.8361,
+        "observations": 943,
+        "groups": 562,
+        "brier": 0.13331,
+        "logLoss": 0.43811,
+        "calibrationError": 0.01983,
+        "averagePredicted": 0.8616,
+        "actualHitRate": 0.8418,
         "threshold": 0.8,
-        "selectionRate": 0.3246
+        "selectionRate": 0.3286
       },
       "at85": {
-        "observations": 473,
-        "groups": 304,
-        "brier": 0.1101,
-        "logLoss": 0.38073,
-        "calibrationError": 0.02345,
+        "observations": 493,
+        "groups": 317,
+        "brier": 0.10604,
+        "logLoss": 0.36953,
+        "calibrationError": 0.01832,
         "averagePredicted": 0.8981,
-        "actualHitRate": 0.8746,
+        "actualHitRate": 0.8798,
         "threshold": 0.85,
-        "selectionRate": 0.1702
+        "selectionRate": 0.1718
       },
       "at90": {
-        "observations": 231,
-        "groups": 179,
-        "brier": 0.10344,
-        "logLoss": 0.36638,
-        "calibrationError": 0.03822,
-        "averagePredicted": 0.9228,
-        "actualHitRate": 0.8845,
+        "observations": 240,
+        "groups": 187,
+        "brier": 0.09932,
+        "logLoss": 0.35445,
+        "calibrationError": 0.033,
+        "averagePredicted": 0.9225,
+        "actualHitRate": 0.8895,
         "threshold": 0.9,
-        "selectionRate": 0.0831
+        "selectionRate": 0.0836
       }
     },
     "marketCalibrationV1": {
       "at80": {
-        "observations": 667,
-        "groups": 466,
-        "brier": 0.09665,
-        "logLoss": 0.33931,
-        "calibrationError": 0.02195,
-        "averagePredicted": 0.869,
-        "actualHitRate": 0.8909,
+        "observations": 692,
+        "groups": 480,
+        "brier": 0.09443,
+        "logLoss": 0.33374,
+        "calibrationError": 0.02529,
+        "averagePredicted": 0.8688,
+        "actualHitRate": 0.8941,
         "threshold": 0.8,
-        "selectionRate": 0.24
+        "selectionRate": 0.2411
       },
       "at85": {
-        "observations": 409,
-        "groups": 332,
-        "brier": 0.07832,
-        "logLoss": 0.28734,
-        "calibrationError": 0.01447,
-        "averagePredicted": 0.8987,
-        "actualHitRate": 0.9132,
+        "observations": 424,
+        "groups": 342,
+        "brier": 0.07633,
+        "logLoss": 0.28198,
+        "calibrationError": 0.01692,
+        "averagePredicted": 0.8988,
+        "actualHitRate": 0.9157,
         "threshold": 0.85,
-        "selectionRate": 0.1472
+        "selectionRate": 0.1477
       },
       "at90": {
-        "observations": 188,
-        "groups": 171,
-        "brier": 0.04451,
-        "logLoss": 0.18742,
-        "calibrationError": 0.0255,
-        "averagePredicted": 0.9277,
-        "actualHitRate": 0.9532,
+        "observations": 196,
+        "groups": 179,
+        "brier": 0.0428,
+        "logLoss": 0.1827,
+        "calibrationError": 0.02786,
+        "averagePredicted": 0.9274,
+        "actualHitRate": 0.9553,
         "threshold": 0.9,
-        "selectionRate": 0.0677
+        "selectionRate": 0.0683
       }
     },
     "combinedV1": {
       "at80": {
-        "observations": 551,
-        "groups": 411,
-        "brier": 0.08778,
-        "logLoss": 0.32316,
-        "calibrationError": 0.06544,
-        "averagePredicted": 0.8413,
-        "actualHitRate": 0.9067,
+        "observations": 570,
+        "groups": 423,
+        "brier": 0.08599,
+        "logLoss": 0.31876,
+        "calibrationError": 0.06795,
+        "averagePredicted": 0.8414,
+        "actualHitRate": 0.9094,
         "threshold": 0.8,
-        "selectionRate": 0.1983
+        "selectionRate": 0.1986
       },
       "at85": {
-        "observations": 198,
-        "groups": 183,
-        "brier": 0.05249,
-        "logLoss": 0.22851,
-        "calibrationError": 0.07739,
-        "averagePredicted": 0.8734,
-        "actualHitRate": 0.9508,
+        "observations": 207,
+        "groups": 192,
+        "brier": 0.05077,
+        "logLoss": 0.22408,
+        "calibrationError": 0.07964,
+        "averagePredicted": 0.8735,
+        "actualHitRate": 0.9531,
         "threshold": 0.85,
-        "selectionRate": 0.0712
+        "selectionRate": 0.0721
       },
       "at90": {
         "observations": 19,
@@ -184,92 +185,92 @@
         "averagePredicted": 0.9069,
         "actualHitRate": 1,
         "threshold": 0.9,
-        "selectionRate": 0.0068
+        "selectionRate": 0.0066
       }
     }
   },
   "byDirection": {
     "over": {
       "incumbent": {
-        "observations": 2149,
-        "groups": 712,
-        "brier": 0.17911,
-        "logLoss": 0.53667,
-        "calibrationError": 0.07117,
-        "averagePredicted": 0.697,
-        "actualHitRate": 0.7677
+        "observations": 2220,
+        "groups": 734,
+        "brier": 0.17728,
+        "logLoss": 0.53229,
+        "calibrationError": 0.07417,
+        "averagePredicted": 0.6975,
+        "actualHitRate": 0.7716
       },
       "residualDistributionV2": {
-        "observations": 2149,
-        "groups": 712,
-        "brier": 0.17497,
-        "logLoss": 0.53256,
-        "calibrationError": 0.03664,
-        "averagePredicted": 0.7557,
-        "actualHitRate": 0.7677
+        "observations": 2220,
+        "groups": 734,
+        "brier": 0.17211,
+        "logLoss": 0.52558,
+        "calibrationError": 0.03553,
+        "averagePredicted": 0.7564,
+        "actualHitRate": 0.7716
       },
       "marketCalibrationV1": {
-        "observations": 2149,
-        "groups": 712,
-        "brier": 0.16426,
-        "logLoss": 0.50195,
-        "calibrationError": 0.06532,
+        "observations": 2220,
+        "groups": 734,
+        "brier": 0.16252,
+        "logLoss": 0.49792,
+        "calibrationError": 0.0688,
         "averagePredicted": 0.7081,
-        "actualHitRate": 0.7677
+        "actualHitRate": 0.7716
       },
       "combinedV1": {
-        "observations": 2149,
-        "groups": 712,
-        "brier": 0.16536,
-        "logLoss": 0.50699,
-        "calibrationError": 0.06336,
-        "averagePredicted": 0.7082,
-        "actualHitRate": 0.7677
+        "observations": 2220,
+        "groups": 734,
+        "brier": 0.16352,
+        "logLoss": 0.50288,
+        "calibrationError": 0.06705,
+        "averagePredicted": 0.7078,
+        "actualHitRate": 0.7716
       }
     },
     "under": {
       "incumbent": {
-        "observations": 630,
-        "groups": 585,
-        "brier": 0.33108,
-        "logLoss": 1.00499,
-        "calibrationError": 0.25226,
-        "averagePredicted": 0.7258,
-        "actualHitRate": 0.4735
+        "observations": 650,
+        "groups": 605,
+        "brier": 0.33017,
+        "logLoss": 1.00745,
+        "calibrationError": 0.25235,
+        "averagePredicted": 0.73,
+        "actualHitRate": 0.4777
       },
       "residualDistributionV2": {
-        "observations": 630,
-        "groups": 585,
-        "brier": 0.2825,
-        "logLoss": 0.78068,
-        "calibrationError": 0.16623,
-        "averagePredicted": 0.4777,
-        "actualHitRate": 0.4735
+        "observations": 650,
+        "groups": 605,
+        "brier": 0.28011,
+        "logLoss": 0.77479,
+        "calibrationError": 0.16046,
+        "averagePredicted": 0.4818,
+        "actualHitRate": 0.4777
       },
       "marketCalibrationV1": {
-        "observations": 630,
-        "groups": 585,
-        "brier": 0.26415,
-        "logLoss": 0.72622,
-        "calibrationError": 0.12042,
-        "averagePredicted": 0.5863,
-        "actualHitRate": 0.4735
+        "observations": 650,
+        "groups": 605,
+        "brier": 0.26383,
+        "logLoss": 0.72544,
+        "calibrationError": 0.116,
+        "averagePredicted": 0.5844,
+        "actualHitRate": 0.4777
       },
       "combinedV1": {
-        "observations": 630,
-        "groups": 585,
-        "brier": 0.25839,
-        "logLoss": 0.71363,
-        "calibrationError": 0.08045,
-        "averagePredicted": 0.443,
-        "actualHitRate": 0.4735
+        "observations": 650,
+        "groups": 605,
+        "brier": 0.25875,
+        "logLoss": 0.71425,
+        "calibrationError": 0.08483,
+        "averagePredicted": 0.4432,
+        "actualHitRate": 0.4777
       }
     }
   },
   "promotion": {
-    "status": "shadow_only",
+    "status": "eligible_for_review",
     "reasons": [
-      "3 completed offer weeks available",
+      "4 completed offer weeks available",
       "Combined Brier improved",
       "Combined log loss improved",
       "Combined calibration improved"
