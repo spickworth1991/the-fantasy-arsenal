@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-12",
+  "created_at": "2026-12-12T05:09:07.258Z",
+  "season": 2026,
+  "compression": "gzip",
+  "partial_update": false,
+  "stale_sources": [],
+  "files": [
+    {
+      "source": "fantasycalc_cache.json",
+      "file": "fantasycalc_cache_2026-12-12.json.gz",
+      "bytes": 205820,
+      "source_updated_at": null,
+      "source_sha256": "6b1efa2691ade1cae86fcab1821d57e9f999ee878372ab4e337e05ac1d1b4545",
+      "archive_sha256": "a21d382d188acd7f828d4f68af27688eb7394a317ea2b9f03526da94d652c96e"
+    },
+    {
+      "source": "dynastyprocess_cache.json",
+      "file": "dynastyprocess_cache_2026-12-12.json.gz",
+      "bytes": 10561,
+      "source_updated_at": null,
+      "source_sha256": "394ad1cbbbf2070974dd92e631a6aa905f5b4e41498cf0a78c4c74be7a36a3ed",
+      "archive_sha256": "ea9bad1ddc6b5fa336990ddc5ba96cfe9157fa8ae15a731c3a320e825d3bb838"
+    },
+    {
+      "source": "ktc_cache.json",
+      "file": "ktc_cache_2026-12-12.json.gz",
+      "bytes": 18310,
+      "source_updated_at": "2026-12-12T05:06:54.476Z",
+      "source_sha256": "ae3171273f6689f7f3124b81bc6ed5b70bdab9655157ec32af322657984253b7",
+      "archive_sha256": "dd5d076a543d13f256e44d3f7d3371d33aa8aed3a15aa1eac21bc65bcc83cedd"
+    },
+    {
+      "source": "fantasynav_cache.json",
+      "file": "fantasynav_cache_2026-12-12.json.gz",
+      "bytes": 40389,
+      "source_updated_at": null,
+      "source_sha256": "30bca940d1772f6989ba4969a65e9d182157d8552029255fcfeeac185dc9ecee",
+      "archive_sha256": "5653a650e3bb5d3fea764e67ef8ea70bc08f74b4c7e7780d149afd8f838b6583"
+    },
+    {
+      "source": "fantasypros_cache.json",
+      "file": "fantasypros_cache_2026-12-12.json.gz",
+      "bytes": 12438,
+      "source_updated_at": "2026-12-12T05:06:56.140Z",
+      "source_sha256": "2e62a574d262418197fd99d8b36a090ccbd3c0ce3eef59eacc5fe92d76210337",
+      "archive_sha256": "9e01c13f09787d745b4f793355024eaba5968916915dacbcc049d410478af94d"
+    },
+    {
+      "source": "fantasypros_ecr_cache.json",
+      "file": "fantasypros_ecr_cache_2026-12-12.json.gz",
+      "bytes": 254724,
+      "source_updated_at": "2026-12-12T05:06:56.313Z",
+      "source_sha256": "a3246c48c3eac70495db1f403deb357e3bf65428b6b02b3f16f4561794e9ed09",
+      "archive_sha256": "886a3da77afbb157409f5bb4b60d1134ad846ec186690aa39979298382a941b3"
+    },
+    {
+      "source": "idynastyp_cache.json",
+      "file": "idynastyp_cache_2026-12-12.json.gz",
+      "bytes": 21374,
+      "source_updated_at": null,
+      "source_sha256": "d674c7a97052ee0455e8d92ab7fa8deaaf080e311ae57a0d4c7ed1b922e91a50",
+      "archive_sha256": "92f966d8ae04b5e5bf187d058827ab7fdc37bc895b961628f6fc04570c14bd7a"
+    },
+    {
+      "source": "idpshow_cache.json",
+      "file": "idpshow_cache_2026-12-12.json.gz",
+      "bytes": 31001,
+      "source_updated_at": "2026-12-12T05:07:52.358Z",
+      "source_sha256": "34bf1ae39f1383104ea32eb7ff7839c7b1e613e0040460b7b5a5d6b798c3a789",
+      "archive_sha256": "6748f8146afb81a2762a0a31ed38165283e8d8fcabbe8b9cece070223c150e91"
+    },
+    {
+      "source": "stickypicky_cache.json",
+      "file": "stickypicky_cache_2026-12-12.json.gz",
+      "bytes": 81098,
+      "source_updated_at": null,
+      "source_sha256": "9960dc6f18b771e9d9a5ea71795963c2cd0f2faf64a474744e5af4da81bb6d80",
+      "archive_sha256": "d22b8ea650aba4c99c31040c34e7fbcbf36b370cd13afa1bc867828cb35cf30e"
+    },
+    {
+      "source": "projections_2026.json",
+      "file": "projections_2026_2026-12-12.json.gz",
+      "bytes": 11705,
+      "source_updated_at": "2026-12-12T05:07:52.933Z",
+      "source_sha256": "0ccd147d1184483eff3fed7ae2d8d9c2585d330d0e43d969f5e2bdd3c9bf5ec5",
+      "archive_sha256": "b8fcfb65a469af4c4ae8d883fa6dfba8b3e4cf944e6a95348d67a2c45f545eaf"
+    },
+    {
+      "source": "projections_espn_2026.json",
+      "file": "projections_espn_2026_2026-12-12.json.gz",
+      "bytes": 32526,
+      "source_updated_at": "2026-12-12T05:08:16.975Z",
+      "source_sha256": "af9de29b632bbb1ee46ea15e7df79c586caebc2c22f83fe93e5d4eeaa000ccd8",
+      "archive_sha256": "a8e260b5eece731a1208c7713c9cb5b882e1932122c0165fbc039ee8f6c8cb3b"
+    },
+    {
+      "source": "projections_cbs_2026.json",
+      "file": "projections_cbs_2026_2026-12-12.json.gz",
+      "bytes": 20844,
+      "source_updated_at": "2026-12-12T05:08:44.430Z",
+      "source_sha256": "64206946a9b5c426f636072285fd3505c569d6b8b0616237c981639815212d67",
+      "archive_sha256": "caddcf935745a1c456e76512d3afed5e93688486aead101cd58d62baa99594a7"
+    },
+    {
+      "source": "projections_cbs_weekly_2026.json",
+      "file": "projections_cbs_weekly_2026_2026-12-12.json.gz",
+      "bytes": 11433,
+      "source_updated_at": "2026-12-12T05:08:44.434Z",
+      "source_sha256": "e8461ff0abed9b0244b7b332edb2dfd878e60b324d172f39eec9b82c684ab410",
+      "archive_sha256": "27bacf133b06f7121d6131ed333ff0a8f6fa312d2e2374859c507bd12886029d"
+    },
+    {
+      "source": "projections_sleeper_2026.json",
+      "file": "projections_sleeper_2026_2026-12-12.json.gz",
+      "bytes": 632180,
+      "source_updated_at": "2026-12-12T05:07:53.723Z",
+      "source_sha256": "74c0b0b371cfac09caaada716b9696c46af5174b51d8410d731707b56180fef3",
+      "archive_sha256": "83da47cb2e2c9953861342158d16534c25a1b9acf5fc634dec892d2c5fe13bcc"
+    },
+    {
+      "source": "projections_fantasysharks_2026.json",
+      "file": "projections_fantasysharks_2026_2026-12-12.json.gz",
+      "bytes": 51376,
+      "source_updated_at": "2026-12-12T05:08:11.092Z",
+      "source_sha256": "19a8feeeb0c8b3520be8e80dc0f88059a6edeb7ca36e3c7b8eaedceadec24e58",
+      "archive_sha256": "d6c495cd372261c4cf3852fefbba9203c2a921f3117aa6b9023bcbd7d1954f21"
+    },
+    {
+      "source": "projections_draftsharks_2026.json",
+      "file": "projections_draftsharks_2026_2026-12-12.json.gz",
+      "bytes": 49172,
+      "source_updated_at": "2026-12-12T05:08:11.871Z",
+      "source_sha256": "feedffb8a73056586e375a633c193c42a742fe134f19fd36f38d2e2ee7862c9f",
+      "archive_sha256": "4d77d4bd4d16f0cf15e70ead93933578c3d470591b5de3e0cfc147ccd9abe9db"
+    },
+    {
+      "source": "projections_fantasypros_2026.json",
+      "file": "projections_fantasypros_2026_2026-12-12.json.gz",
+      "bytes": 51083,
+      "source_updated_at": "2026-12-12T05:08:12.162Z",
+      "source_sha256": "61b3a0d652068f1ab9b0bb87c3555fc1dfebe6a19e206504cb8ab0ba212ed1bd",
+      "archive_sha256": "f86fc3b5fcb8e782e1fa607387fb72b49668bdd8530de6138aa81c77e65dbc4a"
+    },
+    {
+      "source": "projections_thefantasyarsenal_2026.json",
+      "file": "projections_thefantasyarsenal_2026_2026-12-12.json.gz",
+      "bytes": 151543,
+      "source_updated_at": "2026-12-12T05:09:05.203Z",
+      "source_sha256": "1850f01675c0c634c24398abbab9c8ba4bf899173d84d87cf243bd1260014a1c",
+      "archive_sha256": "6810af34f73a87ff8f770479f600aea7ffb0c89ee1303b2f350341d6d55c8178"
+    },
+    {
+      "source": "projections_thefantasyarsenal_model_2026.json",
+      "file": "projections_thefantasyarsenal_model_2026_2026-12-12.json.gz",
+      "bytes": 392733,
+      "source_updated_at": "2026-12-12T05:09:02.789Z",
+      "source_sha256": "0a8709032bd57c03e17b84e7a2d8ee3f30003177f66622a0e42e9ea2c3f2b397",
+      "archive_sha256": "9e3c0e8a23ae5c230c7d2276f9db99ec6bc301deac82d8ac903dea1d154ba6ec"
+    },
+    {
+      "source": "consensus-anchor.json",
+      "file": "consensus-anchor_2026-12-12.json.gz",
+      "bytes": 136975,
+      "source_updated_at": "2026-12-12T05:08:45.040Z",
+      "source_sha256": "e483395ac205d42b1581b50dc3095163f6707e62b716ecbf07fb5f0ccdfbc8c1",
+      "archive_sha256": "dc3b4da93f3b0874ac8fa8345cf15be4ef8dc89e45635a0af232fc31b9361e3b"
+    }
+  ]
+}
