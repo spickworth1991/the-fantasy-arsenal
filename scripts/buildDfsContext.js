@@ -62,7 +62,12 @@ for (const player of sourcePlayers) {
   const week = (player.weeks || []).find((entry) => Number(entry.week) === forecastWeek && !entry.completed && !entry.bye);
   if (!week) continue;
   const incumbentProjection = scoreDraftKings(week.stat_line || {}, player.position);
-  const projection = calibrate(incumbentProjection, player.position);
+  const calibratedProjection = calibrate(incumbentProjection, player.position);
+  // Keep quarterback output coherent with the team's scoring environment when
+  // the player-stat total and sportsbook-implied points materially disagree.
+  const qbMarketFactor = player.position === "QB" && week.market?.implied_points != null
+    ? Math.max(.8, Math.min(1.25, Number(week.market.implied_points) / 22)) : 1;
+  const projection = calibratedProjection * qbMarketFactor;
   const profile = week.outcome_profile || {};
   const p10 = Number(profile.p10 ?? profile.simulation?.p10 ?? projection * 0.48);
   const p90 = Number(profile.p90 ?? profile.simulation?.p90 ?? projection * 1.58);
@@ -77,14 +82,14 @@ for (const player of sourcePlayers) {
     playerId: String(player.player_id), name: player.name, team: player.team, opponent: week.opponent,
     position: player.position, week: forecastWeek, kickoff: week.kickoff,
     gameKey: gameKey(player.team, week.opponent, week.kickoff), projection: round(projection), incumbentProjection: round(incumbentProjection),
-    p10: round(Math.max(player.position === "K" ? 0 : -2, calibrate(p10, player.position))), median: round(calibrate(Number(profile.median ?? incumbentProjection), player.position)),
-    p90: round(Math.max(projection, calibrate(p90, player.position))), confidence: Number(player.confidence || 0),
+    p10: round(Math.max(player.position === "K" ? 0 : -2, calibrate(p10, player.position) * qbMarketFactor)), median: round(calibrate(Number(profile.median ?? incumbentProjection), player.position) * qbMarketFactor),
+    p90: round(Math.max(projection, calibrate(p90, player.position) * qbMarketFactor)), confidence: Number(player.confidence || 0),
     evidenceGames: Number(player.volatility?.games || profile.sample || 0), volatility: round(Number(player.volatility?.cv || profile.historical_cv || 0.45)),
     boomProbability: round(Number(profile.boom_probability || 0)), bustProbability: round(Number(profile.bust_probability || 0)),
     status, available: !unavailableStatus && !nonStartingQuarterback,
     availabilityReason: unavailableStatus ? status : nonStartingQuarterback ? `QB${depth} on current depth chart` : null,
     depth, statLine: week.stat_line || {}, opportunity: week.opportunity_projection || null,
-    market: week.market || null, weather: week.weather || null, venue: week.venue || null,
+    market: week.market || null, marketSanityFactor: round(qbMarketFactor), weather: week.weather || null, venue: week.venue || null,
   });
 }
 

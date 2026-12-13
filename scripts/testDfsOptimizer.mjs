@@ -31,6 +31,12 @@ assert.ok(lastMessage.lineups.every((lineup) => lineup.rows.length === 9 && line
 assert.ok(lastMessage.lineups.every((lineup) => Number.isFinite(lineup.winProbability)));
 assert.ok(lastMessage.lineups.every((lineup) => lineup.rows.every((row) => row.player.dkId !== "backup-qb")), "an explicit backup QB must never be recommended");
 
+const lockedLowRankedQb = classicPlayers.find((player) => player.dkId === "QB8");
+self.onmessage({ data: { type: "optimize", format: "classic", players: classicPlayers, fieldSize: 10, constraints: { lockedIds: [lockedLowRankedQb.dkId], excludedIds: [] }, seed: "classic-locked-qb-contract" } });
+assert.equal(lastMessage.type, "lineups");
+assert.equal(lastMessage.lineups.length, 6);
+assert.ok(lastMessage.lineups.every((lineup) => lineup.rows.some((row) => row.player.dkId === lockedLowRankedQb.dkId)), "a locked lower-ranked QB must survive beam pruning");
+
 const showdownPlayers = classicPlayers.filter((player) => ["QB", "RB", "WR", "TE", "DST"].includes(player.position)).slice(0, 42).map((player, index) => ({
   ...player, team: index % 2 ? "BUF" : "KC", opponent: index % 2 ? "KC" : "BUF", gameKey: "BUF-KC",
   salary: 2000 + index * 180, salaryBySlot: { FLEX: 2000 + index * 180, CPT: (2000 + index * 180) * 1.5 }, rosterPositions: ["CPT", "FLEX"],

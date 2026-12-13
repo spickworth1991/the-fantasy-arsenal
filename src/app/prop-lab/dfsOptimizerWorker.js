@@ -62,7 +62,7 @@ function makeCandidates(players, format, seed, constraints = {}) {
     const ceilingWeight = variant % 4 === 0 ? 0.2 : variant % 4 === 1 ? 0.08 : 0.13;
     const leverageWeight = variant % 5 === 0 ? 5 : variant % 5 === 1 ? 2 : 3.2;
     const jitter = variant < 3 ? 0 : 2.4;
-    const scored = pool.map((player) => ({ player, score: Number(player.projection) + ceilingWeight * (Number(player.p90) - Number(player.projection)) + leverageWeight * Number(player.leverage || 0) + normal(random) * jitter }));
+    const scored = pool.map((player) => ({ player, score: Number(player.projection) + ceilingWeight * (Number(player.p90) - Number(player.projection)) + leverageWeight * Number(player.leverage || 0) + normal(random) * jitter + (locked.has(player.dkId) ? 100000 : 0) }));
     let beam = [{ rows: [], used: new Set(), salary: 0, score: 0 }];
     for (let slotIndex = 0; slotIndex < rules.slots.length; slotIndex += 1) {
       const slot = rules.slots[slotIndex];
@@ -86,7 +86,11 @@ function makeCandidates(players, format, seed, constraints = {}) {
         if (!deduped.has(key)) deduped.set(key, state);
         if (deduped.size >= (format === "showdown" ? 1100 : 1450)) break;
       }
-      beam = [...deduped.values()];
+      beam = [...deduped.values()].sort((a, b) => {
+        const lockedA = [...locked].filter((id) => a.used.has(id)).length;
+        const lockedB = [...locked].filter((id) => b.used.has(id)).length;
+        return lockedB - lockedA || b.score - a.score;
+      });
       if (!beam.length) break;
     }
     for (const state of beam.slice(0, 85)) {
