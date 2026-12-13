@@ -30,6 +30,7 @@ assert.equal(lastMessage.lineups.length, 6);
 assert.ok(lastMessage.lineups.every((lineup) => lineup.rows.length === 9 && lineup.salary <= 50000));
 assert.ok(lastMessage.lineups.every((lineup) => Number.isFinite(lineup.winProbability)));
 assert.ok(lastMessage.lineups.every((lineup) => lineup.rows.every((row) => row.player.dkId !== "backup-qb")), "an explicit backup QB must never be recommended");
+assert.ok(new Set(lastMessage.lineups.map((lineup) => lineup.rows.find((row) => row.slot === "QB")?.player.dkId)).size >= 3, "unlocked Classic alternatives should include at least three quarterback options");
 
 const lockedLowRankedQb = classicPlayers.find((player) => player.dkId === "QB8");
 self.onmessage({ data: { type: "optimize", format: "classic", players: classicPlayers, fieldSize: 10, constraints: { lockedIds: [lockedLowRankedQb.dkId], excludedIds: [] }, seed: "classic-locked-qb-contract" } });

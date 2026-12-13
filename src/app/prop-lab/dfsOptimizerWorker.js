@@ -93,7 +93,16 @@ function makeCandidates(players, format, seed, constraints = {}) {
       });
       if (!beam.length) break;
     }
-    for (const state of beam.slice(0, 85)) {
+    const finalistStates = beam.slice(0, 85);
+    if (format === "classic") {
+      const seenQbs = new Set(finalistStates.map((state) => state.rows.find((row) => row.slot === "QB")?.player.dkId).filter(Boolean));
+      for (const state of beam) {
+        const quarterback = state.rows.find((row) => row.slot === "QB")?.player.dkId;
+        if (!quarterback || seenQbs.has(quarterback)) continue;
+        finalistStates.push(state); seenQbs.add(quarterback);
+      }
+    }
+    for (const state of finalistStates) {
       if (locked.size && [...locked].some((id) => !state.used.has(id))) continue;
       const validation = validateDfsLineup(state.rows, format);
       if (!validation.valid) continue;
@@ -101,7 +110,15 @@ function makeCandidates(players, format, seed, constraints = {}) {
       if (!candidates.has(key)) candidates.set(key, { id: stableHash(`${seed}:${key}`), rows: state.rows, ...lineupSummary(state.rows) });
     }
   }
-  return [...candidates.values()].sort((a, b) => b.projection - a.projection).slice(0, 190);
+  const ranked = [...candidates.values()].sort((a, b) => b.projection - a.projection);
+  if (format !== "classic") return ranked.slice(0, 190);
+  const retained = ranked.slice(0, 190), seen = new Set(retained.map((candidate) => candidate.rows.find((row) => row.slot === "QB")?.player.dkId).filter(Boolean));
+  for (const candidate of ranked) {
+    const quarterback = candidate.rows.find((row) => row.slot === "QB")?.player.dkId;
+    if (!quarterback || seen.has(quarterback)) continue;
+    retained.push(candidate); seen.add(quarterback);
+  }
+  return retained;
 }
 
 function simulateCandidates(candidates, format, seed, fieldSize, historyProfile = null) {
@@ -156,15 +173,27 @@ function simulateCandidates(candidates, format, seed, fieldSize, historyProfile 
 
 function distinctTop(candidates, format, count = 6) {
   const selected = [];
-  for (const candidate of candidates) {
+  const isDistinct = (candidate) => {
     const ids = new Set(candidate.rows.map((row) => row.player.dkId));
-    const distinct = selected.every((current) => {
+    return selected.every((current) => {
       const currentIds = new Set(current.rows.map((row) => row.player.dkId));
       const differences = [...ids].filter((id) => !currentIds.has(id)).length;
       const captainDifferent = format === "showdown" && candidate.rows.find((row) => row.slot === "CPT")?.player.dkId !== current.rows.find((row) => row.slot === "CPT")?.player.dkId;
       return differences >= (format === "classic" ? 2 : 1) || captainDifferent;
     });
-    if (distinct) selected.push(candidate);
+  };
+  if (format === "classic") {
+    const availableQbs = [...new Set(candidates.map((candidate) => candidate.rows.find((row) => row.slot === "QB")?.player.dkId).filter(Boolean))];
+    const diversityTarget = Math.min(3, availableQbs.length, count);
+    for (const candidate of candidates) {
+      const quarterback = candidate.rows.find((row) => row.slot === "QB")?.player.dkId;
+      if (selected.some((lineup) => lineup.rows.some((row) => row.slot === "QB" && row.player.dkId === quarterback))) continue;
+      if (isDistinct(candidate)) selected.push(candidate);
+      if (selected.length >= diversityTarget) break;
+    }
+  }
+  for (const candidate of candidates) {
+    if (!selected.some((lineup) => lineup.id === candidate.id) && isDistinct(candidate)) selected.push(candidate);
     if (selected.length >= count) break;
   }
   return selected;
