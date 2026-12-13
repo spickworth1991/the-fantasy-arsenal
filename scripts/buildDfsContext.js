@@ -11,6 +11,11 @@ const scheduleFile = path.join(projectionRoot, "schedule.json");
 const outputDir = path.join(root, "public", "data", "dfs");
 const read = (file, fallback = null) => { try { return JSON.parse(fs.readFileSync(file, "utf8")); } catch { return fallback; } };
 const round = (value, places = 3) => Number(Number(value || 0).toFixed(places));
+const calibration = read(path.join(root, "data", "model-challengers", "dfs-calibration-v1", "calibration.json"));
+const calibrate = (value, position) => {
+  const settings = calibration?.published && calibration.positions?.[position]?.published ? calibration.positions[position] : null;
+  return settings ? Math.max(0, Number(settings.intercept || 0) + Number(settings.slope || 1) * Number(value || 0)) : Number(value || 0);
+};
 const average = (rows) => rows.length ? rows.reduce((sum, value) => sum + Number(value || 0), 0) / rows.length : 0;
 const quantile = (values, q) => {
   const sorted = values.filter(Number.isFinite).sort((a, b) => a - b);
@@ -56,7 +61,8 @@ const marketByTeam = new Map();
 for (const player of sourcePlayers) {
   const week = (player.weeks || []).find((entry) => Number(entry.week) === forecastWeek && !entry.completed && !entry.bye);
   if (!week) continue;
-  const projection = scoreDraftKings(week.stat_line || {}, player.position);
+  const incumbentProjection = scoreDraftKings(week.stat_line || {}, player.position);
+  const projection = calibrate(incumbentProjection, player.position);
   const profile = week.outcome_profile || {};
   const p10 = Number(profile.p10 ?? profile.simulation?.p10 ?? projection * 0.48);
   const p90 = Number(profile.p90 ?? profile.simulation?.p90 ?? projection * 1.58);
@@ -70,9 +76,9 @@ for (const player of sourcePlayers) {
   players.push({
     playerId: String(player.player_id), name: player.name, team: player.team, opponent: week.opponent,
     position: player.position, week: forecastWeek, kickoff: week.kickoff,
-    gameKey: gameKey(player.team, week.opponent, week.kickoff), projection: round(projection),
-    p10: round(Math.max(player.position === "K" ? 0 : -2, p10)), median: round(Number(profile.median ?? projection)),
-    p90: round(Math.max(projection, p90)), confidence: Number(player.confidence || 0),
+    gameKey: gameKey(player.team, week.opponent, week.kickoff), projection: round(projection), incumbentProjection: round(incumbentProjection),
+    p10: round(Math.max(player.position === "K" ? 0 : -2, calibrate(p10, player.position))), median: round(calibrate(Number(profile.median ?? incumbentProjection), player.position)),
+    p90: round(Math.max(projection, calibrate(p90, player.position))), confidence: Number(player.confidence || 0),
     evidenceGames: Number(player.volatility?.games || profile.sample || 0), volatility: round(Number(player.volatility?.cv || profile.historical_cv || 0.45)),
     boomProbability: round(Number(profile.boom_probability || 0)), bustProbability: round(Number(profile.bust_probability || 0)),
     status, available: !unavailableStatus && !nonStartingQuarterback,
@@ -119,6 +125,7 @@ const output = {
   schemaVersion: 1, source: "The Fantasy Arsenal DFS context", season, week: forecastWeek,
   generatedAt: new Date().toISOString(), modelGeneratedAt: meta.generated_at, modelVersion: meta.model_version,
   modelBuildId: meta.model_build_id, salarySource: "DraftKings CSV import required", scoring: "DraftKings NFL",
+  calibrationModel: calibration?.published ? { modelVersion: calibration.modelVersion, evidenceThroughWeek: calibration.evidenceThroughWeek, published: true, positions: Object.entries(calibration.positions || {}).filter(([, value]) => value.published).map(([position]) => position) } : null,
   rules: { salaryCap: 50000, classic: ["QB", "RB", "RB", "WR", "WR", "WR", "TE", "FLEX", "DST"], showdown: ["CPT", "FLEX", "FLEX", "FLEX", "FLEX", "FLEX"] },
   games: gameRows.map((game) => ({ home: game.home, away: game.away, kickoff: game.date, completed: Boolean(game.completed) })),
   players: players.sort((a, b) => b.projection - a.projection || a.name.localeCompare(b.name)),

@@ -233,11 +233,14 @@ export function buildPropBoard({ root = process.cwd(), season = new Date().getUT
     );
     const gameKey = `${offer.eventId || `${offer.away}-${offer.home}-${offer.kickoff}`}`;
     const id = hash([offer.capturedAt, gameKey, player.player_id, definition.stat, offer.side, offer.line, offer.sportsbookKey].join("|"));
-    if (estimate.probability < 0.5) continue;
     const shadowModels = scorePropLabShadows({
       artifact: shadowArtifact, incumbent: estimate.probability, sportsbookOdds: offer.price,
       position: player.position, statKey: definition.stat, projection, line: offer.line, direction: offer.side,
     });
+    const calibratedProbability = shadowArtifact?.deployment?.published && Number.isFinite(Number(shadowModels?.conservativeRankingV1))
+      ? Number(shadowModels.conservativeRankingV1)
+      : estimate.probability;
+    if (calibratedProbability < 0.5) continue;
     predictions.push({
       id, evaluationGroup: `${season}:${forecast.week}:${player.player_id}:${definition.stat}`,
       season, week: Number(forecast.week), gameKey, eventId: offer.eventId,
@@ -247,8 +250,8 @@ export function buildPropBoard({ root = process.cwd(), season = new Date().getUT
       team: player.team, opponent: forecast.opponent, position: player.position,
       statKey: definition.stat, market: offer.market, statLabel: definition.label,
       direction: offer.side, line: offer.line, projection: round(projection, 2),
-      probability: round(estimate.probability), rawProbability: round(estimate.rawProbability), pushProbability: round(estimate.pushProbability),
-      highEstimatedChance: estimate.probability >= 0.85,
+      probability: round(calibratedProbability), incumbentProbability: round(estimate.probability), rawProbability: round(estimate.rawProbability), pushProbability: round(estimate.pushProbability),
+      highEstimatedChance: calibratedProbability >= 0.85,
       evidenceScore: round(evidence), evidenceLabel: evidence >= 0.78 ? "Strong" : evidence >= 0.58 ? "Moderate" : "Provisional",
       historicalSample: estimate.playerSample, groupSample: estimate.groupSample,
       roleConcern: concern || (Number(player.depth_chart_order || 1) > 1 ? `Depth chart ${player.depth_chart_order}` : ""),
@@ -266,7 +269,7 @@ export function buildPropBoard({ root = process.cwd(), season = new Date().getUT
     modelGeneratedAt: model.generated_at, modelVersion: model.model_version, modelBuildId: model.model_build_id,
     source: snapshot.provider, quota: snapshot.quota, historicalSeasons,
     dependencyModel: { source: "historical same-game normalized player-stat outcomes", pairs: history.dependencies },
-    shadowModel: shadowArtifact ? { modelVersion: shadowArtifact.modelVersion, trainedThroughWeek: shadowArtifact.evidenceThroughWeek, published: false } : null,
+    shadowModel: shadowArtifact ? { modelVersion: shadowArtifact.modelVersion, trainedThroughWeek: shadowArtifact.evidenceThroughWeek, published: Boolean(shadowArtifact.deployment?.published), probabilityField: shadowArtifact.deployment?.probabilityField || null } : null,
     predictionCount: uniquePredictions.length, rejectedCount: uniqueRejected.length, predictions: uniquePredictions, rejected: uniqueRejected.slice(0, 200),
   };
   const destination = path.join(root, "public", "data", "odds", "nfl-prop-board.json");

@@ -1,0 +1,120 @@
+{
+  "generatedAt": "2026-12-13T16:57:28.675Z",
+  "season": 2026,
+  "evidenceThroughWeek": 14,
+  "methodology": "Chronological weekly replay. Each player-week is calibrated using completed weeks strictly before it; only players recording an offensive snap are evaluated.",
+  "incumbent": {
+    "sample": 3189,
+    "mae": 5.5113,
+    "rmse": 7.6046,
+    "averageProjected": 8.5865,
+    "averageActual": 9.415
+  },
+  "calibrated": {
+    "sample": 3189,
+    "mae": 5.5442,
+    "rmse": 7.5217,
+    "averageProjected": 9.0351,
+    "averageActual": 9.415
+  },
+  "byPosition": {
+    "QB": {
+      "incumbent": {
+        "sample": 366,
+        "mae": 7.2554,
+        "rmse": 9.1631,
+        "averageProjected": 15.5328,
+        "averageActual": 16.5045
+      },
+      "calibrated": {
+        "sample": 366,
+        "mae": 7.0737,
+        "rmse": 8.9951,
+        "averageProjected": 14.668,
+        "averageActual": 16.5045
+      },
+      "calibration": {
+        "slope": 0.61635,
+        "intercept": 4,
+        "sample": 366
+      }
+    },
+    "RB": {
+      "incumbent": {
+        "sample": 784,
+        "mae": 5.8052,
+        "rmse": 8.3134,
+        "averageProjected": 8.5841,
+        "averageActual": 10.4533
+      },
+      "calibrated": {
+        "sample": 784,
+        "mae": 5.8865,
+        "rmse": 8.1477,
+        "averageProjected": 9.7498,
+        "averageActual": 10.4533
+      },
+      "calibration": {
+        "slope": 0.94285,
+        "intercept": 2.00575,
+        "sample": 784
+      }
+    },
+    "WR": {
+      "incumbent": {
+        "sample": 1272,
+        "mae": 5.6345,
+        "rmse": 7.7265,
+        "averageProjected": 8.044,
+        "averageActual": 8.8836
+      },
+      "calibrated": {
+        "sample": 1272,
+        "mae": 5.71,
+        "rmse": 7.6884,
+        "averageProjected": 8.6439,
+        "averageActual": 8.8836
+      },
+      "calibration": {
+        "slope": 0.92227,
+        "intercept": 1.24519,
+        "sample": 1272
+      }
+    },
+    "TE": {
+      "incumbent": {
+        "sample": 767,
+        "mae": 4.1741,
+        "rmse": 5.5433,
+        "averageProjected": 6.1737,
+        "averageActual": 5.8518
+      },
+      "calibrated": {
+        "sample": 767,
+        "mae": 4.1895,
+        "rmse": 5.5437,
+        "averageProjected": 6.2653,
+        "averageActual": 5.8518
+      },
+      "calibration": {
+        "slope": 0.94793,
+        "intercept": -0.00044,
+        "sample": 767
+      }
+    }
+  },
+  "deployed": {
+    "sample": 3189,
+    "mae": 5.4904,
+    "rmse": 7.5815,
+    "averageProjected": 8.4872,
+    "averageActual": 9.415
+  },
+  "deployment": {
+    "published": true,
+    "modelVersion": "dfs-calibration-v1",
+    "enabledPositions": [
+      "QB"
+    ]
+  }
+}

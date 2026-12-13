@@ -218,9 +218,15 @@ for (const row of accuracy) for (const [stat, actual] of Object.entries(row.actu
   (residualPools[key] ||= []).push(round((Number(actual) - projected) / scale, 5));
 }
 const artifact = {
-  schemaVersion: 1, generatedAt: output.generatedAt, modelVersion: "prop-lab-shadow-v1",
+  schemaVersion: 2, generatedAt: output.generatedAt, modelVersion: "prop-lab-calibrated-v2",
   evidenceThroughWeek: Math.max(...completedWeeks), calibrationWeights, residualPools,
-  note: "Unpublished shadow model. Generated only from finalized frozen projection errors and frozen pregame offers.",
+  deployment: {
+    published: promotion.status === "eligible_for_review",
+    probabilityField: "conservativeRankingV1",
+    promotionStatus: promotion.status,
+    bestArm,
+  },
+  note: "Calibrated model generated only from finalized frozen projection errors and frozen pregame offers.",
 };
 fs.writeFileSync(path.join(outDir, "calibration.json"), `${JSON.stringify(artifact)}\n`);
 console.table(Object.entries(arms).map(([model, m]) => ({ model, groups: m.groups, brier: m.brier, log_loss: m.logLoss, calibration_error: m.calibrationError, predicted: m.averagePredicted, actual: m.actualHitRate })));

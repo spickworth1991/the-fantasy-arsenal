@@ -27,6 +27,7 @@
     "bets:evaluate": "node --no-warnings ./scripts/evaluatePropLab.js",
     "bets:challenger:evaluate": "node --no-warnings ./scripts/evaluatePropLabChallengers.mjs",
     "dfs:update": "node --no-warnings ./scripts/buildDfsContext.js",
+    "dfs:evaluate": "node --no-warnings ./scripts/evaluateDfsModel.mjs",
     "dfs:test": "node --no-warnings ./scripts/testDfsLab.mjs && node --no-warnings ./scripts/testDfsOptimizer.mjs",
     "capture:pre-kickoff": "node --no-warnings ./scripts/capturePreKickoffSnapshot.js",
     "update:advanced": "node --no-warnings ./scripts/updateAdvancedStats.js",
