@@ -2019,6 +2019,30 @@ function projectOpportunityLayer(position, baseline, role, environment, market) 
   };
 }
 
+function alignStatLineToOpportunity(line, opportunity, position) {
+  const aligned = { ...line };
+  const rescale = (volumeKey, desiredValue, relatedFields, minimumRatio = 0.15) => {
+    const current = num(line?.[volumeKey]);
+    const desired = num(desiredValue);
+    if (current <= 0 || desired <= 0) return;
+    const ratio = clamp(desired / current, 0.5, 2.5);
+    if (Math.abs(1 - ratio) < minimumRatio) return;
+    aligned[volumeKey] = desired;
+    relatedFields.forEach((field) => {
+      if (Number.isFinite(Number(line?.[field]))) aligned[field] = num(line[field]) * ratio;
+    });
+  };
+  if (position === "QB") {
+    rescale("pass_att", opportunity?.projected_pass_attempts, ["pass_cmp", "pass_yd", "pass_td", "pass_int"]);
+    rescale("rush_att", opportunity?.projected_carries, ["rush_yd", "rush_td"]);
+  } else if (position === "RB" && num(opportunity?.reliability) >= .75 && num(opportunity?.carry_share) >= .6) {
+    // Only override an extreme, high-confidence lead-back contradiction. Broad
+    // opportunity overlays failed the live-distribution safety audit.
+    rescale("rush_att", opportunity?.projected_carries, ["rush_yd", "rush_td"], 1);
+  }
+  return guardStatRates(aligned, position);
+}
+
 function publicOpportunityProjection(position, projection) {
   if (!projection || position === "K") return null;
   const common = {
@@ -2762,6 +2786,20 @@ const modeledPlayers = base.rows
             ]),
           )
         : applyDefense(baselineWeekly, defense, position);
+      const weeklyStatLine = guardStatRates(
+        {
+          games: 1,
+          ...Object.fromEntries(
+            statFields.map((field) => [
+              field,
+              num(defenseLine[field]) *
+                (learned.model ? 1 : personalHistory.factor) *
+                availabilityFactor,
+            ]),
+          ),
+        },
+        position,
+      );
       return {
         week,
         bye: false,
@@ -2772,20 +2810,7 @@ const modeledPlayers = base.rows
         venue: matchup.venue,
         market: matchup.market || null,
         completed: false,
-        stat_line: guardStatRates(
-          {
-            games: 1,
-            ...Object.fromEntries(
-              statFields.map((field) => [
-                field,
-                num(defenseLine[field]) *
-                  (learned.model ? 1 : personalHistory.factor) *
-                  availabilityFactor,
-              ]),
-            ),
-          },
-          position,
-        ),
+        stat_line: weeklyStatLine,
         defense,
         personal_history: personalHistory,
         opportunity_projection: opportunityProjection,
@@ -2904,10 +2929,15 @@ const modeledPlayers = base.rows
           defense_index: null,
           defense_sample: null,
         };
+      const alignedStatLine = alignStatLineToOpportunity(
+        week.stat_line,
+        week.opportunity_projection,
+        position,
+      );
       const projections = {
-        ppr: round(scoreLine(week.stat_line, 1, position)),
-        half: round(scoreLine(week.stat_line, 0.5, position)),
-        std: round(scoreLine(week.stat_line, 0, position)),
+        ppr: round(scoreLine(alignedStatLine, 1, position)),
+        half: round(scoreLine(alignedStatLine, 0.5, position)),
+        std: round(scoreLine(alignedStatLine, 0, position)),
       };
       const baselinePoints = scoreLine(baselineWeekly, 1, position);
       const defenseIndex = baselinePoints
@@ -2939,6 +2969,7 @@ const modeledPlayers = base.rows
       });
       return {
         ...week,
+        stat_line: alignedStatLine,
         projections,
         matchup_factor: round(matchupFactor, 4),
         defense_index: round(defenseIndex, 4),
