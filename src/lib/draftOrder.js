@@ -5,8 +5,11 @@ export function getDraftSlotForPick(pickNo, teams, draftType = "snake", reversal
   const round = Math.floor((overall - 1) / teamCount) + 1;
   const index = (overall - 1) % teamCount;
   if (String(draftType || "snake").toLowerCase() === "linear") return index + 1;
-  let reverse = round % 2 === 0;
+  let reverse = false;
   const reversal = Number(reversalRound || 0);
-  if (reversal > 0 && round >= reversal) reverse = !reverse;
+  for (let currentRound = 2; currentRound <= round; currentRound += 1) {
+    if (reversal > 0 && currentRound === reversal) continue;
+    reverse = !reverse;
+  }
   return reverse ? teamCount - index : index + 1;
 }
