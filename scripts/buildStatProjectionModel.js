@@ -1994,6 +1994,15 @@ function projectOpportunityLayer(position, baseline, role, environment, market) 
   );
   const modelTargets = teamPlays * passRate * targetShare;
   const modelCarries = teamPlays * (1 - passRate) * carryShare;
+  const teamPassAttempts = teamPlays * passRate;
+  // A veteran backup can have high historical reliability without currently
+  // owning the offense. Scale the team passing environment by his recent snap
+  // share so career games cannot turn every experienced QB into a starter.
+  const quarterbackShare = position === "QB"
+    ? role.snap_share != null
+      ? clamp(num(role.snap_share) + num(role.snap_trend) * 0.55, 0, 1)
+      : clamp(num(baseline.pass_att) / Math.max(1, teamPassAttempts), 0, 1)
+    : 0;
   const priorTargets = num(baseline.rec_tgt);
   const priorCarries = num(baseline.rush_att);
   const targets = ["RB", "WR", "TE"].includes(position)
@@ -2004,7 +2013,7 @@ function projectOpportunityLayer(position, baseline, role, environment, market) 
     : 0;
   const passAttempts = position === "QB"
     ? num(baseline.pass_att) * (1 - opportunityReliability) +
-      teamPlays * passRate * opportunityReliability
+      teamPassAttempts * quarterbackShare * opportunityReliability
     : 0;
   return {
     team_plays: round(teamPlays, 2),
@@ -2911,11 +2920,30 @@ const modeledPlayers = base.rows
         },
       };
     });
-    const expectedWeeks = normalizeWeeklyLines(
+    const normalizedExpectedWeeks = normalizeWeeklyLines(
       unnormalizedWeeks,
       remainingLine,
       position,
-    ).map((week) => {
+    );
+    const remainingNeutralPoints = normalizedExpectedWeeks
+      .filter((week) => !week.bye && !week.completed)
+      .map((week) =>
+        scoreLine(
+          alignStatLineToOpportunity(
+            week.stat_line,
+            week.opportunity_projection,
+            position,
+          ),
+          1,
+          position,
+        ),
+      )
+      .filter((value) => Number.isFinite(value) && value >= 0);
+    const neutralMatchupPoints = remainingNeutralPoints.length
+      ? remainingNeutralPoints.reduce((sum, value) => sum + value, 0) /
+        remainingNeutralPoints.length
+      : scoreLine(baselineWeekly, 1, position);
+    const expectedWeeks = normalizedExpectedWeeks.map((week) => {
       if (week.bye)
         return {
           ...week,
@@ -2939,7 +2967,10 @@ const modeledPlayers = base.rows
         half: round(scoreLine(alignedStatLine, 0.5, position)),
         std: round(scoreLine(alignedStatLine, 0, position)),
       };
-      const baselinePoints = scoreLine(baselineWeekly, 1, position);
+      // Compare each game with this player's own remaining-schedule neutral
+      // expectation. The full-season baseline can be stale after a role change
+      // and previously made QB opportunity changes look like matchup effects.
+      const baselinePoints = neutralMatchupPoints;
       const defenseIndex = baselinePoints
         ? projections.ppr / baselinePoints
         : 1;
