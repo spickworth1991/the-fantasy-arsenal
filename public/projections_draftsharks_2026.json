@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:12:44.268Z",
+  "updated": "2026-12-20T15:51:24.336Z",
   "season": 2026,
   "source": "DraftSharks",
   "scoring": "STD/HALF/PPR/TEP",
@@ -56,7 +56,7 @@
         "idp_fum_forced": "0",
         "idp_fum_rec": "0",
         "idp_tds": "0",
-        "dsValue": 99
+        "dsValue": 100
       },
       "analysis": {
         "player.bottom_line": "Gibbs looks like one of fantasy football’s safest RBs. His profile is exactly what supports fantasy production: explosive rushing, elite receiving usage, and a high-scoring offense. Gibbs belongs at his early first-round ADP across formats and should come through as a top fantasy scorer as long as Detroit remains one of the league’s better offenses. You can comfortably draft him as the first RB off the board, as high as 1.01. Customize Gibbs’ projection for your exact league settings inside the Draft War Room . Read Full Profile >"
@@ -651,7 +651,7 @@
       "team": "GB",
       "position": "QB",
       "points": 80,
-      "source_rank": 60,
+      "source_rank": 61,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 80,
@@ -722,7 +722,7 @@
       "team": "DAL",
       "position": "QB",
       "points": 78,
-      "source_rank": 80,
+      "source_rank": 78,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 78,
@@ -793,7 +793,7 @@
       "team": "DET",
       "position": "QB",
       "points": 77,
-      "source_rank": 81,
+      "source_rank": 80,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 77,
@@ -935,7 +935,7 @@
       "team": "IND",
       "position": "QB",
       "points": 75,
-      "source_rank": 92,
+      "source_rank": 93,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 75,
@@ -979,7 +979,7 @@
         "idp_fum_forced": "0",
         "idp_fum_rec": "0",
         "idp_tds": "0",
-        "dsValue": 15
+        "dsValue": 14
       },
       "analysis": {
         "player.bottom_line": ""
@@ -1004,7 +1004,7 @@
       "team": "TEN",
       "position": "QB",
       "points": 75,
-      "source_rank": 93,
+      "source_rank": 94,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 75,
@@ -1048,7 +1048,7 @@
         "idp_fum_forced": "0",
         "idp_fum_rec": "0",
         "idp_tds": "0",
-        "dsValue": 15
+        "dsValue": 14
       },
       "analysis": {
         "player.bottom_line": "Ward's ugly rookie-season numbers are impossible to ignore. But context matters. He played in a talent-poor offense and changed coaching staffs midseason. Ward flashed down the stretch, though, and now gets a new coaching staff and upgraded supporting cast. Don’t target him as your starter, but he's an intriguing late-round QB2 or QB3 with enough arm talent, mobility, and Year 2 upside to emerge as a useful fantasy option. Customize Ward’s projection for your exact league settings inside the Draft War Room . Read Full Profile >"
@@ -1075,18 +1075,18 @@
       "team": "KC",
       "position": "QB",
       "points": 74,
-      "source_rank": 95,
+      "source_rank": 97,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 74,
-        "passTotal": 68.28,
+        "passTotal": 68.04,
         "pass_att": 138.8,
         "pass_cmp": 91,
-        "pass_yds": 1002.6,
-        "pass_tds": 7.72,
+        "pass_yds": 999.5,
+        "pass_tds": 7.69,
         "pass_int": 2.7,
-        "rushTotal": 4.81,
-        "rush_yds": 45.5,
+        "rushTotal": 4.75,
+        "rush_yds": 44.9,
         "rush_tds": 0.31,
         "receivingTotal": "0",
         "rec_catch": "0",
@@ -1359,7 +1359,7 @@
       "team": "HOU",
       "position": "QB",
       "points": 73,
-      "source_rank": 106,
+      "source_rank": 107,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 73,
@@ -1501,7 +1501,7 @@
       "team": "TB",
       "position": "QB",
       "points": 72,
-      "source_rank": 108,
+      "source_rank": 109,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 72,
@@ -1572,7 +1572,7 @@
       "team": "WAS",
       "position": "QB",
       "points": 72,
-      "source_rank": 111,
+      "source_rank": 112,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 72,
@@ -1643,7 +1643,7 @@
       "team": "MIN",
       "position": "QB",
       "points": 72,
-      "source_rank": 112,
+      "source_rank": 113,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 72,
@@ -1714,7 +1714,7 @@
       "team": "CLE",
       "position": "QB",
       "points": 72,
-      "source_rank": 113,
+      "source_rank": 114,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 72,
@@ -1758,7 +1758,7 @@
         "idp_fum_forced": "0",
         "idp_fum_rec": "0",
         "idp_tds": "0",
-        "dsValue": 11
+        "dsValue": 10
       },
       "analysis": {
         "player.bottom_line": "Sanders was one of the worst passers in the league last year and seemingly heads to training camp as the underdog to Deshaun Watson for the starting job. We’re still expecting Sanders to make starts this season, and he gets an upgraded pass-catching corps and offensive line. But he’ll need to play much better to even sniff reliable QB2 production. Customize Sanders’ projection for your exact league settings inside the Draft War Room . Read Full Profile >"
@@ -1785,7 +1785,7 @@
       "team": "LAC",
       "position": "QB",
       "points": 71,
-      "source_rank": 120,
+      "source_rank": 121,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 71,
@@ -1856,7 +1856,7 @@
       "team": "CAR",
       "position": "QB",
       "points": 71,
-      "source_rank": 121,
+      "source_rank": 122,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 71,
@@ -1927,7 +1927,7 @@
       "team": "JAC",
       "position": "QB",
       "points": 69,
-      "source_rank": 98,
+      "source_rank": 99,
       "projections": {
         "games_played": 3,
         "weekly3dPts": 69,
@@ -1998,7 +1998,7 @@
       "team": "LV",
       "position": "QB",
       "points": 69,
-      "source_rank": 137,
+      "source_rank": 140,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 69,
@@ -2042,7 +2042,7 @@
         "idp_fum_forced": "0",
         "idp_fum_rec": "0",
         "idp_tds": "0",
-        "dsValue": 7
+        "dsValue": 6
       },
       "analysis": {},
       "analysis_links": {},
@@ -2059,7 +2059,7 @@
       "team": "DEN",
       "position": "QB",
       "points": 69,
-      "source_rank": 142,
+      "source_rank": 143,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 69,
@@ -2120,7 +2120,7 @@
       "team": "NYG",
       "position": "QB",
       "points": 69,
-      "source_rank": 145,
+      "source_rank": 148,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 69,
@@ -2181,7 +2181,7 @@
       "team": "NYJ",
       "position": "QB",
       "points": 68,
-      "source_rank": 166,
+      "source_rank": 168,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 68,
@@ -2242,7 +2242,7 @@
       "team": "MIA",
       "position": "QB",
       "points": 67,
-      "source_rank": 179,
+      "source_rank": 180,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 67,
@@ -2291,7 +2291,7 @@
       "analysis": {},
       "analysis_links": {},
       "points_std": 0,
-      "points_half": 0,
+      "points_half": 67,
       "points_ppr": 67,
       "points_tep": 67,
       "analysis_articles": []
@@ -2729,7 +2729,7 @@
       "team": "DAL",
       "position": "RB",
       "points": 65,
-      "source_rank": 23,
+      "source_rank": 22,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 65,
@@ -2800,7 +2800,7 @@
       "team": "BAL",
       "position": "QB",
       "points": 65,
-      "source_rank": 240,
+      "source_rank": 245,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 65,
@@ -3358,7 +3358,7 @@
       "team": "LV",
       "position": "TE",
       "points": 62,
-      "source_rank": 26,
+      "source_rank": 25,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 62,
@@ -3571,7 +3571,7 @@
       "team": "JAC",
       "position": "WR",
       "points": 60,
-      "source_rank": 22,
+      "source_rank": 23,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 60,
@@ -3642,7 +3642,7 @@
       "team": "HOU",
       "position": "WR",
       "points": 60,
-      "source_rank": 25,
+      "source_rank": 26,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 60,
@@ -4061,6 +4061,77 @@
     },
     {
       "player_id": "",
+      "source_player_id": "10476",
+      "name": "D'Andre Swift",
+      "team": "CHI",
+      "position": "RB",
+      "points": 57,
+      "source_rank": 49,
+      "projections": {
+        "games_played": 4,
+        "weekly3dPts": 57,
+        "passTotal": "0",
+        "pass_att": "0",
+        "pass_cmp": "0",
+        "pass_yds": "0",
+        "pass_tds": "0",
+        "pass_int": "0",
+        "rushTotal": 35.01,
+        "rush_yds": 233.9,
+        "rush_tds": 2.07,
+        "receivingTotal": 18.89,
+        "rec_catch": 9.3,
+        "rec_yds": 76.7,
+        "rec_tds": 0.32,
+        "returningTotal": "0",
+        "pr_yds_total": "0",
+        "kr_yds_total": "0",
+        "return_touchdowns": "0",
+        "kickingTotal": "0",
+        "k_xp": "0",
+        "k_fg_0_29": "0",
+        "k_fg_30_39": "0",
+        "k_fg_40_49": "0",
+        "k_fg_50_59": "0",
+        "k_fg_60": "0",
+        "defensiveTotal": "0",
+        "def_opp_pts": "0.0",
+        "def_opp_yds": "0.0",
+        "def_sack": "0",
+        "def_int": "0",
+        "def_fum_rec": "0",
+        "def_tds": "0",
+        "idpTotal": "0",
+        "idp_solo": "0",
+        "idp_assist": "0",
+        "idp_sack": "0",
+        "idp_pass_def": "0",
+        "idp_int": "0",
+        "idp_fum_forced": "0",
+        "idp_fum_rec": "0",
+        "idp_tds": "0",
+        "dsValue": 27
+      },
+      "analysis": {
+        "player.bottom_line": "Swift might not be exciting, but he looks like a relatively safe pick in fantasy drafts. He’s coming off an RB15 finish in PPR points per game and should return to a similar lead role in HC Ben Johnson’s always-productive running game. Target Swift as a solid RB2 across fantasy formats. Read Full Profile > Customize his projection for your exact league settings inside the Draft War Room ."
+      },
+      "analysis_links": {
+        "player.bottom_line": "https://www.draftsharks.com/fantasy/points-outlook/dandre-swift/10476"
+      },
+      "points_std": 47,
+      "points_half": 52,
+      "points_ppr": 57,
+      "points_tep": 57,
+      "analysis_articles": [
+        {
+          "key": "player.bottom_line",
+          "text": "Swift might not be exciting, but he looks like a relatively safe pick in fantasy drafts. He’s coming off an RB15 finish in PPR points per game and should return to a similar lead role in HC Ben Johnson’s always-productive running game. Target Swift as a solid RB2 across fantasy formats. Read Full Profile > Customize his projection for your exact league settings inside the Draft War Room .",
+          "url": "https://www.draftsharks.com/fantasy/points-outlook/dandre-swift/10476"
+        }
+      ]
+    },
+    {
+      "player_id": "",
       "source_player_id": "34977",
       "name": "Malik Nabers",
       "team": "NYG",
@@ -4127,77 +4198,6 @@
           "key": "player.bottom_line",
           "text": "Nabers looks set up to dominate targets whenever he’s healthy. But the timing of when he’ll see the field is a mystery, with a Week 1 return and a stint on the Physically Unable to Perform List both in play. The downside potential makes him a shaky pick under his current mid-Round 3 ADP. If he slips into Round 4 or Round 5, though, Nabers becomes easier to stomach as a WR2. Customize his projection for your exact league settings inside the Draft War Room . Read Full Profile >",
           "url": "https://www.draftsharks.com/fantasy/points-outlook/malik-nabers/34977"
-        }
-      ]
-    },
-    {
-      "player_id": "",
-      "source_player_id": "10476",
-      "name": "D'Andre Swift",
-      "team": "CHI",
-      "position": "RB",
-      "points": 56,
-      "source_rank": 51,
-      "projections": {
-        "games_played": 4,
-        "weekly3dPts": 56,
-        "passTotal": "0",
-        "pass_att": "0",
-        "pass_cmp": "0",
-        "pass_yds": "0",
-        "pass_tds": "0",
-        "pass_int": "0",
-        "rushTotal": 34.89,
-        "rush_yds": 233.3,
-        "rush_tds": 2.06,
-        "receivingTotal": 18.72,
-        "rec_catch": 9.2,
-        "rec_yds": 76,
-        "rec_tds": 0.32,
-        "returningTotal": "0",
-        "pr_yds_total": "0",
-        "kr_yds_total": "0",
-        "return_touchdowns": "0",
-        "kickingTotal": "0",
-        "k_xp": "0",
-        "k_fg_0_29": "0",
-        "k_fg_30_39": "0",
-        "k_fg_40_49": "0",
-        "k_fg_50_59": "0",
-        "k_fg_60": "0",
-        "defensiveTotal": "0",
-        "def_opp_pts": "0.0",
-        "def_opp_yds": "0.0",
-        "def_sack": "0",
-        "def_int": "0",
-        "def_fum_rec": "0",
-        "def_tds": "0",
-        "idpTotal": "0",
-        "idp_solo": "0",
-        "idp_assist": "0",
-        "idp_sack": "0",
-        "idp_pass_def": "0",
-        "idp_int": "0",
-        "idp_fum_forced": "0",
-        "idp_fum_rec": "0",
-        "idp_tds": "0",
-        "dsValue": 27
-      },
-      "analysis": {
-        "player.bottom_line": "Swift might not be exciting, but he looks like a relatively safe pick in fantasy drafts. He’s coming off an RB15 finish in PPR points per game and should return to a similar lead role in HC Ben Johnson’s always-productive running game. Target Swift as a solid RB2 across fantasy formats. Read Full Profile > Customize his projection for your exact league settings inside the Draft War Room ."
-      },
-      "analysis_links": {
-        "player.bottom_line": "https://www.draftsharks.com/fantasy/points-outlook/dandre-swift/10476"
-      },
-      "points_std": 47,
-      "points_half": 51,
-      "points_ppr": 56,
-      "points_tep": 56,
-      "analysis_articles": [
-        {
-          "key": "player.bottom_line",
-          "text": "Swift might not be exciting, but he looks like a relatively safe pick in fantasy drafts. He’s coming off an RB15 finish in PPR points per game and should return to a similar lead role in HC Ben Johnson’s always-productive running game. Target Swift as a solid RB2 across fantasy formats. Read Full Profile > Customize his projection for your exact league settings inside the Draft War Room .",
-          "url": "https://www.draftsharks.com/fantasy/points-outlook/dandre-swift/10476"
         }
       ]
     },
@@ -4563,7 +4563,7 @@
       "team": "LAC",
       "position": "RB",
       "points": 54,
-      "source_rank": 57,
+      "source_rank": 56,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 54,
@@ -4718,9 +4718,9 @@
         "rushTotal": 2.53,
         "rush_yds": 18.1,
         "rush_tds": 0.12,
-        "receivingTotal": 44.73,
+        "receivingTotal": 44.72,
         "rec_catch": 17.8,
-        "rec_yds": 206.3,
+        "rec_yds": 206.2,
         "rec_tds": 1.05,
         "returningTotal": "0",
         "pr_yds_total": 8.2,
@@ -5271,7 +5271,7 @@
       "team": "TB",
       "position": "RB",
       "points": 52,
-      "source_rank": 62,
+      "source_rank": 60,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 52,
@@ -5480,7 +5480,7 @@
       "team": "NYG",
       "position": "RB",
       "points": 51,
-      "source_rank": 65,
+      "source_rank": 64,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 51,
@@ -5693,7 +5693,7 @@
       "team": "KC",
       "position": "TE",
       "points": 50,
-      "source_rank": 49,
+      "source_rank": 51,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 50,
@@ -5706,9 +5706,9 @@
         "rushTotal": "0",
         "rush_yds": "0",
         "rush_tds": "0",
-        "receivingTotal": 47.67,
+        "receivingTotal": 47.59,
         "rec_catch": 19.3,
-        "rec_yds": 206.9,
+        "rec_yds": 206.1,
         "rec_tds": 1.28,
         "returningTotal": "0",
         "pr_yds_total": "0",
@@ -5764,7 +5764,7 @@
       "team": "WAS",
       "position": "WR",
       "points": 50,
-      "source_rank": 56,
+      "source_rank": 57,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 50,
@@ -5899,77 +5899,6 @@
     },
     {
       "player_id": "",
-      "source_player_id": "35925",
-      "name": "Jeremiyah Love",
-      "team": "ARI",
-      "position": "RB",
-      "points": 50,
-      "source_rank": 69,
-      "projections": {
-        "games_played": 4,
-        "weekly3dPts": 50,
-        "passTotal": "0",
-        "pass_att": "0",
-        "pass_cmp": "0",
-        "pass_yds": "0",
-        "pass_tds": "0",
-        "pass_int": "0",
-        "rushTotal": 27.21,
-        "rush_yds": 200.7,
-        "rush_tds": 1.29,
-        "receivingTotal": 18.76,
-        "rec_catch": 9.3,
-        "rec_yds": 73.6,
-        "rec_tds": 0.35,
-        "returningTotal": "0",
-        "pr_yds_total": "0",
-        "kr_yds_total": "0",
-        "return_touchdowns": "0",
-        "kickingTotal": "0",
-        "k_xp": "0",
-        "k_fg_0_29": "0",
-        "k_fg_30_39": "0",
-        "k_fg_40_49": "0",
-        "k_fg_50_59": "0",
-        "k_fg_60": "0",
-        "defensiveTotal": "0",
-        "def_opp_pts": "0.0",
-        "def_opp_yds": "0.0",
-        "def_sack": "0",
-        "def_int": "0",
-        "def_fum_rec": "0",
-        "def_tds": "0",
-        "idpTotal": "0",
-        "idp_solo": "0",
-        "idp_assist": "0",
-        "idp_sack": "0",
-        "idp_pass_def": "0",
-        "idp_int": "0",
-        "idp_fum_forced": "0",
-        "idp_fum_rec": "0",
-        "idp_tds": "0",
-        "dsValue": 21
-      },
-      "analysis": {
-        "player.bottom_line": "Love is an electrifying dual-threat back and a good bet for big 2026 volume after going third overall in the draft. A shoddy Cardinals offense could cap his production, but there’s top-5 upside if things break right. Love is worth considering as early as the late second round of fantasy drafts, particularly in PPR formats. Read Full Profile > Customize Love’s projection for your exact league settings inside the Draft War Room ."
-      },
-      "analysis_links": {
-        "player.bottom_line": "https://www.draftsharks.com/fantasy/points-outlook/jeremiyah-love/35925"
-      },
-      "points_std": 40,
-      "points_half": 45,
-      "points_ppr": 50,
-      "points_tep": 50,
-      "analysis_articles": [
-        {
-          "key": "player.bottom_line",
-          "text": "Love is an electrifying dual-threat back and a good bet for big 2026 volume after going third overall in the draft. A shoddy Cardinals offense could cap his production, but there’s top-5 upside if things break right. Love is worth considering as early as the late second round of fantasy drafts, particularly in PPR formats. Read Full Profile > Customize Love’s projection for your exact league settings inside the Draft War Room .",
-          "url": "https://www.draftsharks.com/fantasy/points-outlook/jeremiyah-love/35925"
-        }
-      ]
-    },
-    {
-      "player_id": "",
       "source_player_id": "10223",
       "name": "T.J. Hockenson",
       "team": "MIN",
@@ -6046,7 +5975,7 @@
       "team": "DEN",
       "position": "WR",
       "points": 49,
-      "source_rank": 61,
+      "source_rank": 62,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 49,
@@ -6115,7 +6044,7 @@
       "team": "TB",
       "position": "WR",
       "points": 49,
-      "source_rank": 64,
+      "source_rank": 65,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 49,
@@ -6255,7 +6184,7 @@
       "team": "NO",
       "position": "RB",
       "points": 49,
-      "source_rank": 70,
+      "source_rank": 69,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 49,
@@ -6326,7 +6255,7 @@
       "team": "SF",
       "position": "LB",
       "points": 49,
-      "source_rank": 132,
+      "source_rank": 133,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 49,
@@ -6395,7 +6324,7 @@
       "team": "BUF",
       "position": "WR",
       "points": 48,
-      "source_rank": 72,
+      "source_rank": 71,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 48,
@@ -6466,7 +6395,7 @@
       "team": "LAR",
       "position": "RB",
       "points": 48,
-      "source_rank": 73,
+      "source_rank": 72,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 48,
@@ -6537,7 +6466,7 @@
       "team": "NYJ",
       "position": "RB",
       "points": 48,
-      "source_rank": 74,
+      "source_rank": 73,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 48,
@@ -6608,7 +6537,7 @@
       "team": "PHI",
       "position": "RB",
       "points": 48,
-      "source_rank": 75,
+      "source_rank": 74,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 48,
@@ -6679,7 +6608,7 @@
       "team": "BAL",
       "position": "RB",
       "points": 48,
-      "source_rank": 76,
+      "source_rank": 75,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 48,
@@ -6750,7 +6679,7 @@
       "team": "HOU",
       "position": "RB",
       "points": 48,
-      "source_rank": 77,
+      "source_rank": 76,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 48,
@@ -6794,7 +6723,7 @@
         "idp_fum_forced": "0",
         "idp_fum_rec": "0",
         "idp_tds": "0",
-        "dsValue": 19
+        "dsValue": 20
       },
       "analysis": {
         "player.bottom_line": "Marks proved decent in a split backfield as a rookie, but his efficiency numbers were among the worst at the position. He enters 2026 as the expected No. 2 behind David Montgomery, which limits the upside. There's not much excitement here, though he's fine as a stash in case Montgomery goes down. Customize his projection for your exact league settings inside the Draft War Room . Read Full Profile >"
@@ -6821,7 +6750,7 @@
       "team": "NYJ",
       "position": "RB",
       "points": 48,
-      "source_rank": 78,
+      "source_rank": 77,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 48,
@@ -6865,7 +6794,7 @@
         "idp_fum_forced": "0",
         "idp_fum_rec": "0",
         "idp_tds": "0",
-        "dsValue": 19
+        "dsValue": 20
       },
       "analysis": {
         "player.bottom_line": "Allen’s fine as a late-round fantasy stash in case Breece Hall goes down. The starter’s knee history adds some upside there. But Allen would still find himself in a poor offense and likely facing uncertain workloads. He falls short of offering real fantasy excitement. Read Full Profile >"
@@ -6887,83 +6816,12 @@
     },
     {
       "player_id": "",
-      "source_player_id": "13548",
-      "name": "Josh Downs",
-      "team": "KC",
-      "position": "WR",
-      "points": 48,
-      "source_rank": 79,
-      "projections": {
-        "games_played": 4,
-        "weekly3dPts": 48,
-        "passTotal": "0",
-        "pass_att": "0",
-        "pass_cmp": "0",
-        "pass_yds": "0",
-        "pass_tds": "0",
-        "pass_int": "0",
-        "rushTotal": "0",
-        "rush_yds": "0",
-        "rush_tds": "0",
-        "receivingTotal": 46.84,
-        "rec_catch": 18.5,
-        "rec_yds": 218.6,
-        "rec_tds": 1.08,
-        "returningTotal": "0",
-        "pr_yds_total": "0",
-        "kr_yds_total": "0",
-        "return_touchdowns": "0",
-        "kickingTotal": "0",
-        "k_xp": "0",
-        "k_fg_0_29": "0",
-        "k_fg_30_39": "0",
-        "k_fg_40_49": "0",
-        "k_fg_50_59": "0",
-        "k_fg_60": "0",
-        "defensiveTotal": "0",
-        "def_opp_pts": "0.0",
-        "def_opp_yds": "0.0",
-        "def_sack": "0",
-        "def_int": "0",
-        "def_fum_rec": "0",
-        "def_tds": "0",
-        "idpTotal": "0",
-        "idp_solo": "0",
-        "idp_assist": "0",
-        "idp_sack": "0",
-        "idp_pass_def": "0",
-        "idp_int": "0",
-        "idp_fum_forced": "0",
-        "idp_fum_rec": "0",
-        "idp_tds": "0",
-        "dsValue": 19
-      },
-      "analysis": {
-        "player.bottom_line": "Downs gets a boost in available opportunity with Michael Pittman Jr. gone. But he needs to prove a down 2025 is behind him and needs QB Daniel Jones (Achilles) to prove he’s healthy. Downs gets a path to career-high usage but faces multiple risk factors. He’s appropriately priced in WR4 range and has showed there’s upside at least into mid-WR3 range if things to his way. Customize his projection for your exact league settings inside the Draft War Room . Read Full Profile >"
-      },
-      "analysis_links": {
-        "player.bottom_line": "https://www.draftsharks.com/fantasy/points-outlook/josh-downs/13548"
-      },
-      "points_std": 29,
-      "points_half": 38,
-      "points_ppr": 48,
-      "points_tep": 48,
-      "analysis_articles": [
-        {
-          "key": "player.bottom_line",
-          "text": "Downs gets a boost in available opportunity with Michael Pittman Jr. gone. But he needs to prove a down 2025 is behind him and needs QB Daniel Jones (Achilles) to prove he’s healthy. Downs gets a path to career-high usage but faces multiple risk factors. He’s appropriately priced in WR4 range and has showed there’s upside at least into mid-WR3 range if things to his way. Customize his projection for your exact league settings inside the Draft War Room . Read Full Profile >",
-          "url": "https://www.draftsharks.com/fantasy/points-outlook/josh-downs/13548"
-        }
-      ]
-    },
-    {
-      "player_id": "",
       "source_player_id": "35107",
       "name": "Payton Wilson",
       "team": "PIT",
       "position": "LB",
       "points": 48,
-      "source_rank": 134,
+      "source_rank": 135,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 48,
@@ -7032,7 +6890,7 @@
       "team": "IND",
       "position": "TE",
       "points": 47,
-      "source_rank": 71,
+      "source_rank": 70,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 47,
@@ -7093,6 +6951,77 @@
           "key": "player.bottom_line",
           "text": "Warren delivered a strong rookie season and could be set up for an even bigger 2026 role thanks to Michael Pittman Jr.’s departure. He profiles as an ideal short-area target for a recovering Daniel Jones and fits comfortably at his TE4 ADP. Customize his projection for your exact league settings inside the Draft War Room . Read Full Profile >",
           "url": "https://www.draftsharks.com/fantasy/points-outlook/tyler-warren/35359"
+        }
+      ]
+    },
+    {
+      "player_id": "",
+      "source_player_id": "13548",
+      "name": "Josh Downs",
+      "team": "KC",
+      "position": "WR",
+      "points": 47,
+      "source_rank": 79,
+      "projections": {
+        "games_played": 4,
+        "weekly3dPts": 47,
+        "passTotal": "0",
+        "pass_att": "0",
+        "pass_cmp": "0",
+        "pass_yds": "0",
+        "pass_tds": "0",
+        "pass_int": "0",
+        "rushTotal": "0",
+        "rush_yds": "0",
+        "rush_tds": "0",
+        "receivingTotal": 46.52,
+        "rec_catch": 18.4,
+        "rec_yds": 217,
+        "rec_tds": 1.07,
+        "returningTotal": "0",
+        "pr_yds_total": "0",
+        "kr_yds_total": "0",
+        "return_touchdowns": "0",
+        "kickingTotal": "0",
+        "k_xp": "0",
+        "k_fg_0_29": "0",
+        "k_fg_30_39": "0",
+        "k_fg_40_49": "0",
+        "k_fg_50_59": "0",
+        "k_fg_60": "0",
+        "defensiveTotal": "0",
+        "def_opp_pts": "0.0",
+        "def_opp_yds": "0.0",
+        "def_sack": "0",
+        "def_int": "0",
+        "def_fum_rec": "0",
+        "def_tds": "0",
+        "idpTotal": "0",
+        "idp_solo": "0",
+        "idp_assist": "0",
+        "idp_sack": "0",
+        "idp_pass_def": "0",
+        "idp_int": "0",
+        "idp_fum_forced": "0",
+        "idp_fum_rec": "0",
+        "idp_tds": "0",
+        "dsValue": 19
+      },
+      "analysis": {
+        "player.bottom_line": "Downs gets a boost in available opportunity with Michael Pittman Jr. gone. But he needs to prove a down 2025 is behind him and needs QB Daniel Jones (Achilles) to prove he’s healthy. Downs gets a path to career-high usage but faces multiple risk factors. He’s appropriately priced in WR4 range and has showed there’s upside at least into mid-WR3 range if things to his way. Customize his projection for your exact league settings inside the Draft War Room . Read Full Profile >"
+      },
+      "analysis_links": {
+        "player.bottom_line": "https://www.draftsharks.com/fantasy/points-outlook/josh-downs/13548"
+      },
+      "points_std": 29,
+      "points_half": 38,
+      "points_ppr": 47,
+      "points_tep": 47,
+      "analysis_articles": [
+        {
+          "key": "player.bottom_line",
+          "text": "Downs gets a boost in available opportunity with Michael Pittman Jr. gone. But he needs to prove a down 2025 is behind him and needs QB Daniel Jones (Achilles) to prove he’s healthy. Downs gets a path to career-high usage but faces multiple risk factors. He’s appropriately priced in WR4 range and has showed there’s upside at least into mid-WR3 range if things to his way. Customize his projection for your exact league settings inside the Draft War Room . Read Full Profile >",
+          "url": "https://www.draftsharks.com/fantasy/points-outlook/josh-downs/13548"
         }
       ]
     },
@@ -7174,7 +7103,7 @@
       "team": "LV",
       "position": "LB",
       "points": 47,
-      "source_rank": 141,
+      "source_rank": 142,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 47,
@@ -7243,7 +7172,7 @@
       "team": "MIN",
       "position": "LB",
       "points": 47,
-      "source_rank": 143,
+      "source_rank": 144,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 47,
@@ -7356,7 +7285,7 @@
         "idp_fum_forced": "0",
         "idp_fum_rec": "0",
         "idp_tds": "0",
-        "dsValue": 16
+        "dsValue": 15
       },
       "analysis": {
         "player.bottom_line": "Meyers’ consistent scoring carried over from a poor Raiders offense to his half-season with the Jaguars, and then Jacksonville showed its commitment with a $20 million-a-year extension. He should maintain a strong role in a high-upside offense. Meyers looks like a potential steal at his WR4 ADP. Customize his projection for your exact league settings inside the Draft War Room . Read Full Profile >"
@@ -7383,7 +7312,7 @@
       "team": "PIT",
       "position": "WR",
       "points": 46,
-      "source_rank": 89,
+      "source_rank": 90,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 46,
@@ -7454,7 +7383,7 @@
       "team": "SEA",
       "position": "LB",
       "points": 46,
-      "source_rank": 146,
+      "source_rank": 145,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 46,
@@ -7523,7 +7452,7 @@
       "team": "KC",
       "position": "LB",
       "points": 46,
-      "source_rank": 148,
+      "source_rank": 149,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 46,
@@ -7592,7 +7521,7 @@
       "team": "JAC",
       "position": "LB",
       "points": 46,
-      "source_rank": 149,
+      "source_rank": 150,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 46,
@@ -7661,7 +7590,7 @@
       "team": "MIA",
       "position": "LB",
       "points": 46,
-      "source_rank": 155,
+      "source_rank": 154,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 46,
@@ -7730,7 +7659,7 @@
       "team": "CHI",
       "position": "RB",
       "points": 45,
-      "source_rank": 83,
+      "source_rank": 81,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 45,
@@ -7740,12 +7669,12 @@
         "pass_yds": "0",
         "pass_tds": "0",
         "pass_int": "0",
-        "rushTotal": 32.21,
-        "rush_yds": 218.5,
+        "rushTotal": 32.26,
+        "rush_yds": 219,
         "rush_tds": 1.86,
-        "receivingTotal": 7.34,
+        "receivingTotal": 7.39,
         "rec_catch": 3.7,
-        "rec_yds": 28.6,
+        "rec_yds": 29.1,
         "rec_tds": 0.13,
         "returningTotal": "0",
         "pr_yds_total": "0",
@@ -7801,7 +7730,7 @@
       "team": "BUF",
       "position": "TE",
       "points": 45,
-      "source_rank": 90,
+      "source_rank": 89,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 45,
@@ -7872,7 +7801,7 @@
       "team": "NO",
       "position": "WR",
       "points": 45,
-      "source_rank": 97,
+      "source_rank": 98,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 45,
@@ -7916,7 +7845,7 @@
         "idp_fum_forced": "0",
         "idp_fum_rec": "0",
         "idp_tds": "0",
-        "dsValue": 14
+        "dsValue": 13
       },
       "analysis": {
         "player.bottom_line": "Tyson looks positioned for good immediate usage after landing in a shallow WR room with a pass-friendly staff. And there’s contingent upside in Chris Olave’s concussion history. Tyson will need to stay healthy, though, after missing 34% of his games over the past four college seasons. Overall, he’s a decent target on the border of WR3-4 territory. Just beware of chasing him much earlier. Customize his projection for your exact league settings inside the Draft War Room . Read Full Profile >"
@@ -8014,7 +7943,7 @@
       "team": "TB",
       "position": "WR",
       "points": 44,
-      "source_rank": 100,
+      "source_rank": 102,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 44,
@@ -8058,7 +7987,7 @@
         "idp_fum_forced": "0",
         "idp_fum_rec": "0",
         "idp_tds": "0",
-        "dsValue": 13
+        "dsValue": 12
       },
       "analysis": {
         "player.bottom_line": ""
@@ -8078,12 +8007,83 @@
     },
     {
       "player_id": "",
+      "source_player_id": "35949",
+      "name": "Denzel Boston",
+      "team": "CLE",
+      "position": "WR",
+      "points": 44,
+      "source_rank": 104,
+      "projections": {
+        "games_played": 4,
+        "weekly3dPts": 44,
+        "passTotal": "0",
+        "pass_att": "0",
+        "pass_cmp": "0",
+        "pass_yds": "0",
+        "pass_tds": "0",
+        "pass_int": "0",
+        "rushTotal": "0",
+        "rush_yds": "0",
+        "rush_tds": "0",
+        "receivingTotal": 40.86,
+        "rec_catch": 14.4,
+        "rec_yds": 196.8,
+        "rec_tds": 1.13,
+        "returningTotal": "0",
+        "pr_yds_total": "0",
+        "kr_yds_total": "0",
+        "return_touchdowns": "0",
+        "kickingTotal": "0",
+        "k_xp": "0",
+        "k_fg_0_29": "0",
+        "k_fg_30_39": "0",
+        "k_fg_40_49": "0",
+        "k_fg_50_59": "0",
+        "k_fg_60": "0",
+        "defensiveTotal": "0",
+        "def_opp_pts": "0.0",
+        "def_opp_yds": "0.0",
+        "def_sack": "0",
+        "def_int": "0",
+        "def_fum_rec": "0",
+        "def_tds": "0",
+        "idpTotal": "0",
+        "idp_solo": "0",
+        "idp_assist": "0",
+        "idp_sack": "0",
+        "idp_pass_def": "0",
+        "idp_int": "0",
+        "idp_fum_forced": "0",
+        "idp_fum_rec": "0",
+        "idp_tds": "0",
+        "dsValue": 12
+      },
+      "analysis": {
+        "player.bottom_line": "Boston brings an intriguing blend of size, ball skills, and route-running ability. His second-round draft capital and a relatively weak Browns WR room point to an immediate role, particularly downfield and in the red zone. But Boston’s college production was modest, and Cleveland's shaky QB situation neuters the 2026 appeal. Consider the rookie just a late-round bench stash. Customize Boston’s projection for your exact league settings inside the Draft War Room . Read Full Profile >"
+      },
+      "analysis_links": {
+        "player.bottom_line": "https://www.draftsharks.com/fantasy/points-outlook/denzel-boston/35949"
+      },
+      "points_std": 29,
+      "points_half": 36,
+      "points_ppr": 44,
+      "points_tep": 44,
+      "analysis_articles": [
+        {
+          "key": "player.bottom_line",
+          "text": "Boston brings an intriguing blend of size, ball skills, and route-running ability. His second-round draft capital and a relatively weak Browns WR room point to an immediate role, particularly downfield and in the red zone. But Boston’s college production was modest, and Cleveland's shaky QB situation neuters the 2026 appeal. Consider the rookie just a late-round bench stash. Customize Boston’s projection for your exact league settings inside the Draft War Room . Read Full Profile >",
+          "url": "https://www.draftsharks.com/fantasy/points-outlook/denzel-boston/35949"
+        }
+      ]
+    },
+    {
+      "player_id": "",
       "source_player_id": "10772",
       "name": "Jaylen Waddle",
       "team": "DEN",
       "position": "WR",
       "points": 44,
-      "source_rank": 104,
+      "source_rank": 105,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 44,
@@ -8154,7 +8154,7 @@
       "team": "KC",
       "position": "WR",
       "points": 44,
-      "source_rank": 105,
+      "source_rank": 108,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 44,
@@ -8167,9 +8167,9 @@
         "rushTotal": 0.48,
         "rush_yds": 3,
         "rush_tds": 0.03,
-        "receivingTotal": 42.71,
+        "receivingTotal": 42.65,
         "rec_catch": 16.4,
-        "rec_yds": 179.1,
+        "rec_yds": 178.5,
         "rec_tds": 1.4,
         "returningTotal": "0",
         "pr_yds_total": "0",
@@ -8363,7 +8363,7 @@
       "team": "PHI",
       "position": "LB",
       "points": 44,
-      "source_rank": 168,
+      "source_rank": 169,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 44,
@@ -8432,7 +8432,7 @@
       "team": "NO",
       "position": "LB",
       "points": 44,
-      "source_rank": 169,
+      "source_rank": 170,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 44,
@@ -8781,7 +8781,7 @@
       "team": "SF",
       "position": "WR",
       "points": 43,
-      "source_rank": 109,
+      "source_rank": 110,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 43,
@@ -8850,7 +8850,7 @@
       "team": "ARI",
       "position": "WR",
       "points": 43,
-      "source_rank": 114,
+      "source_rank": 115,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 43,
@@ -8894,7 +8894,7 @@
         "idp_fum_forced": "0",
         "idp_fum_rec": "0",
         "idp_tds": "0",
-        "dsValue": 11
+        "dsValue": 10
       },
       "analysis": {
         "player.bottom_line": ""
@@ -8919,7 +8919,7 @@
       "team": "NYJ",
       "position": "WR",
       "points": 43,
-      "source_rank": 116,
+      "source_rank": 117,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 43,
@@ -8990,7 +8990,7 @@
       "team": "LAC",
       "position": "WR",
       "points": 43,
-      "source_rank": 118,
+      "source_rank": 120,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 43,
@@ -9034,7 +9034,7 @@
         "idp_fum_forced": "0",
         "idp_fum_rec": "0",
         "idp_tds": "0",
-        "dsValue": 10
+        "dsValue": 9
       },
       "analysis": {
         "player.bottom_line": "Johnston remains a boom-bust fantasy bet. The TD production has carried him for two straight seasons, while he lagged in yards per route and yards per target. The good news? Keenan Allen’s 122 vacated targets and OC Mike McDaniel’s arrival create a real opportunity for Year 4 growth. Treat Johnston as a volatile WR4 with WR3 upside if the targets increase. Customize his projection for your exact league settings inside the Draft War Room . Read Full Profile >"
@@ -9130,7 +9130,7 @@
       "team": "BUF",
       "position": "LB",
       "points": 43,
-      "source_rank": 176,
+      "source_rank": 177,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 43,
@@ -9199,7 +9199,7 @@
       "team": "NYJ",
       "position": "LB",
       "points": 43,
-      "source_rank": 181,
+      "source_rank": 182,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 43,
@@ -9258,6 +9258,77 @@
           "key": "player.bottom_line",
           "text": "",
           "url": null
+        }
+      ]
+    },
+    {
+      "player_id": "",
+      "source_player_id": "35925",
+      "name": "Jeremiyah Love",
+      "team": "ARI",
+      "position": "RB",
+      "points": 42,
+      "source_rank": 83,
+      "projections": {
+        "games_played": 3,
+        "weekly3dPts": 42,
+        "passTotal": "0",
+        "pass_att": "0",
+        "pass_cmp": "0",
+        "pass_yds": "0",
+        "pass_tds": "0",
+        "pass_int": "0",
+        "rushTotal": 20.54,
+        "rush_yds": 152.6,
+        "rush_tds": 0.98,
+        "receivingTotal": 15.23,
+        "rec_catch": 7.5,
+        "rec_yds": 60.5,
+        "rec_tds": 0.28,
+        "returningTotal": "0",
+        "pr_yds_total": "0",
+        "kr_yds_total": "0",
+        "return_touchdowns": "0",
+        "kickingTotal": "0",
+        "k_xp": "0",
+        "k_fg_0_29": "0",
+        "k_fg_30_39": "0",
+        "k_fg_40_49": "0",
+        "k_fg_50_59": "0",
+        "k_fg_60": "0",
+        "defensiveTotal": "0",
+        "def_opp_pts": "0.0",
+        "def_opp_yds": "0.0",
+        "def_sack": "0",
+        "def_int": "0",
+        "def_fum_rec": "0",
+        "def_tds": "0",
+        "idpTotal": "0",
+        "idp_solo": "0",
+        "idp_assist": "0",
+        "idp_sack": "0",
+        "idp_pass_def": "0",
+        "idp_int": "0",
+        "idp_fum_forced": "0",
+        "idp_fum_rec": "0",
+        "idp_tds": "0",
+        "dsValue": 17
+      },
+      "analysis": {
+        "player.bottom_line": "Love is an electrifying dual-threat back and a good bet for big 2026 volume after going third overall in the draft. A shoddy Cardinals offense could cap his production, but there’s top-5 upside if things break right. Love is worth considering as early as the late second round of fantasy drafts, particularly in PPR formats. Read Full Profile > Customize Love’s projection for your exact league settings inside the Draft War Room ."
+      },
+      "analysis_links": {
+        "player.bottom_line": "https://www.draftsharks.com/fantasy/points-outlook/jeremiyah-love/35925"
+      },
+      "points_std": 33,
+      "points_half": 37,
+      "points_ppr": 42,
+      "points_tep": 42,
+      "analysis_articles": [
+        {
+          "key": "player.bottom_line",
+          "text": "Love is an electrifying dual-threat back and a good bet for big 2026 volume after going third overall in the draft. A shoddy Cardinals offense could cap his production, but there’s top-5 upside if things break right. Love is worth considering as early as the late second round of fantasy drafts, particularly in PPR formats. Read Full Profile > Customize Love’s projection for your exact league settings inside the Draft War Room .",
+          "url": "https://www.draftsharks.com/fantasy/points-outlook/jeremiyah-love/35925"
         }
       ]
     },
@@ -9339,7 +9410,7 @@
       "team": "KC",
       "position": "RB",
       "points": 42,
-      "source_rank": 94,
+      "source_rank": 92,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 42,
@@ -9479,7 +9550,7 @@
       "team": "DET",
       "position": "TE",
       "points": 42,
-      "source_rank": 117,
+      "source_rank": 118,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 42,
@@ -9550,7 +9621,7 @@
       "team": "LV",
       "position": "WR",
       "points": 42,
-      "source_rank": 126,
+      "source_rank": 128,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 42,
@@ -9621,7 +9692,7 @@
       "team": "DAL",
       "position": "WR",
       "points": 42,
-      "source_rank": 128,
+      "source_rank": 132,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 42,
@@ -9690,7 +9761,7 @@
       "team": "TB",
       "position": "LB",
       "points": 42,
-      "source_rank": 185,
+      "source_rank": 186,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 42,
@@ -9759,7 +9830,7 @@
       "team": "BAL",
       "position": "LB",
       "points": 42,
-      "source_rank": 186,
+      "source_rank": 187,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 42,
@@ -9828,7 +9899,7 @@
       "team": "DEN",
       "position": "LB",
       "points": 42,
-      "source_rank": 193,
+      "source_rank": 194,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 42,
@@ -9963,12 +10034,83 @@
     },
     {
       "player_id": "",
+      "source_player_id": "12582",
+      "name": "Tyler Allgeier",
+      "team": "ARI",
+      "position": "RB",
+      "points": 41,
+      "source_rank": 95,
+      "projections": {
+        "games_played": 4,
+        "weekly3dPts": 41,
+        "passTotal": "0",
+        "pass_att": "0",
+        "pass_cmp": "0",
+        "pass_yds": "0",
+        "pass_tds": "0",
+        "pass_int": "0",
+        "rushTotal": 26.97,
+        "rush_yds": 208.1,
+        "rush_tds": 1.16,
+        "receivingTotal": 9.74,
+        "rec_catch": 5.5,
+        "rec_yds": 32.8,
+        "rec_tds": 0.16,
+        "returningTotal": "0",
+        "pr_yds_total": "0",
+        "kr_yds_total": "0",
+        "return_touchdowns": "0",
+        "kickingTotal": "0",
+        "k_xp": "0",
+        "k_fg_0_29": "0",
+        "k_fg_30_39": "0",
+        "k_fg_40_49": "0",
+        "k_fg_50_59": "0",
+        "k_fg_60": "0",
+        "defensiveTotal": "0",
+        "def_opp_pts": "0.0",
+        "def_opp_yds": "0.0",
+        "def_sack": "0",
+        "def_int": "0",
+        "def_fum_rec": "0",
+        "def_tds": "0",
+        "idpTotal": "0",
+        "idp_solo": "0",
+        "idp_assist": "0",
+        "idp_sack": "0",
+        "idp_pass_def": "0",
+        "idp_int": "0",
+        "idp_fum_forced": "0",
+        "idp_fum_rec": "0",
+        "idp_tds": "0",
+        "dsValue": 14
+      },
+      "analysis": {
+        "player.bottom_line": "Allgeier goes from backing up Bijan Robinson in Atlanta to backing up Jeremiyah Love in Arizona. There’s a chance he earns a big enough rushing role to have fringe standalone fantasy value, particularly in non-PPR leagues. But he’s more likely to settle in as a pure handcuff. Read Full Profile > Customize Allgeier’s projection for your exact league settings inside the Draft War Room ."
+      },
+      "analysis_links": {
+        "player.bottom_line": "https://www.draftsharks.com/fantasy/points-outlook/tyler-allgeier/12582"
+      },
+      "points_std": 35,
+      "points_half": 38,
+      "points_ppr": 41,
+      "points_tep": 41,
+      "analysis_articles": [
+        {
+          "key": "player.bottom_line",
+          "text": "Allgeier goes from backing up Bijan Robinson in Atlanta to backing up Jeremiyah Love in Arizona. There’s a chance he earns a big enough rushing role to have fringe standalone fantasy value, particularly in non-PPR leagues. But he’s more likely to settle in as a pure handcuff. Read Full Profile > Customize Allgeier’s projection for your exact league settings inside the Draft War Room .",
+          "url": "https://www.draftsharks.com/fantasy/points-outlook/tyler-allgeier/12582"
+        }
+      ]
+    },
+    {
+      "player_id": "",
       "source_player_id": "6973",
       "name": "Davante Adams",
       "team": "LAR",
       "position": "WR",
       "points": 41,
-      "source_rank": 102,
+      "source_rank": 103,
       "projections": {
         "games_played": 3,
         "weekly3dPts": 41,
@@ -10039,7 +10181,7 @@
       "team": "WAS",
       "position": "TE",
       "points": 41,
-      "source_rank": 135,
+      "source_rank": 136,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 41,
@@ -10110,7 +10252,7 @@
       "team": "TB",
       "position": "TE",
       "points": 41,
-      "source_rank": 136,
+      "source_rank": 137,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 41,
@@ -10181,7 +10323,7 @@
       "team": "LAR",
       "position": "WR",
       "points": 41,
-      "source_rank": 144,
+      "source_rank": 146,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 41,
@@ -10250,7 +10392,7 @@
       "team": "HOU",
       "position": "WR",
       "points": 41,
-      "source_rank": 150,
+      "source_rank": 152,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 41,
@@ -10294,7 +10436,7 @@
         "idp_fum_forced": "0",
         "idp_fum_rec": "0",
         "idp_tds": "0",
-        "dsValue": 6
+        "dsValue": 5
       },
       "analysis": {
         "player.bottom_line": "Harrison has not looked like an alpha through two NFL seasons and now faces added target competition from an ascending Michael Wilson and rookie RB Jeremiyah Love. There are also concerns with a Cardinals QB room of Jacoby Brissett and rookie Carson Beck. That all leaves Harrison as no better than a WR3 target in fantasy drafts. Customize Harrison’s projection for your exact league settings inside the Draft War Room . Read Full Profile >"
@@ -10321,7 +10463,7 @@
       "team": "NO",
       "position": "WR",
       "points": 41,
-      "source_rank": 153,
+      "source_rank": 155,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 41,
@@ -10390,7 +10532,7 @@
       "team": "MIA",
       "position": "WR",
       "points": 41,
-      "source_rank": 154,
+      "source_rank": 156,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 41,
@@ -10459,7 +10601,7 @@
       "team": "TB",
       "position": "DB",
       "points": 41,
-      "source_rank": 160,
+      "source_rank": 161,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 41,
@@ -10597,7 +10739,7 @@
       "team": "HOU",
       "position": "DB",
       "points": 41,
-      "source_rank": 171,
+      "source_rank": 172,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 41,
@@ -10666,7 +10808,7 @@
       "team": "SF",
       "position": "WR",
       "points": 40,
-      "source_rank": 122,
+      "source_rank": 124,
       "projections": {
         "games_played": 3,
         "weekly3dPts": 40,
@@ -10727,75 +10869,6 @@
           "key": "player.bottom_line",
           "text": "You shouldn’t be drafting the 30-year-old Samuel to start for your fantasy team, but that’s also not where his ADP sits. His low-WR5 cost means you can take a shot on the veteran in a familiar situation with multiple injury risks around him that present opportunity upside. He’s a solid reserve with a chance to deliver a usable WR3-level season. Customize his projection for your exact league settings inside the Draft War Room . Read Full Profile >",
           "url": "https://www.draftsharks.com/fantasy/points-outlook/deebo-samuel/10205"
-        }
-      ]
-    },
-    {
-      "player_id": "",
-      "source_player_id": "13556",
-      "name": "Xavier Hutchinson",
-      "team": "HOU",
-      "position": "WR",
-      "points": 40,
-      "source_rank": 156,
-      "projections": {
-        "games_played": 4,
-        "weekly3dPts": 40,
-        "passTotal": "0",
-        "pass_att": "0",
-        "pass_cmp": "0",
-        "pass_yds": "0",
-        "pass_tds": "0",
-        "pass_int": "0",
-        "rushTotal": 0.05,
-        "rush_yds": 0.5,
-        "rush_tds": "0",
-        "receivingTotal": 34.05,
-        "rec_catch": 12.8,
-        "rec_yds": 149.5,
-        "rec_tds": 1.05,
-        "returningTotal": "0",
-        "pr_yds_total": "0",
-        "kr_yds_total": "0",
-        "return_touchdowns": "0",
-        "kickingTotal": "0",
-        "k_xp": "0",
-        "k_fg_0_29": "0",
-        "k_fg_30_39": "0",
-        "k_fg_40_49": "0",
-        "k_fg_50_59": "0",
-        "k_fg_60": "0",
-        "defensiveTotal": "0",
-        "def_opp_pts": "0.0",
-        "def_opp_yds": "0.0",
-        "def_sack": "0",
-        "def_int": "0",
-        "def_fum_rec": "0",
-        "def_tds": "0",
-        "idpTotal": "0",
-        "idp_solo": "0",
-        "idp_assist": "0",
-        "idp_sack": "0",
-        "idp_pass_def": "0",
-        "idp_int": "0",
-        "idp_fum_forced": "0",
-        "idp_fum_rec": "0",
-        "idp_tds": "0",
-        "dsValue": 5
-      },
-      "analysis": {
-        "player.bottom_line": ""
-      },
-      "analysis_links": {},
-      "points_std": 25,
-      "points_half": 33,
-      "points_ppr": 40,
-      "points_tep": 40,
-      "analysis_articles": [
-        {
-          "key": "player.bottom_line",
-          "text": "",
-          "url": null
         }
       ]
     },
@@ -10870,12 +10943,81 @@
     },
     {
       "player_id": "",
+      "source_player_id": "13556",
+      "name": "Xavier Hutchinson",
+      "team": "HOU",
+      "position": "WR",
+      "points": 40,
+      "source_rank": 158,
+      "projections": {
+        "games_played": 4,
+        "weekly3dPts": 40,
+        "passTotal": "0",
+        "pass_att": "0",
+        "pass_cmp": "0",
+        "pass_yds": "0",
+        "pass_tds": "0",
+        "pass_int": "0",
+        "rushTotal": 0.05,
+        "rush_yds": 0.5,
+        "rush_tds": "0",
+        "receivingTotal": 34.05,
+        "rec_catch": 12.8,
+        "rec_yds": 149.5,
+        "rec_tds": 1.05,
+        "returningTotal": "0",
+        "pr_yds_total": "0",
+        "kr_yds_total": "0",
+        "return_touchdowns": "0",
+        "kickingTotal": "0",
+        "k_xp": "0",
+        "k_fg_0_29": "0",
+        "k_fg_30_39": "0",
+        "k_fg_40_49": "0",
+        "k_fg_50_59": "0",
+        "k_fg_60": "0",
+        "defensiveTotal": "0",
+        "def_opp_pts": "0.0",
+        "def_opp_yds": "0.0",
+        "def_sack": "0",
+        "def_int": "0",
+        "def_fum_rec": "0",
+        "def_tds": "0",
+        "idpTotal": "0",
+        "idp_solo": "0",
+        "idp_assist": "0",
+        "idp_sack": "0",
+        "idp_pass_def": "0",
+        "idp_int": "0",
+        "idp_fum_forced": "0",
+        "idp_fum_rec": "0",
+        "idp_tds": "0",
+        "dsValue": 5
+      },
+      "analysis": {
+        "player.bottom_line": ""
+      },
+      "analysis_links": {},
+      "points_std": 25,
+      "points_half": 33,
+      "points_ppr": 40,
+      "points_tep": 40,
+      "analysis_articles": [
+        {
+          "key": "player.bottom_line",
+          "text": "",
+          "url": null
+        }
+      ]
+    },
+    {
+      "player_id": "",
       "source_player_id": "35018",
       "name": "Adonai Mitchell",
       "team": "NYJ",
       "position": "WR",
       "points": 40,
-      "source_rank": 158,
+      "source_rank": 160,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 40,
@@ -10946,7 +11088,7 @@
       "team": "PIT",
       "position": "TE",
       "points": 40,
-      "source_rank": 161,
+      "source_rank": 165,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 40,
@@ -11017,7 +11159,7 @@
       "team": "GB",
       "position": "DB",
       "points": 40,
-      "source_rank": 170,
+      "source_rank": 171,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 40,
@@ -11086,7 +11228,7 @@
       "team": "HOU",
       "position": "WR",
       "points": 40,
-      "source_rank": 173,
+      "source_rank": 176,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 40,
@@ -11155,7 +11297,7 @@
       "team": "NYG",
       "position": "WR",
       "points": 40,
-      "source_rank": 177,
+      "source_rank": 179,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 40,
@@ -11224,7 +11366,7 @@
       "team": "CLE",
       "position": "RB",
       "points": 39,
-      "source_rank": 99,
+      "source_rank": 100,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 39,
@@ -11359,154 +11501,12 @@
     },
     {
       "player_id": "",
-      "source_player_id": "12582",
-      "name": "Tyler Allgeier",
-      "team": "ARI",
-      "position": "RB",
-      "points": 39,
-      "source_rank": 103,
-      "projections": {
-        "games_played": 4,
-        "weekly3dPts": 39,
-        "passTotal": "0",
-        "pass_att": "0",
-        "pass_cmp": "0",
-        "pass_yds": "0",
-        "pass_tds": "0",
-        "pass_int": "0",
-        "rushTotal": 25.13,
-        "rush_yds": 192.7,
-        "rush_tds": 1.11,
-        "receivingTotal": 9.57,
-        "rec_catch": 5.4,
-        "rec_yds": 32.1,
-        "rec_tds": 0.16,
-        "returningTotal": "0",
-        "pr_yds_total": "0",
-        "kr_yds_total": "0",
-        "return_touchdowns": "0",
-        "kickingTotal": "0",
-        "k_xp": "0",
-        "k_fg_0_29": "0",
-        "k_fg_30_39": "0",
-        "k_fg_40_49": "0",
-        "k_fg_50_59": "0",
-        "k_fg_60": "0",
-        "defensiveTotal": "0",
-        "def_opp_pts": "0.0",
-        "def_opp_yds": "0.0",
-        "def_sack": "0",
-        "def_int": "0",
-        "def_fum_rec": "0",
-        "def_tds": "0",
-        "idpTotal": "0",
-        "idp_solo": "0",
-        "idp_assist": "0",
-        "idp_sack": "0",
-        "idp_pass_def": "0",
-        "idp_int": "0",
-        "idp_fum_forced": "0",
-        "idp_fum_rec": "0",
-        "idp_tds": "0",
-        "dsValue": 12
-      },
-      "analysis": {
-        "player.bottom_line": "Allgeier goes from backing up Bijan Robinson in Atlanta to backing up Jeremiyah Love in Arizona. There’s a chance he earns a big enough rushing role to have fringe standalone fantasy value, particularly in non-PPR leagues. But he’s more likely to settle in as a pure handcuff. Read Full Profile > Customize Allgeier’s projection for your exact league settings inside the Draft War Room ."
-      },
-      "analysis_links": {
-        "player.bottom_line": "https://www.draftsharks.com/fantasy/points-outlook/tyler-allgeier/12582"
-      },
-      "points_std": 33,
-      "points_half": 36,
-      "points_ppr": 39,
-      "points_tep": 39,
-      "analysis_articles": [
-        {
-          "key": "player.bottom_line",
-          "text": "Allgeier goes from backing up Bijan Robinson in Atlanta to backing up Jeremiyah Love in Arizona. There’s a chance he earns a big enough rushing role to have fringe standalone fantasy value, particularly in non-PPR leagues. But he’s more likely to settle in as a pure handcuff. Read Full Profile > Customize Allgeier’s projection for your exact league settings inside the Draft War Room .",
-          "url": "https://www.draftsharks.com/fantasy/points-outlook/tyler-allgeier/12582"
-        }
-      ]
-    },
-    {
-      "player_id": "",
-      "source_player_id": "35949",
-      "name": "Denzel Boston",
-      "team": "CLE",
-      "position": "WR",
-      "points": 39,
-      "source_rank": 131,
-      "projections": {
-        "games_played": 3,
-        "weekly3dPts": 39,
-        "passTotal": "0",
-        "pass_att": "0",
-        "pass_cmp": "0",
-        "pass_yds": "0",
-        "pass_tds": "0",
-        "pass_int": "0",
-        "rushTotal": "0",
-        "rush_yds": "0",
-        "rush_tds": "0",
-        "receivingTotal": 32.58,
-        "rec_catch": 11.7,
-        "rec_yds": 156.6,
-        "rec_tds": 0.87,
-        "returningTotal": "0",
-        "pr_yds_total": "0",
-        "kr_yds_total": "0",
-        "return_touchdowns": "0",
-        "kickingTotal": "0",
-        "k_xp": "0",
-        "k_fg_0_29": "0",
-        "k_fg_30_39": "0",
-        "k_fg_40_49": "0",
-        "k_fg_50_59": "0",
-        "k_fg_60": "0",
-        "defensiveTotal": "0",
-        "def_opp_pts": "0.0",
-        "def_opp_yds": "0.0",
-        "def_sack": "0",
-        "def_int": "0",
-        "def_fum_rec": "0",
-        "def_tds": "0",
-        "idpTotal": "0",
-        "idp_solo": "0",
-        "idp_assist": "0",
-        "idp_sack": "0",
-        "idp_pass_def": "0",
-        "idp_int": "0",
-        "idp_fum_forced": "0",
-        "idp_fum_rec": "0",
-        "idp_tds": "0",
-        "dsValue": 7
-      },
-      "analysis": {
-        "player.bottom_line": "Boston brings an intriguing blend of size, ball skills, and route-running ability. His second-round draft capital and a relatively weak Browns WR room point to an immediate role, particularly downfield and in the red zone. But Boston’s college production was modest, and Cleveland's shaky QB situation neuters the 2026 appeal. Consider the rookie just a late-round bench stash. Customize Boston’s projection for your exact league settings inside the Draft War Room . Read Full Profile >"
-      },
-      "analysis_links": {
-        "player.bottom_line": "https://www.draftsharks.com/fantasy/points-outlook/denzel-boston/35949"
-      },
-      "points_std": 25,
-      "points_half": 32,
-      "points_ppr": 39,
-      "points_tep": 39,
-      "analysis_articles": [
-        {
-          "key": "player.bottom_line",
-          "text": "Boston brings an intriguing blend of size, ball skills, and route-running ability. His second-round draft capital and a relatively weak Browns WR room point to an immediate role, particularly downfield and in the red zone. But Boston’s college production was modest, and Cleveland's shaky QB situation neuters the 2026 appeal. Consider the rookie just a late-round bench stash. Customize Boston’s projection for your exact league settings inside the Draft War Room . Read Full Profile >",
-          "url": "https://www.draftsharks.com/fantasy/points-outlook/denzel-boston/35949"
-        }
-      ]
-    },
-    {
-      "player_id": "",
       "source_player_id": "13129",
       "name": "Dane Belton",
       "team": "NYJ",
       "position": "DB",
       "points": 39,
-      "source_rank": 184,
+      "source_rank": 185,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 39,
@@ -11575,7 +11575,7 @@
       "team": "JAC",
       "position": "DB",
       "points": 39,
-      "source_rank": 187,
+      "source_rank": 188,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 39,
@@ -11644,7 +11644,7 @@
       "team": "PIT",
       "position": "WR",
       "points": 39,
-      "source_rank": 189,
+      "source_rank": 192,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 39,
@@ -11715,7 +11715,7 @@
       "team": "JAC",
       "position": "TE",
       "points": 39,
-      "source_rank": 203,
+      "source_rank": 204,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 39,
@@ -11786,7 +11786,7 @@
       "team": "MIN",
       "position": "K",
       "points": 39,
-      "source_rank": 204,
+      "source_rank": 205,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 39,
@@ -11855,7 +11855,7 @@
       "team": "SEA",
       "position": "TE",
       "points": 39,
-      "source_rank": 205,
+      "source_rank": 206,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 39,
@@ -11926,7 +11926,7 @@
       "team": "ATL",
       "position": "TE",
       "points": 39,
-      "source_rank": 214,
+      "source_rank": 217,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 39,
@@ -12066,7 +12066,7 @@
       "team": "BAL",
       "position": "LB",
       "points": 39,
-      "source_rank": 241,
+      "source_rank": 239,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 39,
@@ -12135,7 +12135,7 @@
       "team": "TEN",
       "position": "LB",
       "points": 39,
-      "source_rank": 249,
+      "source_rank": 247,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 39,
@@ -12186,7 +12186,7 @@
       },
       "analysis_links": {},
       "points_std": 39,
-      "points_half": 39,
+      "points_half": 0,
       "points_ppr": 39,
       "points_tep": 26,
       "analysis_articles": [
@@ -12204,7 +12204,7 @@
       "team": "SF",
       "position": "RB",
       "points": 38,
-      "source_rank": 107,
+      "source_rank": 106,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 38,
@@ -12273,7 +12273,7 @@
       "team": "DET",
       "position": "DB",
       "points": 38,
-      "source_rank": 198,
+      "source_rank": 199,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 38,
@@ -12342,7 +12342,7 @@
       "team": "CHI",
       "position": "DB",
       "points": 38,
-      "source_rank": 199,
+      "source_rank": 200,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 38,
@@ -12411,7 +12411,7 @@
       "team": "BAL",
       "position": "DB",
       "points": 38,
-      "source_rank": 200,
+      "source_rank": 201,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 38,
@@ -12480,7 +12480,7 @@
       "team": "MIN",
       "position": "DB",
       "points": 38,
-      "source_rank": 201,
+      "source_rank": 202,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 38,
@@ -12756,7 +12756,7 @@
       "team": "DAL",
       "position": "K",
       "points": 38,
-      "source_rank": 215,
+      "source_rank": 214,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 38,
@@ -12825,7 +12825,7 @@
       "team": "NE",
       "position": "WR",
       "points": 38,
-      "source_rank": 246,
+      "source_rank": 248,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 38,
@@ -12894,7 +12894,7 @@
       "team": "KC",
       "position": "WR",
       "points": 38,
-      "source_rank": 247,
+      "source_rank": 250,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 38,
@@ -12963,7 +12963,7 @@
       "team": "PIT",
       "position": "RB",
       "points": 37,
-      "source_rank": 110,
+      "source_rank": 111,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 37,
@@ -13034,7 +13034,7 @@
       "team": "LV",
       "position": "DL",
       "points": 37,
-      "source_rank": 124,
+      "source_rank": 125,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 37,
@@ -13103,7 +13103,7 @@
       "team": "WAS",
       "position": "WR",
       "points": 37,
-      "source_rank": 188,
+      "source_rank": 191,
       "projections": {
         "games_played": 3,
         "weekly3dPts": 37,
@@ -13793,7 +13793,7 @@
       "team": "CIN",
       "position": "K",
       "points": 36,
-      "source_rank": 229,
+      "source_rank": 232,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 36,
@@ -13931,7 +13931,7 @@
       "team": "NYJ",
       "position": "DB",
       "points": 36,
-      "source_rank": 237,
+      "source_rank": 236,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 36,
@@ -14000,7 +14000,7 @@
       "team": "DEN",
       "position": "DB",
       "points": 36,
-      "source_rank": 242,
+      "source_rank": 241,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 36,
@@ -14140,7 +14140,7 @@
       "team": "MIN",
       "position": "DL",
       "points": 35,
-      "source_rank": 129,
+      "source_rank": 130,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 35,
@@ -14209,7 +14209,7 @@
       "team": "MIN",
       "position": "DEF",
       "points": 35,
-      "source_rank": 165,
+      "source_rank": 166,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 35,
@@ -14278,7 +14278,7 @@
       "team": "SEA",
       "position": "DEF",
       "points": 35,
-      "source_rank": 172,
+      "source_rank": 173,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 35,
@@ -14342,12 +14342,81 @@
     },
     {
       "player_id": "",
+      "source_player_id": "10630",
+      "name": "Tyler Bass",
+      "team": "BUF",
+      "position": "K",
+      "points": 35,
+      "source_rank": 237,
+      "projections": {
+        "games_played": 4,
+        "weekly3dPts": 35,
+        "passTotal": "0",
+        "pass_att": "0",
+        "pass_cmp": "0",
+        "pass_yds": "0",
+        "pass_tds": "0",
+        "pass_int": "0",
+        "rushTotal": "0",
+        "rush_yds": "0",
+        "rush_tds": "0",
+        "receivingTotal": "0",
+        "rec_catch": "0",
+        "rec_yds": "0",
+        "rec_tds": "0",
+        "returningTotal": "0",
+        "pr_yds_total": "0",
+        "kr_yds_total": "0",
+        "return_touchdowns": "0",
+        "kickingTotal": 33.7,
+        "k_xp": 11.3,
+        "k_fg_0_29": 1.6,
+        "k_fg_30_39": 2,
+        "k_fg_40_49": 1.9,
+        "k_fg_50_59": 0.8,
+        "k_fg_60": "0",
+        "defensiveTotal": "0",
+        "def_opp_pts": "0.0",
+        "def_opp_yds": "0.0",
+        "def_sack": "0",
+        "def_int": "0",
+        "def_fum_rec": "0",
+        "def_tds": "0",
+        "idpTotal": "0",
+        "idp_solo": "0",
+        "idp_assist": "0",
+        "idp_sack": "0",
+        "idp_pass_def": "0",
+        "idp_int": "0",
+        "idp_fum_forced": "0",
+        "idp_fum_rec": "0",
+        "idp_tds": "0",
+        "dsValue": 1
+      },
+      "analysis": {
+        "player.bottom_line": ""
+      },
+      "analysis_links": {},
+      "points_std": 35,
+      "points_half": 35,
+      "points_ppr": 35,
+      "points_tep": 35,
+      "analysis_articles": [
+        {
+          "key": "player.bottom_line",
+          "text": "",
+          "url": null
+        }
+      ]
+    },
+    {
+      "player_id": "",
       "source_player_id": "35339",
       "name": "Tre Harris",
       "team": "LAC",
       "position": "WR",
       "points": 35,
-      "source_rank": 236,
+      "source_rank": 240,
       "projections": {
         "games_played": 3,
         "weekly3dPts": 35,
@@ -14413,81 +14482,12 @@
     },
     {
       "player_id": "",
-      "source_player_id": "10630",
-      "name": "Tyler Bass",
-      "team": "BUF",
-      "position": "K",
-      "points": 35,
-      "source_rank": 238,
-      "projections": {
-        "games_played": 4,
-        "weekly3dPts": 35,
-        "passTotal": "0",
-        "pass_att": "0",
-        "pass_cmp": "0",
-        "pass_yds": "0",
-        "pass_tds": "0",
-        "pass_int": "0",
-        "rushTotal": "0",
-        "rush_yds": "0",
-        "rush_tds": "0",
-        "receivingTotal": "0",
-        "rec_catch": "0",
-        "rec_yds": "0",
-        "rec_tds": "0",
-        "returningTotal": "0",
-        "pr_yds_total": "0",
-        "kr_yds_total": "0",
-        "return_touchdowns": "0",
-        "kickingTotal": 33.7,
-        "k_xp": 11.3,
-        "k_fg_0_29": 1.6,
-        "k_fg_30_39": 2,
-        "k_fg_40_49": 1.9,
-        "k_fg_50_59": 0.8,
-        "k_fg_60": "0",
-        "defensiveTotal": "0",
-        "def_opp_pts": "0.0",
-        "def_opp_yds": "0.0",
-        "def_sack": "0",
-        "def_int": "0",
-        "def_fum_rec": "0",
-        "def_tds": "0",
-        "idpTotal": "0",
-        "idp_solo": "0",
-        "idp_assist": "0",
-        "idp_sack": "0",
-        "idp_pass_def": "0",
-        "idp_int": "0",
-        "idp_fum_forced": "0",
-        "idp_fum_rec": "0",
-        "idp_tds": "0",
-        "dsValue": 1
-      },
-      "analysis": {
-        "player.bottom_line": ""
-      },
-      "analysis_links": {},
-      "points_std": 35,
-      "points_half": 35,
-      "points_ppr": 35,
-      "points_tep": 35,
-      "analysis_articles": [
-        {
-          "key": "player.bottom_line",
-          "text": "",
-          "url": null
-        }
-      ]
-    },
-    {
-      "player_id": "",
       "source_player_id": "35755",
       "name": "Kevin Winston Jr.",
       "team": "TEN",
       "position": "DB",
       "points": 35,
-      "source_rank": 243,
+      "source_rank": 242,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 35,
@@ -14556,7 +14556,7 @@
       "team": "DEN",
       "position": "DB",
       "points": 35,
-      "source_rank": 250,
+      "source_rank": 249,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 35,
@@ -14625,7 +14625,7 @@
       "team": "TB",
       "position": "RB",
       "points": 34,
-      "source_rank": 115,
+      "source_rank": 116,
       "projections": {
         "games_played": 3,
         "weekly3dPts": 34,
@@ -14696,7 +14696,7 @@
       "team": "NE",
       "position": "RB",
       "points": 34,
-      "source_rank": 125,
+      "source_rank": 126,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 34,
@@ -14740,7 +14740,7 @@
         "idp_fum_forced": "0",
         "idp_fum_rec": "0",
         "idp_tds": "0",
-        "dsValue": 9
+        "dsValue": 8
       },
       "analysis": {
         "player.bottom_line": "Henderson flashed an RB1 ceiling as a rookie, but his week-to-week production was shakier than the stats suggest. When he and Rhamondre Stevenson played together, Stevenson remained the preferred option for snaps, routes, targets, and goal-line work. Henderson likely needs to pull more work from Stevenson and keep hitting big plays to really outperform an RB22 ADP. The 23-year-old carries low-end RB2 appeal with top-10 upside if Stevenson misses time. Customize his projection for your exact league settings inside the Draft War Room . Read Full Profile >"
@@ -14836,7 +14836,7 @@
       "team": "HOU",
       "position": "DL",
       "points": 34,
-      "source_rank": 133,
+      "source_rank": 134,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 34,
@@ -14969,12 +14969,81 @@
     },
     {
       "player_id": "",
+      "source_player_id": "13415",
+      "name": "Zonovan Knight",
+      "team": "ARI",
+      "position": "RB",
+      "points": 33,
+      "source_rank": 129,
+      "projections": {
+        "games_played": 4,
+        "weekly3dPts": 33,
+        "passTotal": "0",
+        "pass_att": "0",
+        "pass_cmp": "0",
+        "pass_yds": "0",
+        "pass_tds": "0",
+        "pass_int": "0",
+        "rushTotal": 26.52,
+        "rush_yds": 174,
+        "rush_tds": 1.52,
+        "receivingTotal": 7.63,
+        "rec_catch": 4,
+        "rec_yds": 28.5,
+        "rec_tds": 0.13,
+        "returningTotal": "0",
+        "pr_yds_total": "0",
+        "kr_yds_total": "0",
+        "return_touchdowns": "0",
+        "kickingTotal": "0",
+        "k_xp": "0",
+        "k_fg_0_29": "0",
+        "k_fg_30_39": "0",
+        "k_fg_40_49": "0",
+        "k_fg_50_59": "0",
+        "k_fg_60": "0",
+        "defensiveTotal": "0",
+        "def_opp_pts": "0.0",
+        "def_opp_yds": "0.0",
+        "def_sack": "0",
+        "def_int": "0",
+        "def_fum_rec": "0",
+        "def_tds": "0",
+        "idpTotal": "0",
+        "idp_solo": "0",
+        "idp_assist": "0",
+        "idp_sack": "0",
+        "idp_pass_def": "0",
+        "idp_int": "0",
+        "idp_fum_forced": "0",
+        "idp_fum_rec": "0",
+        "idp_tds": "0",
+        "dsValue": 8
+      },
+      "analysis": {
+        "player.bottom_line": ""
+      },
+      "analysis_links": {},
+      "points_std": 29,
+      "points_half": 31,
+      "points_ppr": 33,
+      "points_tep": 33,
+      "analysis_articles": [
+        {
+          "key": "player.bottom_line",
+          "text": "",
+          "url": null
+        }
+      ]
+    },
+    {
+      "player_id": "",
       "source_player_id": "34987",
       "name": "Jonathon Brooks",
       "team": "CAR",
       "position": "RB",
       "points": 33,
-      "source_rank": 130,
+      "source_rank": 131,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 33,
@@ -15045,7 +15114,7 @@
       "team": "NYG",
       "position": "RB",
       "points": 32,
-      "source_rank": 140,
+      "source_rank": 141,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 32,
@@ -15185,7 +15254,7 @@
       "team": "TB",
       "position": "DEF",
       "points": 32,
-      "source_rank": 194,
+      "source_rank": 195,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 32,
@@ -15323,7 +15392,7 @@
       "team": "PIT",
       "position": "DEF",
       "points": 31,
-      "source_rank": 195,
+      "source_rank": 196,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 31,
@@ -15392,7 +15461,7 @@
       "team": "SF",
       "position": "DEF",
       "points": 31,
-      "source_rank": 196,
+      "source_rank": 197,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 31,
@@ -15461,7 +15530,7 @@
       "team": "CIN",
       "position": "RB",
       "points": 30,
-      "source_rank": 152,
+      "source_rank": 153,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 30,
@@ -15601,7 +15670,7 @@
       "team": "JAC",
       "position": "DL",
       "points": 29,
-      "source_rank": 190,
+      "source_rank": 189,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 29,
@@ -15670,7 +15739,7 @@
       "team": "DEN",
       "position": "DEF",
       "points": 29,
-      "source_rank": 216,
+      "source_rank": 215,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 29,
@@ -15739,7 +15808,7 @@
       "team": "CLE",
       "position": "DEF",
       "points": 29,
-      "source_rank": 217,
+      "source_rank": 216,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 29,
@@ -15946,7 +16015,7 @@
       "team": "CIN",
       "position": "DEF",
       "points": 29,
-      "source_rank": 230,
+      "source_rank": 229,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 29,
@@ -16015,7 +16084,7 @@
       "team": "IND",
       "position": "RB",
       "points": 28,
-      "source_rank": 180,
+      "source_rank": 181,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 28,
@@ -16084,7 +16153,7 @@
       "team": "NO",
       "position": "RB",
       "points": 28,
-      "source_rank": 182,
+      "source_rank": 183,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 28,
@@ -16148,81 +16217,12 @@
     },
     {
       "player_id": "",
-      "source_player_id": "13415",
-      "name": "Zonovan Knight",
-      "team": "ARI",
-      "position": "RB",
-      "points": 28,
-      "source_rank": 183,
-      "projections": {
-        "games_played": 4,
-        "weekly3dPts": 28,
-        "passTotal": "0",
-        "pass_att": "0",
-        "pass_cmp": "0",
-        "pass_yds": "0",
-        "pass_tds": "0",
-        "pass_int": "0",
-        "rushTotal": 22.37,
-        "rush_yds": 142.1,
-        "rush_tds": 1.36,
-        "receivingTotal": 6.26,
-        "rec_catch": 3.3,
-        "rec_yds": 23.6,
-        "rec_tds": 0.1,
-        "returningTotal": "0",
-        "pr_yds_total": "0",
-        "kr_yds_total": "0",
-        "return_touchdowns": "0",
-        "kickingTotal": "0",
-        "k_xp": "0",
-        "k_fg_0_29": "0",
-        "k_fg_30_39": "0",
-        "k_fg_40_49": "0",
-        "k_fg_50_59": "0",
-        "k_fg_60": "0",
-        "defensiveTotal": "0",
-        "def_opp_pts": "0.0",
-        "def_opp_yds": "0.0",
-        "def_sack": "0",
-        "def_int": "0",
-        "def_fum_rec": "0",
-        "def_tds": "0",
-        "idpTotal": "0",
-        "idp_solo": "0",
-        "idp_assist": "0",
-        "idp_sack": "0",
-        "idp_pass_def": "0",
-        "idp_int": "0",
-        "idp_fum_forced": "0",
-        "idp_fum_rec": "0",
-        "idp_tds": "0",
-        "dsValue": 3
-      },
-      "analysis": {
-        "player.bottom_line": ""
-      },
-      "analysis_links": {},
-      "points_std": 25,
-      "points_half": 26,
-      "points_ppr": 28,
-      "points_tep": 28,
-      "analysis_articles": [
-        {
-          "key": "player.bottom_line",
-          "text": "",
-          "url": null
-        }
-      ]
-    },
-    {
-      "player_id": "",
       "source_player_id": "10233",
       "name": "Dexter Lawrence",
       "team": "CIN",
       "position": "DL",
       "points": 28,
-      "source_rank": 197,
+      "source_rank": 198,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 28,
@@ -16291,7 +16291,7 @@
       "team": "DAL",
       "position": "DL",
       "points": 28,
-      "source_rank": 202,
+      "source_rank": 203,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 28,
@@ -16360,7 +16360,7 @@
       "team": "LAR",
       "position": "DL",
       "points": 28,
-      "source_rank": 206,
+      "source_rank": 207,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 28,
@@ -16429,7 +16429,7 @@
       "team": "BUF",
       "position": "DL",
       "points": 28,
-      "source_rank": 207,
+      "source_rank": 208,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 28,
@@ -16472,75 +16472,6 @@
         "idp_int": "0",
         "idp_fum_forced": 0.8,
         "idp_fum_rec": 0.4,
-        "idp_tds": "0",
-        "dsValue": 2
-      },
-      "analysis": {
-        "player.bottom_line": ""
-      },
-      "analysis_links": {},
-      "points_std": 28,
-      "points_half": 28,
-      "points_ppr": 28,
-      "points_tep": 19,
-      "analysis_articles": [
-        {
-          "key": "player.bottom_line",
-          "text": "",
-          "url": null
-        }
-      ]
-    },
-    {
-      "player_id": "",
-      "source_player_id": "10813",
-      "name": "Gregory Rousseau",
-      "team": "BUF",
-      "position": "DL",
-      "points": 28,
-      "source_rank": 208,
-      "projections": {
-        "games_played": 4,
-        "weekly3dPts": 28,
-        "passTotal": "0",
-        "pass_att": "0",
-        "pass_cmp": "0",
-        "pass_yds": "0",
-        "pass_tds": "0",
-        "pass_int": "0",
-        "rushTotal": "0",
-        "rush_yds": "0",
-        "rush_tds": "0",
-        "receivingTotal": "0",
-        "rec_catch": "0",
-        "rec_yds": "0",
-        "rec_tds": "0",
-        "returningTotal": "0",
-        "pr_yds_total": "0",
-        "kr_yds_total": "0",
-        "return_touchdowns": "0",
-        "kickingTotal": "0",
-        "k_xp": "0",
-        "k_fg_0_29": "0",
-        "k_fg_30_39": "0",
-        "k_fg_40_49": "0",
-        "k_fg_50_59": "0",
-        "k_fg_60": "0",
-        "defensiveTotal": "0",
-        "def_opp_pts": "0.0",
-        "def_opp_yds": "0.0",
-        "def_sack": "0",
-        "def_int": "0",
-        "def_fum_rec": "0",
-        "def_tds": "0",
-        "idpTotal": 27.07,
-        "idp_solo": 3.13,
-        "idp_assist": 4.1,
-        "idp_sack": 2.5,
-        "idp_pass_def": 0.3,
-        "idp_int": "0",
-        "idp_fum_forced": 0.6,
-        "idp_fum_rec": 0.3,
         "idp_tds": "0",
         "dsValue": 2
       },
@@ -16621,6 +16552,75 @@
       "points_half": 28,
       "points_ppr": 28,
       "points_tep": 28,
+      "analysis_articles": [
+        {
+          "key": "player.bottom_line",
+          "text": "",
+          "url": null
+        }
+      ]
+    },
+    {
+      "player_id": "",
+      "source_player_id": "10813",
+      "name": "Gregory Rousseau",
+      "team": "BUF",
+      "position": "DL",
+      "points": 27,
+      "source_rank": 184,
+      "projections": {
+        "games_played": 3,
+        "weekly3dPts": 27,
+        "passTotal": "0",
+        "pass_att": "0",
+        "pass_cmp": "0",
+        "pass_yds": "0",
+        "pass_tds": "0",
+        "pass_int": "0",
+        "rushTotal": "0",
+        "rush_yds": "0",
+        "rush_tds": "0",
+        "receivingTotal": "0",
+        "rec_catch": "0",
+        "rec_yds": "0",
+        "rec_tds": "0",
+        "returningTotal": "0",
+        "pr_yds_total": "0",
+        "kr_yds_total": "0",
+        "return_touchdowns": "0",
+        "kickingTotal": "0",
+        "k_xp": "0",
+        "k_fg_0_29": "0",
+        "k_fg_30_39": "0",
+        "k_fg_40_49": "0",
+        "k_fg_50_59": "0",
+        "k_fg_60": "0",
+        "defensiveTotal": "0",
+        "def_opp_pts": "0.0",
+        "def_opp_yds": "0.0",
+        "def_sack": "0",
+        "def_int": "0",
+        "def_fum_rec": "0",
+        "def_tds": "0",
+        "idpTotal": 23.78,
+        "idp_solo": 2.75,
+        "idp_assist": 3.6,
+        "idp_sack": 2.1,
+        "idp_pass_def": 0.3,
+        "idp_int": "0",
+        "idp_fum_forced": 0.6,
+        "idp_fum_rec": 0.3,
+        "idp_tds": "0",
+        "dsValue": 3
+      },
+      "analysis": {
+        "player.bottom_line": ""
+      },
+      "analysis_links": {},
+      "points_std": 27,
+      "points_half": 27,
+      "points_ppr": 27,
+      "points_tep": 19,
       "analysis_articles": [
         {
           "key": "player.bottom_line",
@@ -16835,7 +16835,7 @@
       "team": "LAC",
       "position": "DL",
       "points": 26,
-      "source_rank": 231,
+      "source_rank": 230,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 26,
@@ -16904,7 +16904,7 @@
       "team": "DEN",
       "position": "DL",
       "points": 26,
-      "source_rank": 232,
+      "source_rank": 231,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 26,
@@ -17042,7 +17042,7 @@
       "team": "CHI",
       "position": "DL",
       "points": 26,
-      "source_rank": 239,
+      "source_rank": 238,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 26,
@@ -17111,7 +17111,7 @@
       "team": "CIN",
       "position": "DL",
       "points": 26,
-      "source_rank": 244,
+      "source_rank": 243,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 26,
@@ -17180,7 +17180,7 @@
       "team": "PIT",
       "position": "DL",
       "points": 26,
-      "source_rank": 245,
+      "source_rank": 244,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 26,
@@ -17231,7 +17231,7 @@
       },
       "analysis_links": {},
       "points_std": 26,
-      "points_half": 26,
+      "points_half": 0,
       "points_ppr": 26,
       "points_tep": 26,
       "analysis_articles": [
@@ -17249,7 +17249,7 @@
       "team": "ARI",
       "position": "DL",
       "points": 26,
-      "source_rank": 248,
+      "source_rank": 246,
       "projections": {
         "games_played": 4,
         "weekly3dPts": 26,
@@ -17300,7 +17300,7 @@
       },
       "analysis_links": {},
       "points_std": 26,
-      "points_half": 26,
+      "points_half": 0,
       "points_ppr": 26,
       "points_tep": 18,
       "analysis_articles": [
@@ -17318,7 +17318,7 @@
       "team": "LAC",
       "position": "RB",
       "points": 25,
-      "source_rank": 191,
+      "source_rank": 190,
       "projections": {
         "games_played": 3,
         "weekly3dPts": 25,
@@ -17387,7 +17387,7 @@
       "team": "DET",
       "position": "RB",
       "points": 25,
-      "source_rank": 192,
+      "source_rank": 193,
       "projections": {
         "games_played": 3,
         "weekly3dPts": 25,
@@ -17568,10 +17568,10 @@
     "romeodunze": 57,
     "bhayshul tuten": 57,
     "bhayshultuten": 57,
+    "dandre swift": 57,
+    "d'andreswift": 57,
     "malik nabers": 56,
     "maliknabers": 56,
-    "dandre swift": 56,
-    "d'andreswift": 56,
     "jaylen warren": 55,
     "jaylenwarren": 55,
     "ladd mcconkey": 54,
@@ -17620,8 +17620,6 @@
     "stefondiggs": 50,
     "rj harvey": 50,
     "rjharvey": 50,
-    "jeremiyah love": 50,
-    "jeremiyahlove": 50,
     "tj hockenson": 49,
     "t.j.hockenson": 49,
     "pat bryant": 49,
@@ -17648,12 +17646,12 @@
     "woodymarks": 48,
     "braelon allen": 48,
     "braelonallen": 48,
-    "josh downs": 48,
-    "joshdowns": 48,
     "payton wilson": 48,
     "paytonwilson": 48,
     "tyler warren": 47,
     "tylerwarren": 47,
+    "josh downs": 47,
+    "joshdowns": 47,
     "jordan addison": 47,
     "jordanaddison": 47,
     "nakobe dean": 47,
@@ -17682,6 +17680,8 @@
     "aaronjones": 44,
     "ted hurst": 44,
     "tedhurst": 44,
+    "denzel boston": 44,
+    "denzelboston": 44,
     "jaylen waddle": 44,
     "jaylenwaddle": 44,
     "rashee rice": 44,
@@ -17716,6 +17716,8 @@
     "terrelbernard": 43,
     "demario davis": 43,
     "demariodavis": 43,
+    "jeremiyah love": 42,
+    "jeremiyahlove": 42,
     "jordan mason": 42,
     "jordanmason": 42,
     "emmett johnson": 42,
@@ -17736,6 +17738,8 @@
     "alexsingleton": 42,
     "quinshon judkins": 41,
     "quinshonjudkins": 41,
+    "tyler allgeier": 41,
+    "tylerallgeier": 41,
     "davante adams": 41,
     "davanteadams": 41,
     "chigoziem okonkwo": 41,
@@ -17758,10 +17762,10 @@
     "jalenpitre": 41,
     "deebo samuel": 40,
     "deebosamuel": 40,
-    "xavier hutchinson": 40,
-    "xavierhutchinson": 40,
     "tommy tremble": 40,
     "tommytremble": 40,
+    "xavier hutchinson": 40,
+    "xavierhutchinson": 40,
     "adonai mitchell": 40,
     "adonaimitchell": 40,
     "pat freiermuth": 40,
@@ -17776,10 +17780,6 @@
     "raheimsanders": 39,
     "jk dobbins": 39,
     "j.k.dobbins": 39,
-    "tyler allgeier": 39,
-    "tylerallgeier": 39,
-    "denzel boston": 39,
-    "denzelboston": 39,
     "dane belton": 39,
     "danebelton": 39,
     "jessie bates": 39,
@@ -17862,10 +17862,10 @@
     "minnesotavikings": 35,
     "seattle seahawks": 35,
     "seattleseahawks": 35,
-    "tre harris": 35,
-    "treharris": 35,
     "tyler bass": 35,
     "tylerbass": 35,
+    "tre harris": 35,
+    "treharris": 35,
     "kevin winston": 35,
     "kevinwinstonjr.": 35,
     "riley moss": 35,
@@ -17880,6 +17880,8 @@
     "willandersonjr.": 34,
     "nik bonitto": 34,
     "nikbonitto": 34,
+    "zonovan knight": 33,
+    "zonovanknight": 33,
     "jonathon brooks": 33,
     "jonathonbrooks": 33,
     "tyrone tracy": 32,
@@ -17914,8 +17916,6 @@
     "sethmcgowan": 28,
     "audric estime": 28,
     "audricestime": 28,
-    "zonovan knight": 28,
-    "zonovanknight": 28,
     "dexter lawrence": 28,
     "dexterlawrence": 28,
     "james houston": 28,
@@ -17924,10 +17924,10 @@
     "byronyoung": 28,
     "bradley chubb": 28,
     "bradleychubb": 28,
-    "gregory rousseau": 28,
-    "gregoryrousseau": 28,
     "new orleans saints": 28,
     "neworleanssaints": 28,
+    "gregory rousseau": 27,
+    "gregoryrousseau": 27,
     "danielle hunter": 27,
     "daniellehunter": 27,
     "jared verse": 27,
