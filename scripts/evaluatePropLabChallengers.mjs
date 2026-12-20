@@ -188,19 +188,31 @@ const highChance = Object.fromEntries(Object.entries(armKeys).map(([arm, key]) =
 }]));
 const byDirection = Object.fromEntries(["over", "under"].map((direction) => [direction, Object.fromEntries(Object.keys(arms).map((arm) => [arm, metrics(offers.filter((r) => r.direction === direction), arm === "residualDistributionV2" ? "residual" : arm === "marketCalibrationV1" ? "calibration" : arm === "combinedV1" ? "combined" : "incumbent")]))]));
 const completedWeeks = [...new Set(offers.map((r) => Number(r.week)))].sort((a, b) => a - b);
-const incumbent = arms.incumbent, combined = arms.combinedV1;
-const bestArm = Object.entries(arms).filter(([, m]) => m.groups).sort((a, b) => a[1].brier - b[1].brier || a[1].logLoss - b[1].logLoss)[0]?.[0] || "incumbent";
+const incumbent = arms.incumbent;
+const weekly = Object.fromEntries(completedWeeks.map((week) => [week, Object.fromEntries(Object.entries(armKeys).map(([arm, key]) => [arm, metrics(offers.filter((row) => Number(row.week) === week), key)]))]));
+const minimumStableWeeks = Math.max(3, Math.ceil(completedWeeks.length * .6));
+const candidateGate = Object.fromEntries(Object.keys(arms).filter((arm) => arm !== "incumbent").map((arm) => {
+  const overall = arms[arm];
+  const stableWeeks = completedWeeks.filter((week) => {
+    const candidate = weekly[week][arm], baseline = weekly[week].incumbent;
+    return candidate.groups >= 20 && candidate.brier < baseline.brier && candidate.logLoss < baseline.logLoss;
+  });
+  const passed = completedWeeks.length >= 4 && overall.brier < incumbent.brier && overall.logLoss < incumbent.logLoss
+    && overall.calibrationError < incumbent.calibrationError && stableWeeks.length >= minimumStableWeeks;
+  return [arm, { passed, stableWeeks, stableWeekCount: stableWeeks.length, requiredStableWeeks: minimumStableWeeks }];
+}));
+const bestArm = Object.entries(arms).filter(([arm, m]) => arm === "incumbent" || candidateGate[arm]?.passed)
+  .sort((a, b) => a[1].brier - b[1].brier || a[1].logLoss - b[1].logLoss)[0]?.[0] || "incumbent";
 const promotion = {
-  status: completedWeeks.length >= 4 && combined.brier < incumbent.brier && combined.logLoss < incumbent.logLoss && combined.calibrationError < incumbent.calibrationError ? "eligible_for_review" : "shadow_only",
+  status: bestArm !== "incumbent" ? "eligible_for_review" : "shadow_only",
   reasons: [
     `${completedWeeks.length} completed offer weeks available`,
-    `Combined Brier ${combined.brier < incumbent.brier ? "improved" : "did not improve"}`,
-    `Combined log loss ${combined.logLoss < incumbent.logLoss ? "improved" : "did not improve"}`,
-    `Combined calibration ${combined.calibrationError < incumbent.calibrationError ? "improved" : "did not improve"}`,
+    `${bestArm} selected by the all-metric, week-stability gate`,
+    ...Object.entries(candidateGate).map(([arm, gate]) => `${arm}: ${gate.stableWeekCount}/${completedWeeks.length} stable weeks (${gate.passed ? "pass" : "fail"})`),
   ],
-  bestArm,
+  bestArm, candidateGate,
 };
-const output = { generatedAt: new Date().toISOString(), methodology: "Chronological weekly replay. Every target offer is scored using only frozen projection errors and settled offers from earlier weeks. Alternate lines are equally weighted within player-game-market groups.", completedWeeks, statProjectionRows: accuracy.length, settledOffers: offers.length, arms, highChance, byDirection, promotion };
+const output = { generatedAt: new Date().toISOString(), methodology: "Chronological weekly replay. Every target offer is scored using only frozen projection errors and settled offers from earlier weeks. Alternate lines are equally weighted within player-game-market groups. Promotion requires aggregate Brier, log-loss, and calibration improvement plus Brier and log-loss improvement in at least 60% of completed weeks.", completedWeeks, statProjectionRows: accuracy.length, settledOffers: offers.length, arms, weekly, highChance, byDirection, promotion };
 const outDir = path.join(root, "data", "model-challengers", "prop-lab-v2");
 fs.mkdirSync(outDir, { recursive: true });
 fs.writeFileSync(path.join(outDir, "report.json"), `${JSON.stringify(output, null, 2)}\n`);
@@ -221,8 +233,8 @@ const artifact = {
   schemaVersion: 2, generatedAt: output.generatedAt, modelVersion: "prop-lab-calibrated-v2",
   evidenceThroughWeek: Math.max(...completedWeeks), calibrationWeights, residualPools,
   deployment: {
-    published: promotion.status === "eligible_for_review",
-    probabilityField: "conservativeRankingV1",
+    published: promotion.status === "eligible_for_review" && bestArm !== "incumbent",
+    probabilityField: bestArm,
     promotionStatus: promotion.status,
     bestArm,
   },

@@ -237,8 +237,9 @@ export function buildPropBoard({ root = process.cwd(), season = new Date().getUT
       artifact: shadowArtifact, incumbent: estimate.probability, sportsbookOdds: offer.price,
       position: player.position, statKey: definition.stat, projection, line: offer.line, direction: offer.side,
     });
-    const calibratedProbability = shadowArtifact?.deployment?.published && Number.isFinite(Number(shadowModels?.conservativeRankingV1))
-      ? Number(shadowModels.conservativeRankingV1)
+    const publishedProbabilityField = shadowArtifact?.deployment?.probabilityField;
+    const calibratedProbability = shadowArtifact?.deployment?.published && Number.isFinite(Number(shadowModels?.[publishedProbabilityField]))
+      ? Number(shadowModels[publishedProbabilityField])
       : estimate.probability;
     if (calibratedProbability < 0.5) continue;
     predictions.push({

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T21:21:16.839Z",
-  "methodology": "Chronological weekly replay. Every target offer is scored using only frozen projection errors and settled offers from earlier weeks. Alternate lines are equally weighted within player-game-market groups.",
+  "generatedAt": "2026-12-20T02:10:40.011Z",
+  "methodology": "Chronological weekly replay. Every target offer is scored using only frozen projection errors and settled offers from earlier weeks. Alternate lines are equally weighted within player-game-market groups. Promotion requires aggregate Brier, log-loss, and calibration improvement plus Brier and log-loss improvement in at least 60% of completed weeks.",
   "completedWeeks": [
     3,
     4,
@@ -45,6 +45,160 @@
       "calibrationError": 0.05805,
       "averagePredicted": 0.6149,
       "actualHitRate": 0.673
+    }
+  },
+  "weekly": {
+    "3": {
+      "incumbent": {
+        "observations": 1411,
+        "groups": 466,
+        "brier": 0.21287,
+        "logLoss": 0.63876,
+        "calibrationError": 0.04293,
+        "averagePredicted": 0.6917,
+        "actualHitRate": 0.6789
+      },
+      "residualDistributionV2": {
+        "observations": 1411,
+        "groups": 466,
+        "brier": 0.20908,
+        "logLoss": 0.60951,
+        "calibrationError": 0.05442,
+        "averagePredicted": 0.6447,
+        "actualHitRate": 0.6789
+      },
+      "marketCalibrationV1": {
+        "observations": 1411,
+        "groups": 466,
+        "brier": 0.20371,
+        "logLoss": 0.59322,
+        "calibrationError": 0.03269,
+        "averagePredicted": 0.6882,
+        "actualHitRate": 0.6789
+      },
+      "combinedV1": {
+        "observations": 1411,
+        "groups": 466,
+        "brier": 0.20358,
+        "logLoss": 0.59309,
+        "calibrationError": 0.06523,
+        "averagePredicted": 0.618,
+        "actualHitRate": 0.6789
+      }
+    },
+    "4": {
+      "incumbent": {
+        "observations": 86,
+        "groups": 36,
+        "brier": 0.23822,
+        "logLoss": 0.7214,
+        "calibrationError": 0.10746,
+        "averagePredicted": 0.7384,
+        "actualHitRate": 0.6644
+      },
+      "residualDistributionV2": {
+        "observations": 86,
+        "groups": 36,
+        "brier": 0.15306,
+        "logLoss": 0.47296,
+        "calibrationError": 0.11812,
+        "averagePredicted": 0.652,
+        "actualHitRate": 0.6644
+      },
+      "marketCalibrationV1": {
+        "observations": 86,
+        "groups": 36,
+        "brier": 0.17853,
+        "logLoss": 0.52877,
+        "calibrationError": 0.09277,
+        "averagePredicted": 0.6536,
+        "actualHitRate": 0.6644
+      },
+      "combinedV1": {
+        "observations": 86,
+        "groups": 36,
+        "brier": 0.16843,
+        "logLoss": 0.51317,
+        "calibrationError": 0.10917,
+        "averagePredicted": 0.6067,
+        "actualHitRate": 0.6644
+      }
+    },
+    "13": {
+      "incumbent": {
+        "observations": 1282,
+        "groups": 401,
+        "brier": 0.28812,
+        "logLoss": 0.91712,
+        "calibrationError": 0.17466,
+        "averagePredicted": 0.7758,
+        "actualHitRate": 0.6141
+      },
+      "residualDistributionV2": {
+        "observations": 1282,
+        "groups": 401,
+        "brier": 0.24081,
+        "logLoss": 0.69226,
+        "calibrationError": 0.1299,
+        "averagePredicted": 0.6979,
+        "actualHitRate": 0.6141
+      },
+      "marketCalibrationV1": {
+        "observations": 1282,
+        "groups": 401,
+        "brier": 0.20651,
+        "logLoss": 0.59562,
+        "calibrationError": 0.04223,
+        "averagePredicted": 0.6276,
+        "actualHitRate": 0.6141
+      },
+      "combinedV1": {
+        "observations": 1282,
+        "groups": 401,
+        "brier": 0.20467,
+        "logLoss": 0.59339,
+        "calibrationError": 0.05395,
+        "averagePredicted": 0.6015,
+        "actualHitRate": 0.6141
+      }
+    },
+    "14": {
+      "incumbent": {
+        "observations": 2067,
+        "groups": 532,
+        "brier": 0.18769,
+        "logLoss": 0.56321,
+        "calibrationError": 0.05113,
+        "averagePredicted": 0.6714,
+        "actualHitRate": 0.7127
+      },
+      "residualDistributionV2": {
+        "observations": 2067,
+        "groups": 532,
+        "brier": 0.22835,
+        "logLoss": 0.66652,
+        "calibrationError": 0.11542,
+        "averagePredicted": 0.674,
+        "actualHitRate": 0.7127
+      },
+      "marketCalibrationV1": {
+        "observations": 2067,
+        "groups": 532,
+        "brier": 0.18141,
+        "logLoss": 0.53907,
+        "calibrationError": 0.04971,
+        "averagePredicted": 0.6631,
+        "actualHitRate": 0.7127
+      },
+      "combinedV1": {
+        "observations": 2067,
+        "groups": 532,
+        "brier": 0.18679,
+        "logLoss": 0.55386,
+        "calibrationError": 0.09072,
+        "averagePredicted": 0.6228,
+        "actualHitRate": 0.7127
+      }
     }
   },
   "highChance": {
@@ -271,10 +425,45 @@
     "status": "eligible_for_review",
     "reasons": [
       "4 completed offer weeks available",
-      "Combined Brier improved",
-      "Combined log loss improved",
-      "Combined calibration improved"
+      "marketCalibrationV1 selected by the all-metric, week-stability gate",
+      "residualDistributionV2: 3/4 stable weeks (fail)",
+      "marketCalibrationV1: 4/4 stable weeks (pass)",
+      "combinedV1: 4/4 stable weeks (pass)"
     ],
-    "bestArm": "marketCalibrationV1"
+    "bestArm": "marketCalibrationV1",
+    "candidateGate": {
+      "residualDistributionV2": {
+        "passed": false,
+        "stableWeeks": [
+          3,
+          4,
+          13
+        ],
+        "stableWeekCount": 3,
+        "requiredStableWeeks": 3
+      },
+      "marketCalibrationV1": {
+        "passed": true,
+        "stableWeeks": [
+          3,
+          4,
+          13,
+          14
+        ],
+        "stableWeekCount": 4,
+        "requiredStableWeeks": 3
+      },
+      "combinedV1": {
+        "passed": true,
+        "stableWeeks": [
+          3,
+          4,
+          13,
+          14
+        ],
+        "stableWeekCount": 4,
+        "requiredStableWeeks": 3
+      }
+    }
   }
 }
