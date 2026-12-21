@@ -1,361 +1,357 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T15:49:28.456Z",
+  "generatedAt": "2026-12-21T05:06:23.207Z",
   "source": "Sleeper player research",
   "season": "2026",
   "seasonType": "regular",
   "week": 15,
   "players": {
-    "19": {
-      "rostered": 1,
-      "started": 0
-    },
     "96": {
-      "rostered": 9.5,
-      "started": 1.2
+      "rostered": 9.4,
+      "started": 1.1
+    },
+    "167": {
+      "rostered": 1,
+      "started": 0.2
     },
     "421": {
-      "rostered": 68.8,
-      "started": 27.1
+      "rostered": 69.6,
+      "started": 27.8
     },
     "650": {
-      "rostered": 2.3,
+      "rostered": 2.2,
       "started": 1.1
     },
     "829": {
-      "rostered": 3.2,
-      "started": 1.4
+      "rostered": 3.3,
+      "started": 1.5
     },
     "843": {
-      "rostered": 5,
-      "started": 2.2
+      "rostered": 5.4,
+      "started": 2.8
     },
     "1052": {
-      "rostered": 11.7,
-      "started": 6.6
+      "rostered": 12,
+      "started": 7.3
     },
     "1166": {
-      "rostered": 76.6,
-      "started": 41.9
+      "rostered": 77.2,
+      "started": 42.4
     },
     "1233": {
-      "rostered": 3,
-      "started": 0.8
+      "rostered": 3.6,
+      "started": 1.2
     },
     "1264": {
-      "rostered": 25,
-      "started": 20.8
+      "rostered": 25.7,
+      "started": 21.3
     },
     "1373": {
       "rostered": 33.7,
-      "started": 16.5
+      "started": 16.6
     },
     "1433": {
-      "rostered": 16,
-      "started": 12.2
+      "rostered": 18.2,
+      "started": 14.3
     },
     "1466": {
-      "rostered": 93.7,
-      "started": 80.1
+      "rostered": 93.9,
+      "started": 79.7
     },
     "1479": {
-      "rostered": 54.5,
-      "started": 15.4
+      "rostered": 54.2,
+      "started": 15.6
     },
     "1945": {
-      "rostered": 36.7,
-      "started": 29.8
+      "rostered": 32.2,
+      "started": 22.1
     },
     "2020": {
-      "rostered": 39.7,
-      "started": 33.1
+      "rostered": 39.8,
+      "started": 33.2
     },
     "2036": {
-      "rostered": 2.4,
-      "started": 0.8
+      "rostered": 3.4,
+      "started": 1.7
     },
     "2064": {
-      "rostered": 1.7,
-      "started": 0.3
+      "rostered": 2.6,
+      "started": 0.7
     },
     "2133": {
-      "rostered": 87.5,
-      "started": 7.2
-    },
-    "2197": {
-      "rostered": 1,
-      "started": 0.2
+      "rostered": 88.6,
+      "started": 7.4
     },
     "2216": {
-      "rostered": 93.4,
-      "started": 75
+      "rostered": 93.1,
+      "started": 75.3
     },
     "2227": {
-      "rostered": 11.4,
-      "started": 4.4
+      "rostered": 12.9,
+      "started": 4.5
     },
     "2306": {
-      "rostered": 1.7,
+      "rostered": 1.8,
       "started": 0.2
     },
     "2307": {
-      "rostered": 1.3,
+      "rostered": 1.4,
       "started": 0.1
     },
     "2311": {
-      "rostered": 8.6,
-      "started": 4
+      "rostered": 9.1,
+      "started": 4.3
     },
     "2359": {
-      "rostered": 3.4,
-      "started": 0.6
+      "rostered": 3.2,
+      "started": 0.5
     },
     "2393": {
-      "rostered": 20.5,
-      "started": 10.2
+      "rostered": 23.6,
+      "started": 12.2
     },
     "2449": {
-      "rostered": 86.5,
-      "started": 54.1
+      "rostered": 87.2,
+      "started": 54.4
     },
     "2505": {
-      "rostered": 31.6,
-      "started": 6.5
+      "rostered": 30.9,
+      "started": 6
     },
     "2617": {
-      "rostered": 85.5,
-      "started": 78.6
+      "rostered": 85.1,
+      "started": 77.9
     },
     "2747": {
-      "rostered": 47.5,
-      "started": 37.9
+      "rostered": 47.8,
+      "started": 38.6
     },
     "3155": {
-      "rostered": 1.6,
+      "rostered": 1.8,
       "started": 0.5
     },
     "3156": {
-      "rostered": 1.4,
-      "started": 0.6
+      "rostered": 1.5,
+      "started": 0.5
     },
     "3160": {
-      "rostered": 11.4,
-      "started": 7.8
+      "rostered": 11.9,
+      "started": 8.5
     },
     "3163": {
-      "rostered": 88,
-      "started": 44.7
+      "rostered": 88.8,
+      "started": 44
     },
     "3172": {
-      "rostered": 16.2,
-      "started": 10.8
+      "rostered": 18.5,
+      "started": 12.9
     },
     "3198": {
-      "rostered": 95.5,
-      "started": 77.2
+      "rostered": 96.6,
+      "started": 78.3
     },
     "3214": {
-      "rostered": 50.7,
-      "started": 20.2
+      "rostered": 51.2,
+      "started": 20
     },
     "3233": {
-      "rostered": 13.4,
-      "started": 6.6
+      "rostered": 14.8,
+      "started": 7.6
     },
     "3257": {
       "rostered": 14.5,
-      "started": 3.4
+      "started": 3.6
     },
     "3271": {
-      "rostered": 28.6,
-      "started": 12.8
+      "rostered": 28.8,
+      "started": 12.9
     },
     "3286": {
       "rostered": 2.9,
       "started": 0.4
     },
     "3294": {
-      "rostered": 92.3,
-      "started": 45.8
+      "rostered": 93,
+      "started": 47.6
     },
     "3321": {
       "rostered": 4.6,
       "started": 0.2
     },
     "3451": {
-      "rostered": 91.7,
-      "started": 87.1
+      "rostered": 92,
+      "started": 87.8
     },
     "3558": {
-      "rostered": 3.3,
-      "started": 1.7
+      "rostered": 4.3,
+      "started": 2.5
     },
     "3634": {
       "rostered": 7.8,
       "started": 2.1
     },
     "3678": {
-      "rostered": 6.2,
-      "started": 5
+      "rostered": 6.4,
+      "started": 5.4
     },
     "3973": {
-      "rostered": 52.8,
-      "started": 20.2
+      "rostered": 54.8,
+      "started": 21.4
     },
     "4017": {
-      "rostered": 8.2,
+      "rostered": 8.4,
       "started": 0.9
     },
     "4018": {
-      "rostered": 3.7,
+      "rostered": 3.8,
       "started": 0.1
     },
     "4032": {
-      "rostered": 3.4,
-      "started": 1.5
+      "rostered": 2.7,
+      "started": 1.2
     },
     "4033": {
-      "rostered": 4.9,
+      "rostered": 4.7,
       "started": 1
     },
     "4034": {
       "rostered": 99.5,
-      "started": 98.3
+      "started": 98.2
     },
     "4035": {
-      "rostered": 32,
-      "started": 4.6
+      "rostered": 32.3,
+      "started": 4.5
     },
     "4037": {
-      "rostered": 41.7,
-      "started": 9.2
+      "rostered": 42.5,
+      "started": 9.6
     },
     "4039": {
-      "rostered": 22.8,
-      "started": 4.9
+      "rostered": 22.6,
+      "started": 4.8
     },
     "4046": {
-      "rostered": 91.8,
-      "started": 59.8
+      "rostered": 91.7,
+      "started": 59.7
     },
     "4066": {
       "rostered": 4.2,
-      "started": 1
+      "started": 0.9
     },
     "4070": {
-      "rostered": 70.2,
-      "started": 53.3
+      "rostered": 69.2,
+      "started": 53.4
     },
     "4071": {
-      "rostered": 1.6,
+      "rostered": 1.5,
       "started": 0.3
     },
     "4081": {
-      "rostered": 38,
-      "started": 19.8
+      "rostered": 39.7,
+      "started": 20.8
     },
     "4118": {
-      "rostered": 8.3,
-      "started": 3.4
+      "rostered": 9.3,
+      "started": 4
     },
     "4135": {
-      "rostered": 12.4,
-      "started": 4.7
+      "rostered": 14.5,
+      "started": 5.3
     },
     "4137": {
-      "rostered": 5.6,
-      "started": 0.7
+      "rostered": 5.4,
+      "started": 0.6
     },
     "4144": {
       "rostered": 2,
-      "started": 0.7
+      "started": 0.6
     },
     "4147": {
-      "rostered": 47.8,
-      "started": 13.1
+      "rostered": 47.9,
+      "started": 12.9
     },
     "4177": {
-      "rostered": 13.7,
-      "started": 2.7
-    },
-    "4195": {
-      "rostered": 3.5,
+      "rostered": 13.8,
       "started": 2.5
     },
+    "4195": {
+      "rostered": 3.6,
+      "started": 2.6
+    },
     "4199": {
-      "rostered": 82.4,
-      "started": 49.8
+      "rostered": 83,
+      "started": 49
     },
     "4217": {
       "rostered": 98,
-      "started": 91.3
+      "started": 91.2
     },
     "4224": {
-      "rostered": 6.6,
-      "started": 2.6
+      "rostered": 7.6,
+      "started": 1.6
     },
     "4227": {
-      "rostered": 8.7,
-      "started": 5.7
+      "rostered": 8.3,
+      "started": 5.4
     },
     "4413": {
-      "rostered": 13.4,
-      "started": 8.2
+      "rostered": 13.6,
+      "started": 9.4
     },
     "4454": {
       "rostered": 4.4,
       "started": 0.2
     },
     "4663": {
-      "rostered": 14.7,
-      "started": 3.1
+      "rostered": 14.3,
+      "started": 3.2
     },
     "4866": {
-      "rostered": 93.7,
-      "started": 63.2
+      "rostered": 93.6,
+      "started": 63.3
     },
     "4881": {
-      "rostered": 65.7,
-      "started": 8.7
+      "rostered": 67.4,
+      "started": 9.1
     },
     "4892": {
-      "rostered": 41.2,
-      "started": 24.4
+      "rostered": 42.1,
+      "started": 25.1
     },
     "4943": {
-      "rostered": 54.2,
-      "started": 27.9
+      "rostered": 55,
+      "started": 28.4
     },
     "4950": {
       "rostered": 1.8,
-      "started": 0.1
+      "started": 0
     },
     "4960": {
-      "rostered": 66.6,
-      "started": 43.5
+      "rostered": 66.3,
+      "started": 44.3
     },
     "4963": {
-      "rostered": 5.3,
-      "started": 2.4
+      "rostered": 6,
+      "started": 2.7
     },
     "4964": {
-      "rostered": 1.5,
-      "started": 0.8
+      "rostered": 2.3,
+      "started": 1.2
     },
     "4967": {
       "rostered": 8.8,
-      "started": 3.9
+      "started": 4.4
     },
     "4968": {
-      "rostered": 7.8,
-      "started": 1.9
+      "rostered": 8.7,
+      "started": 1.8
     },
     "4971": {
-      "rostered": 21.3,
-      "started": 7.3
+      "rostered": 21.2,
+      "started": 7.8
     },
     "4972": {
-      "rostered": 6.4,
+      "rostered": 6.3,
       "started": 2.7
     },
     "4981": {
@@ -363,315 +359,327 @@
       "started": 0.2
     },
     "4983": {
-      "rostered": 92,
+      "rostered": 91.8,
       "started": 77.7
     },
     "4984": {
-      "rostered": 99.6,
-      "started": 96
+      "rostered": 99.5,
+      "started": 96.1
     },
     "4993": {
-      "rostered": 44.7,
-      "started": 20.5
+      "rostered": 45,
+      "started": 20.7
     },
     "4999": {
-      "rostered": 4.1,
-      "started": 1
+      "rostered": 3.9,
+      "started": 1.6
     },
     "5001": {
       "rostered": 33.8,
-      "started": 14.2
+      "started": 14.1
     },
     "5012": {
-      "rostered": 38.3,
+      "rostered": 38.2,
       "started": 11.3
     },
     "5017": {
-      "rostered": 29.6,
-      "started": 22.7
+      "rostered": 29.8,
+      "started": 22.6
     },
     "5022": {
-      "rostered": 42.8,
-      "started": 5.8
+      "rostered": 42.5,
+      "started": 5.6
     },
     "5030": {
-      "rostered": 4.4,
-      "started": 1.5
+      "rostered": 4.5,
+      "started": 1.3
+    },
+    "5036": {
+      "rostered": 1.2,
+      "started": 0.5
     },
     "5041": {
-      "rostered": 89.9,
-      "started": 80.8
+      "rostered": 89.3,
+      "started": 82
     },
     "5045": {
-      "rostered": 36.6,
-      "started": 9.7
+      "rostered": 37.1,
+      "started": 9.5
     },
     "5061": {
-      "rostered": 1.6,
-      "started": 0.6
+      "rostered": 1.3,
+      "started": 0.5
     },
     "5071": {
-      "rostered": 2,
-      "started": 0.3
+      "rostered": 2.2,
+      "started": 0.6
     },
     "5119": {
-      "rostered": 50.3,
-      "started": 45.5
+      "rostered": 53,
+      "started": 48.1
     },
     "5189": {
-      "rostered": 16.4,
+      "rostered": 16.5,
       "started": 14.1
     },
-    "5226": {
-      "rostered": 1.5,
-      "started": 0.1
-    },
     "5297": {
-      "rostered": 1.5,
+      "rostered": 1.8,
       "started": 0.3
     },
     "5330": {
-      "rostered": 1.3,
-      "started": 0.2
+      "rostered": 1.9,
+      "started": 0.4
     },
     "5332": {
-      "rostered": 67.3,
-      "started": 55.9
+      "rostered": 67.8,
+      "started": 56
     },
     "5346": {
-      "rostered": 14,
-      "started": 8.4
+      "rostered": 15.9,
+      "started": 8.9
     },
     "5372": {
-      "rostered": 6.7,
-      "started": 3.7
+      "rostered": 7.5,
+      "started": 4.6
     },
     "5378": {
       "rostered": 3,
-      "started": 1.6
+      "started": 1.9
     },
     "5580": {
-      "rostered": 9.5,
-      "started": 5
+      "rostered": 9,
+      "started": 4.4
     },
     "5726": {
-      "rostered": 11.9,
-      "started": 6.3
+      "rostered": 13.7,
+      "started": 6.5
     },
     "5792": {
-      "rostered": 8.3,
-      "started": 6.7
+      "rostered": 9.3,
+      "started": 7.6
     },
     "5816": {
-      "rostered": 26.2,
-      "started": 14.2
+      "rostered": 29.2,
+      "started": 16.9
     },
     "5839": {
-      "rostered": 6.6,
-      "started": 2.2
+      "rostered": 8.2,
+      "started": 3.5
     },
     "5840": {
-      "rostered": 26,
-      "started": 18.1
+      "rostered": 28.3,
+      "started": 20.9
     },
     "5841": {
-      "rostered": 1.8,
-      "started": 0.7
+      "rostered": 2.3,
+      "started": 0.8
     },
     "5843": {
-      "rostered": 18.8,
-      "started": 7.7
+      "rostered": 18,
+      "started": 6.4
     },
     "5844": {
-      "rostered": 86.8,
-      "started": 61.8
+      "rostered": 87.1,
+      "started": 61.2
     },
     "5846": {
-      "rostered": 81.1,
-      "started": 38.4
+      "rostered": 81.9,
+      "started": 39.2
     },
     "5847": {
-      "rostered": 17.6,
-      "started": 12.3
+      "rostered": 17.1,
+      "started": 12.4
     },
     "5849": {
-      "rostered": 11.2,
-      "started": 1.8
+      "rostered": 11.9,
+      "started": 2
     },
     "5850": {
-      "rostered": 92.9,
-      "started": 79
+      "rostered": 93.8,
+      "started": 80.1
     },
     "5854": {
       "rostered": 2.6,
       "started": 0.2
     },
     "5859": {
-      "rostered": 59.8,
-      "started": 7.8
+      "rostered": 58.8,
+      "started": 7.6
     },
     "5862": {
-      "rostered": 14.9,
-      "started": 5.6
+      "rostered": 18.9,
+      "started": 6.7
     },
     "5864": {
-      "rostered": 6.6,
-      "started": 4.6
+      "rostered": 7.9,
+      "started": 5.2
+    },
+    "5865": {
+      "rostered": 1.4,
+      "started": 0.3
     },
     "5870": {
-      "rostered": 6.2,
+      "rostered": 6.4,
       "started": 0.8
     },
     "5871": {
-      "rostered": 16.1,
-      "started": 10.7
+      "rostered": 18.4,
+      "started": 14
     },
     "5872": {
-      "rostered": 78.3,
-      "started": 33.3
+      "rostered": 78,
+      "started": 33.5
     },
     "5876": {
-      "rostered": 14.4,
-      "started": 8.7
+      "rostered": 14.6,
+      "started": 9.6
     },
     "5892": {
-      "rostered": 53.2,
+      "rostered": 53.4,
       "started": 10.3
     },
     "5906": {
-      "rostered": 3.1,
+      "rostered": 3,
       "started": 0.6
     },
     "5908": {
-      "rostered": 51.5,
-      "started": 42.7
+      "rostered": 50.9,
+      "started": 42.5
     },
     "5912": {
-      "rostered": 20.4,
-      "started": 14.5
+      "rostered": 22.1,
+      "started": 16.2
     },
     "5927": {
-      "rostered": 21.3,
-      "started": 5.7
+      "rostered": 22.3,
+      "started": 6.1
     },
     "5944": {
-      "rostered": 10.2,
-      "started": 5.1
+      "rostered": 11.4,
+      "started": 4.9
+    },
+    "5946": {
+      "rostered": 1.2,
+      "started": 0.8
     },
     "5947": {
-      "rostered": 73.9,
-      "started": 28.8
+      "rostered": 74.7,
+      "started": 27.8
     },
     "5960": {
-      "rostered": 5.1,
-      "started": 2.8
+      "rostered": 5.8,
+      "started": 2.5
     },
     "5967": {
-      "rostered": 93.9,
-      "started": 87.3
+      "rostered": 94.7,
+      "started": 87.7
     },
     "5991": {
-      "rostered": 57.4,
-      "started": 35.7
+      "rostered": 58.7,
+      "started": 37.4
     },
     "5995": {
-      "rostered": 50,
-      "started": 11.6
+      "rostered": 50.2,
+      "started": 11.9
     },
     "6025": {
-      "rostered": 1.1,
-      "started": 0.2
+      "rostered": 1.7,
+      "started": 0.3
     },
     "6039": {
       "rostered": 3.8,
-      "started": 0.7
+      "started": 0.8
     },
     "6056": {
-      "rostered": 14.8,
-      "started": 9.8
+      "rostered": 14.6,
+      "started": 9.2
     },
     "6065": {
-      "rostered": 2.1,
-      "started": 0.5
+      "rostered": 2.7,
+      "started": 0.8
     },
     "6083": {
-      "rostered": 62.2,
-      "started": 51.8
+      "rostered": 63.3,
+      "started": 52.8
     },
     "6118": {
-      "rostered": 43.6,
-      "started": 25.6
+      "rostered": 43.4,
+      "started": 26.9
     },
     "6119": {
-      "rostered": 5.9,
-      "started": 2.8
+      "rostered": 6.5,
+      "started": 2.9
     },
     "6124": {
-      "rostered": 8.2,
-      "started": 3.2
+      "rostered": 9.1,
+      "started": 4.1
     },
     "6125": {
-      "rostered": 60.9,
-      "started": 50.1
+      "rostered": 60.1,
+      "started": 49.2
     },
     "6130": {
-      "rostered": 23.1,
-      "started": 3.3
+      "rostered": 22.8,
+      "started": 3
     },
     "6131": {
-      "rostered": 9.1,
-      "started": 4.8
+      "rostered": 10.3,
+      "started": 5.5
     },
     "6141": {
-      "rostered": 36.9,
-      "started": 30
+      "rostered": 38.4,
+      "started": 31.8
     },
     "6183": {
-      "rostered": 29.6,
-      "started": 12
+      "rostered": 31.8,
+      "started": 13.7
     },
     "6214": {
-      "rostered": 23.5,
-      "started": 17.3
+      "rostered": 25.2,
+      "started": 16.8
     },
     "6217": {
-      "rostered": 54.6,
-      "started": 39.9
+      "rostered": 56.5,
+      "started": 44.3
     },
     "6301": {
       "rostered": 1.8,
-      "started": 0.5
+      "started": 0.7
     },
     "6302": {
-      "rostered": 18.8,
-      "started": 12.7
+      "rostered": 19.7,
+      "started": 12.9
     },
     "6315": {
       "rostered": 5.7,
-      "started": 2.1
+      "started": 2.3
     },
     "6333": {
-      "rostered": 12.7,
-      "started": 8.4
+      "rostered": 12,
+      "started": 8.3
+    },
+    "6348": {
+      "rostered": 1,
+      "started": 0.5
     },
     "6416": {
-      "rostered": 1,
+      "rostered": 1.2,
       "started": 0.1
     },
     "6427": {
-      "rostered": 1.3,
+      "rostered": 1.2,
       "started": 0.2
     },
     "6485": {
-      "rostered": 12.7,
-      "started": 2.2
+      "rostered": 14.6,
+      "started": 2.1
     },
     "6528": {
-      "rostered": 4.1,
-      "started": 3.5
+      "rostered": 4.4,
+      "started": 3.8
     },
     "6650": {
-      "rostered": 46.7,
+      "rostered": 46.8,
       "started": 38.1
     },
     "6711": {
@@ -683,492 +691,524 @@
       "started": 0.1
     },
     "6770": {
-      "rostered": 98.3,
-      "started": 90
+      "rostered": 99.1,
+      "started": 91
     },
     "6782": {
-      "rostered": 11.2,
-      "started": 6.2
+      "rostered": 12,
+      "started": 6.1
     },
     "6783": {
-      "rostered": 11.6,
-      "started": 1.4
+      "rostered": 11.5,
+      "started": 1.3
     },
     "6784": {
-      "rostered": 3.8,
-      "started": 2.1
+      "rostered": 4.7,
+      "started": 2.8
     },
     "6786": {
-      "rostered": 98.8,
-      "started": 81.7
+      "rostered": 99.5,
+      "started": 84.4
     },
     "6788": {
-      "rostered": 34,
-      "started": 27.1
+      "rostered": 35,
+      "started": 28
     },
     "6790": {
       "rostered": 96.4,
-      "started": 72.1
+      "started": 72.2
+    },
+    "6791": {
+      "rostered": 1.2,
+      "started": 0.2
     },
     "6794": {
-      "rostered": 98.6,
-      "started": 96.6
+      "rostered": 99.4,
+      "started": 97.4
     },
     "6797": {
-      "rostered": 36.2,
-      "started": 16.4
+      "rostered": 36.5,
+      "started": 16.3
     },
     "6799": {
-      "rostered": 3.8,
-      "started": 1.5
+      "rostered": 4,
+      "started": 2.3
     },
     "6800": {
-      "rostered": 1.5,
-      "started": 0.7
+      "rostered": 1.9,
+      "started": 0.6
     },
     "6801": {
-      "rostered": 97.4,
-      "started": 89.9
+      "rostered": 98.4,
+      "started": 90.7
     },
     "6803": {
-      "rostered": 18.7,
+      "rostered": 18.1,
       "started": 0.3
     },
     "6804": {
-      "rostered": 91.6,
-      "started": 70.3
+      "rostered": 92.6,
+      "started": 70.6
     },
     "6806": {
-      "rostered": 40.3,
-      "started": 7.4
+      "rostered": 40.8,
+      "started": 7.7
     },
     "6807": {
-      "rostered": 19.1,
-      "started": 12.2
+      "rostered": 20.8,
+      "started": 14.1
     },
     "6811": {
-      "rostered": 1,
-      "started": 0.2
+      "rostered": 1.5,
+      "started": 0.4
     },
     "6813": {
-      "rostered": 98.2,
-      "started": 92.7
+      "rostered": 99.1,
+      "started": 94.1
     },
     "6815": {
-      "rostered": 33,
-      "started": 8.6
+      "rostered": 33.3,
+      "started": 9.3
     },
     "6818": {
-      "rostered": 1,
+      "rostered": 1.4,
       "started": 0.4
     },
     "6819": {
-      "rostered": 18,
-      "started": 2.7
+      "rostered": 18.5,
+      "started": 2.6
     },
     "6826": {
-      "rostered": 1,
+      "rostered": 1.1,
       "started": 0.1
     },
+    "6839": {
+      "rostered": 1.5,
+      "started": 0.4
+    },
     "6860": {
-      "rostered": 5.5,
-      "started": 0.3
+      "rostered": 5.4,
+      "started": 0.5
     },
     "6865": {
-      "rostered": 5.7,
+      "rostered": 5.9,
       "started": 2
     },
     "6868": {
-      "rostered": 4.4,
-      "started": 2.6
+      "rostered": 5,
+      "started": 2.9
     },
     "6880": {
+      "rostered": 1.8,
+      "started": 0.5
+    },
+    "6888": {
+      "rostered": 8.1,
+      "started": 2.5
+    },
+    "6896": {
+      "rostered": 3.2,
+      "started": 1
+    },
+    "6900": {
+      "rostered": 3.8,
+      "started": 1.2
+    },
+    "6901": {
+      "rostered": 14,
+      "started": 10
+    },
+    "6904": {
+      "rostered": 23.8,
+      "started": 6.3
+    },
+    "6911": {
+      "rostered": 17,
+      "started": 13.6
+    },
+    "6918": {
+      "rostered": 1.8,
+      "started": 0.5
+    },
+    "6921": {
+      "rostered": 2.5,
+      "started": 1.2
+    },
+    "6923": {
+      "rostered": 1.9,
+      "started": 0.5
+    },
+    "6941": {
+      "rostered": 1.4,
+      "started": 0.8
+    },
+    "6949": {
+      "rostered": 39.9,
+      "started": 29.9
+    },
+    "6977": {
+      "rostered": 2,
+      "started": 0.7
+    },
+    "7002": {
+      "rostered": 28.1,
+      "started": 9.9
+    },
+    "7016": {
+      "rostered": 30.4,
+      "started": 17.8
+    },
+    "7018": {
+      "rostered": 1.4,
+      "started": 0.3
+    },
+    "7021": {
+      "rostered": 59.4,
+      "started": 16.4
+    },
+    "7042": {
+      "rostered": 72,
+      "started": 65.5
+    },
+    "7044": {
       "rostered": 1.2,
       "started": 0.2
     },
-    "6888": {
-      "rostered": 7.4,
-      "started": 2.2
-    },
-    "6896": {
-      "rostered": 2.8,
-      "started": 1.2
-    },
-    "6900": {
-      "rostered": 3.9,
-      "started": 1.4
-    },
-    "6901": {
-      "rostered": 14.3,
-      "started": 9.5
-    },
-    "6904": {
-      "rostered": 23.5,
-      "started": 6.7
-    },
-    "6911": {
-      "rostered": 16.6,
-      "started": 11.7
-    },
-    "6918": {
-      "rostered": 1.7,
-      "started": 0.4
-    },
-    "6921": {
-      "rostered": 1.9,
-      "started": 0.9
-    },
-    "6923": {
-      "rostered": 3,
-      "started": 0.9
-    },
-    "6949": {
-      "rostered": 38.7,
-      "started": 29.4
-    },
-    "6977": {
-      "rostered": 1.2,
-      "started": 0.5
-    },
-    "7002": {
-      "rostered": 26.9,
-      "started": 9.2
-    },
-    "7016": {
-      "rostered": 30.7,
-      "started": 20.8
-    },
-    "7018": {
-      "rostered": 1,
-      "started": 0.4
-    },
-    "7021": {
-      "rostered": 58.3,
-      "started": 15.7
-    },
-    "7042": {
-      "rostered": 71.8,
-      "started": 65.6
-    },
     "7049": {
-      "rostered": 4.8,
+      "rostered": 4.9,
       "started": 0.7
     },
     "7069": {
-      "rostered": 3.2,
-      "started": 1.2
+      "rostered": 3.9,
+      "started": 2.1
     },
     "7090": {
       "rostered": 2,
       "started": 0.2
     },
     "7113": {
-      "rostered": 8.2,
-      "started": 3.5
+      "rostered": 9.4,
+      "started": 4
     },
     "7117": {
-      "rostered": 1,
+      "rostered": 1.1,
       "started": 0.1
     },
     "7136": {
-      "rostered": 17,
-      "started": 9.6
+      "rostered": 17.6,
+      "started": 10.1
     },
     "7346": {
-      "rostered": 2.4,
-      "started": 0.6
+      "rostered": 2,
+      "started": 0.5
     },
     "7523": {
-      "rostered": 87.5,
-      "started": 25.5
+      "rostered": 88.2,
+      "started": 22.6
     },
     "7525": {
-      "rostered": 94.1,
-      "started": 68
+      "rostered": 94.2,
+      "started": 68.1
     },
     "7526": {
-      "rostered": 84.5,
+      "rostered": 85,
       "started": 48.5
     },
     "7527": {
-      "rostered": 3.1,
+      "rostered": 3.3,
       "started": 0.1
     },
     "7528": {
-      "rostered": 2.4,
+      "rostered": 2.3,
       "started": 0.2
     },
     "7543": {
-      "rostered": 83,
-      "started": 47.6
+      "rostered": 84.1,
+      "started": 47.8
     },
     "7547": {
-      "rostered": 98.8,
-      "started": 96.7
+      "rostered": 99.5,
+      "started": 97.4
     },
     "7553": {
-      "rostered": 66,
-      "started": 33.5
+      "rostered": 66.8,
+      "started": 34.1
     },
     "7561": {
       "rostered": 1,
       "started": 0.1
     },
     "7562": {
-      "rostered": 3.8,
+      "rostered": 3.7,
       "started": 0.5
     },
     "7564": {
-      "rostered": 98.8,
-      "started": 97.4
+      "rostered": 99.5,
+      "started": 98.1
     },
     "7567": {
-      "rostered": 28.8,
-      "started": 3.6
+      "rostered": 29.4,
+      "started": 3.4
     },
     "7569": {
-      "rostered": 97.2,
-      "started": 91.2
+      "rostered": 98.2,
+      "started": 91.8
     },
     "7571": {
-      "rostered": 5.6,
+      "rostered": 5.7,
       "started": 0.8
     },
     "7588": {
-      "rostered": 97.1,
-      "started": 72.4
+      "rostered": 97.8,
+      "started": 73.7
     },
     "7591": {
       "rostered": 1.3,
       "started": 0
     },
     "7594": {
-      "rostered": 97.6,
-      "started": 92.7
+      "rostered": 98.3,
+      "started": 93.7
     },
     "7600": {
-      "rostered": 49.5,
-      "started": 27
+      "rostered": 50,
+      "started": 27.3
     },
     "7611": {
-      "rostered": 90,
-      "started": 65.4
+      "rostered": 89.9,
+      "started": 64.7
     },
     "7626": {
-      "rostered": 4.6,
-      "started": 2.4
+      "rostered": 5.4,
+      "started": 2.7
     },
     "7627": {
-      "rostered": 57.1,
-      "started": 20.6
+      "rostered": 56,
+      "started": 18.1
+    },
+    "7633": {
+      "rostered": 1.1,
+      "started": 0.3
     },
     "7635": {
-      "rostered": 7.3,
-      "started": 4.4
+      "rostered": 8.9,
+      "started": 5.2
+    },
+    "7637": {
+      "rostered": 1.5,
+      "started": 0.3
     },
     "7640": {
-      "rostered": 40,
-      "started": 22.9
+      "rostered": 41,
+      "started": 24.4
     },
     "7641": {
-      "rostered": 6.2,
-      "started": 3
+      "rostered": 8,
+      "started": 3.8
     },
-    "7647": {
-      "rostered": 5.5,
-      "started": 1.7
-    },
-    "7648": {
-      "rostered": 80.1,
-      "started": 72
-    },
-    "7659": {
-      "rostered": 10.8,
-      "started": 5.8
-    },
-    "7666": {
-      "rostered": 7.1,
-      "started": 3.9
-    },
-    "7667": {
-      "rostered": 1.7,
-      "started": 1
-    },
-    "7669": {
-      "rostered": 1.2,
-      "started": 0.4
-    },
-    "7672": {
-      "rostered": 73.5,
-      "started": 62.5
-    },
-    "7677": {
-      "rostered": 3.4,
-      "started": 0.4
-    },
-    "7679": {
-      "rostered": 1.4,
-      "started": 0.7
-    },
-    "7682": {
-      "rostered": 3.2,
-      "started": 2.1
-    },
-    "7694": {
-      "rostered": 35.6,
-      "started": 24.7
-    },
-    "7695": {
-      "rostered": 1.1,
-      "started": 0.6
-    },
-    "7696": {
-      "rostered": 1.7,
-      "started": 0.8
-    },
-    "7715": {
-      "rostered": 4.2,
-      "started": 1.2
-    },
-    "7726": {
-      "rostered": 19.3,
-      "started": 13.6
-    },
-    "7765": {
-      "rostered": 2.1,
-      "started": 0.4
-    },
-    "7782": {
-      "rostered": 2.6,
-      "started": 1.1
-    },
-    "7811": {
-      "rostered": 13.2,
-      "started": 7.3
-    },
-    "7812": {
+    "7642": {
       "rostered": 1,
       "started": 0.1
     },
-    "7839": {
-      "rostered": 75.9,
-      "started": 71.9
+    "7647": {
+      "rostered": 5.4,
+      "started": 1.4
     },
-    "7841": {
-      "rostered": 33.2,
-      "started": 20.4
+    "7648": {
+      "rostered": 78.3,
+      "started": 70.6
     },
-    "7921": {
-      "rostered": 9.4,
-      "started": 5.4
+    "7659": {
+      "rostered": 10.9,
+      "started": 6.2
     },
-    "8110": {
-      "rostered": 25,
-      "started": 5.6
+    "7666": {
+      "rostered": 8,
+      "started": 4.7
     },
-    "8111": {
-      "rostered": 44.3,
-      "started": 27.2
+    "7667": {
+      "rostered": 1.7,
+      "started": 0.8
     },
-    "8112": {
-      "rostered": 97.7,
-      "started": 92.9
+    "7669": {
+      "rostered": 1,
+      "started": 0.3
     },
-    "8119": {
-      "rostered": 2.6,
-      "started": 0.5
+    "7672": {
+      "rostered": 74,
+      "started": 61.3
     },
-    "8121": {
-      "rostered": 30.7,
-      "started": 3.5
+    "7677": {
+      "rostered": 2.4,
+      "started": 0.6
     },
-    "8122": {
-      "rostered": 7.1,
+    "7679": {
+      "rostered": 1.4,
+      "started": 0.8
+    },
+    "7682": {
+      "rostered": 4.1,
+      "started": 2.7
+    },
+    "7694": {
+      "rostered": 39.1,
+      "started": 28.5
+    },
+    "7695": {
+      "rostered": 1.2,
       "started": 0.7
     },
+    "7696": {
+      "rostered": 2,
+      "started": 0.7
+    },
+    "7711": {
+      "rostered": 1,
+      "started": 0.3
+    },
+    "7715": {
+      "rostered": 5.2,
+      "started": 1.4
+    },
+    "7726": {
+      "rostered": 20.5,
+      "started": 14.7
+    },
+    "7765": {
+      "rostered": 2,
+      "started": 0.5
+    },
+    "7782": {
+      "rostered": 3.8,
+      "started": 1.9
+    },
+    "7811": {
+      "rostered": 15.8,
+      "started": 9.1
+    },
+    "7819": {
+      "rostered": 1.4,
+      "started": 0.4
+    },
+    "7839": {
+      "rostered": 76.5,
+      "started": 72.4
+    },
+    "7841": {
+      "rostered": 33.6,
+      "started": 20.8
+    },
+    "7921": {
+      "rostered": 9.8,
+      "started": 5.7
+    },
+    "8110": {
+      "rostered": 25.1,
+      "started": 5.5
+    },
+    "8111": {
+      "rostered": 44.7,
+      "started": 27.3
+    },
+    "8112": {
+      "rostered": 98.8,
+      "started": 94.1
+    },
+    "8119": {
+      "rostered": 2.4,
+      "started": 0.4
+    },
+    "8121": {
+      "rostered": 30.8,
+      "started": 3.4
+    },
+    "8122": {
+      "rostered": 7.4,
+      "started": 1
+    },
     "8126": {
-      "rostered": 27.9,
-      "started": 2.4
+      "rostered": 28.2,
+      "started": 2.6
     },
     "8129": {
-      "rostered": 2.3,
+      "rostered": 2.4,
       "started": 0.4
     },
     "8130": {
-      "rostered": 98.5,
-      "started": 82.3
+      "rostered": 99.2,
+      "started": 84.6
     },
     "8131": {
-      "rostered": 95.8,
-      "started": 84.2
+      "rostered": 96.7,
+      "started": 84.9
     },
     "8132": {
-      "rostered": 78,
-      "started": 24
+      "rostered": 79.3,
+      "started": 28.8
     },
     "8134": {
-      "rostered": 75.8,
+      "rostered": 76,
       "started": 44.3
     },
     "8135": {
-      "rostered": 13,
-      "started": 3.4
+      "rostered": 12.9,
+      "started": 3.3
     },
     "8136": {
-      "rostered": 31.5,
-      "started": 4.9
+      "rostered": 31.3,
+      "started": 5.1
     },
     "8137": {
-      "rostered": 95.8,
-      "started": 66.8
+      "rostered": 96.9,
+      "started": 69.1
     },
     "8138": {
-      "rostered": 99.5,
-      "started": 97.7
+      "rostered": 99.4,
+      "started": 97.5
     },
     "8142": {
-      "rostered": 31,
+      "rostered": 31.5,
       "started": 1.8
     },
     "8144": {
-      "rostered": 96.6,
-      "started": 87.1
+      "rostered": 97.6,
+      "started": 88.1
     },
     "8146": {
-      "rostered": 93.7,
-      "started": 75.3
+      "rostered": 94.6,
+      "started": 76.5
     },
     "8148": {
-      "rostered": 91.9,
-      "started": 72.8
+      "rostered": 92.8,
+      "started": 73
     },
     "8150": {
-      "rostered": 92.7,
-      "started": 59
+      "rostered": 93.6,
+      "started": 59.8
     },
     "8151": {
       "rostered": 98.6,
       "started": 94.6
     },
     "8154": {
-      "rostered": 15.6,
+      "rostered": 15.8,
       "started": 2.2
     },
     "8155": {
-      "rostered": 90.5,
-      "started": 61.9
+      "rostered": 91.4,
+      "started": 62
     },
     "8161": {
-      "rostered": 11.4,
-      "started": 1.3
+      "rostered": 11.5,
+      "started": 1.4
     },
     "8167": {
-      "rostered": 97.1,
-      "started": 90.2
+      "rostered": 98.1,
+      "started": 91.2
     },
     "8172": {
-      "rostered": 5.3,
-      "started": 1.1
+      "rostered": 5.4,
+      "started": 1.2
     },
     "8180": {
       "rostered": 5.2,
@@ -1176,222 +1216,253 @@
     },
     "8183": {
       "rostered": 97.5,
-      "started": 82.9
+      "started": 83.3
     },
     "8188": {
       "rostered": 1.4,
       "started": 0
     },
     "8205": {
-      "rostered": 31.4,
-      "started": 2.7
+      "rostered": 30.7,
+      "started": 2.1
     },
     "8210": {
-      "rostered": 52.2,
-      "started": 24.2
+      "rostered": 52,
+      "started": 23.8
     },
     "8228": {
-      "rostered": 91.8,
-      "started": 69.1
+      "rostered": 92.5,
+      "started": 70.1
     },
     "8259": {
-      "rostered": 28.1,
-      "started": 23.3
+      "rostered": 28,
+      "started": 23.5
     },
     "8265": {
-      "rostered": 8.8,
-      "started": 4.6
+      "rostered": 9.5,
+      "started": 5.3
     },
     "8266": {
-      "rostered": 28.5,
-      "started": 16.7
+      "rostered": 31.2,
+      "started": 20.1
     },
     "8267": {
-      "rostered": 88.6,
-      "started": 76.6
+      "rostered": 89.6,
+      "started": 77.5
     },
     "8269": {
-      "rostered": 2,
-      "started": 0.7
+      "rostered": 2.8,
+      "started": 1.3
+    },
+    "8270": {
+      "rostered": 1.2,
+      "started": 0.4
     },
     "8275": {
-      "rostered": 1.4,
-      "started": 0.6
-    },
-    "8280": {
-      "rostered": 32.7,
-      "started": 20.9
-    },
-    "8286": {
-      "rostered": 1.8,
+      "rostered": 1.9,
       "started": 1
     },
+    "8280": {
+      "rostered": 35.7,
+      "started": 23.6
+    },
+    "8286": {
+      "rostered": 2.7,
+      "started": 1.2
+    },
     "8289": {
-      "rostered": 30.5,
-      "started": 12.8
+      "rostered": 34.8,
+      "started": 15.2
+    },
+    "8290": {
+      "rostered": 1.5,
+      "started": 0.3
+    },
+    "8293": {
+      "rostered": 1,
+      "started": 0.1
     },
     "8294": {
-      "rostered": 2.9,
-      "started": 1.8
+      "rostered": 3.6,
+      "started": 2.1
     },
     "8303": {
-      "rostered": 1.3,
-      "started": 0.7
+      "rostered": 2,
+      "started": 1
     },
     "8308": {
-      "rostered": 1.5,
-      "started": 0.5
+      "rostered": 2.3,
+      "started": 1.2
     },
     "8311": {
-      "rostered": 28.3,
-      "started": 19.1
+      "rostered": 30.2,
+      "started": 21.3
     },
     "8314": {
-      "rostered": 5.4,
-      "started": 2.2
+      "rostered": 6,
+      "started": 3
     },
     "8323": {
-      "rostered": 9.9,
+      "rostered": 9.7,
       "started": 6
     },
     "8329": {
-      "rostered": 52.1,
-      "started": 19.9
+      "rostered": 51.8,
+      "started": 20.1
     },
     "8330": {
-      "rostered": 37.5,
-      "started": 31.4
+      "rostered": 38.8,
+      "started": 33.2
     },
     "8333": {
-      "rostered": 3.5,
-      "started": 1.5
+      "rostered": 4.1,
+      "started": 2.3
+    },
+    "8334": {
+      "rostered": 1.2
     },
     "8339": {
-      "rostered": 65.3,
-      "started": 47.6
+      "rostered": 66,
+      "started": 48.1
     },
     "8343": {
-      "rostered": 39.2,
-      "started": 33.4
+      "rostered": 41.1,
+      "started": 34.2
     },
     "8348": {
-      "rostered": 2.6,
-      "started": 0.9
+      "rostered": 3.2,
+      "started": 1.5
     },
     "8349": {
-      "rostered": 1.1,
-      "started": 0.2
+      "rostered": 1.5,
+      "started": 0.3
     },
     "8355": {
-      "rostered": 4.5,
+      "rostered": 4.7,
       "started": 1.7
     },
     "8359": {
-      "rostered": 6.4,
-      "started": 4.1
+      "rostered": 6.6,
+      "started": 3.3
     },
     "8362": {
-      "rostered": 1.9,
+      "rostered": 1.7,
+      "started": 0.2
+    },
+    "8363": {
+      "rostered": 1.4,
       "started": 0.1
     },
     "8364": {
-      "rostered": 4.5,
-      "started": 2
+      "rostered": 5.5,
+      "started": 2.4
     },
     "8365": {
-      "rostered": 1.2,
-      "started": 0.6
+      "rostered": 2.5,
+      "started": 1
+    },
+    "8367": {
+      "rostered": 2,
+      "started": 1
+    },
+    "8374": {
+      "rostered": 1,
+      "started": 0.2
     },
     "8384": {
-      "rostered": 3,
-      "started": 1.5
+      "rostered": 3.7,
+      "started": 2.3
     },
     "8385": {
-      "rostered": 42.4,
-      "started": 35.7
+      "rostered": 43.3,
+      "started": 36.8
     },
     "8392": {
-      "rostered": 23.3,
-      "started": 14.4
+      "rostered": 25.3,
+      "started": 15.9
     },
     "8395": {
-      "rostered": 15.2,
-      "started": 10.3
+      "rostered": 15.6,
+      "started": 10
     },
     "8396": {
-      "rostered": 5.1,
+      "rostered": 5.2,
       "started": 3.1
     },
+    "8398": {
+      "rostered": 1.4,
+      "started": 0.4
+    },
     "8406": {
-      "rostered": 4.8,
-      "started": 2.8
+      "rostered": 5.5,
+      "started": 3.6
     },
     "8408": {
-      "rostered": 73.1,
-      "started": 29.8
+      "rostered": 73.8,
+      "started": 29.2
     },
     "8476": {
+      "rostered": 1.7,
+      "started": 0.4
+    },
+    "8487": {
       "rostered": 1.2,
-      "started": 0.1
+      "started": 0.2
     },
     "8659": {
-      "rostered": 31.4,
-      "started": 21.3
+      "rostered": 32.9,
+      "started": 22.3
     },
     "8676": {
-      "rostered": 13.9,
+      "rostered": 13.8,
       "started": 2.6
     },
     "8680": {
-      "rostered": 2.1,
-      "started": 0.6
+      "rostered": 2.4,
+      "started": 0.8
     },
     "8698": {
       "rostered": 2,
       "started": 0.1
     },
     "8752": {
-      "rostered": 1.9,
-      "started": 1
+      "rostered": 2.8,
+      "started": 1.4
     },
     "8800": {
       "rostered": 1.4,
       "started": 0
-    },
-    "8838": {
-      "rostered": 1.5,
-      "started": 0.3
     },
     "8917": {
       "rostered": 1.4,
       "started": 0.2
     },
     "9221": {
-      "rostered": 99,
-      "started": 87.4
+      "rostered": 99.5,
+      "started": 89.7
     },
     "9224": {
-      "rostered": 95,
-      "started": 82.8
+      "rostered": 96.2,
+      "started": 84.8
     },
     "9225": {
-      "rostered": 9.6,
-      "started": 0.3
+      "rostered": 9.2,
+      "started": 0.4
     },
     "9226": {
-      "rostered": 25.5,
-      "started": 6.9
+      "rostered": 26.6,
+      "started": 7.2
     },
     "9228": {
-      "rostered": 82.2,
-      "started": 56.7
+      "rostered": 83,
+      "started": 57.1
     },
     "9229": {
-      "rostered": 36.3,
-      "started": 24.6
+      "rostered": 37.4,
+      "started": 26.4
     },
     "9230": {
-      "rostered": 1.3,
+      "rostered": 1.2,
       "started": 0.2
     },
     "9479": {
@@ -1399,379 +1470,395 @@
       "started": 1.1
     },
     "9480": {
-      "rostered": 61.2,
-      "started": 24.1
+      "rostered": 61.6,
+      "started": 23.8
     },
     "9482": {
-      "rostered": 32.3,
-      "started": 6.1
+      "rostered": 32.2,
+      "started": 6
     },
     "9484": {
-      "rostered": 58.4,
-      "started": 23.7
+      "rostered": 58.3,
+      "started": 22.2
     },
     "9486": {
-      "rostered": 6.3,
+      "rostered": 6.1,
       "started": 0.4
     },
     "9487": {
-      "rostered": 93.5,
-      "started": 48.6
+      "rostered": 94.5,
+      "started": 49.5
     },
     "9488": {
       "rostered": 99.5,
       "started": 97.9
     },
     "9493": {
-      "rostered": 64.5,
-      "started": 10.7
+      "rostered": 65.5,
+      "started": 10.9
     },
     "9494": {
-      "rostered": 2,
+      "rostered": 1.9,
       "started": 0.2
     },
     "9500": {
-      "rostered": 78.4,
-      "started": 30.2
+      "rostered": 77.9,
+      "started": 29.9
     },
     "9501": {
-      "rostered": 22.3,
-      "started": 3.7
+      "rostered": 22.4,
+      "started": 3.3
     },
     "9502": {
-      "rostered": 37.7,
-      "started": 5.5
+      "rostered": 37.9,
+      "started": 5.4
     },
     "9504": {
-      "rostered": 5.5,
+      "rostered": 5.7,
       "started": 0.4
     },
     "9506": {
-      "rostered": 77.7,
-      "started": 47.6
+      "rostered": 78.2,
+      "started": 49.7
     },
     "9508": {
-      "rostered": 10.1,
-      "started": 0.7
+      "rostered": 10.4,
+      "started": 0.8
     },
     "9509": {
-      "rostered": 98.6,
-      "started": 96
+      "rostered": 99.4,
+      "started": 96.7
     },
     "9511": {
-      "rostered": 12.8,
-      "started": 2.6
+      "rostered": 12.9,
+      "started": 2.8
     },
     "9753": {
-      "rostered": 90.6,
+      "rostered": 90.7,
       "started": 77.6
     },
     "9754": {
-      "rostered": 31.2,
-      "started": 8.6
+      "rostered": 31,
+      "started": 8.5
     },
     "9756": {
-      "rostered": 62.8,
-      "started": 21.8
+      "rostered": 63.5,
+      "started": 21.9
     },
     "9757": {
       "rostered": 4.1,
       "started": 0.5
     },
     "9758": {
-      "rostered": 87,
-      "started": 52.4
+      "rostered": 87.3,
+      "started": 52.6
     },
     "9997": {
-      "rostered": 96.8,
-      "started": 86.4
+      "rostered": 97.9,
+      "started": 87
     },
     "10213": {
-      "rostered": 54.2,
-      "started": 14.9
+      "rostered": 54.8,
+      "started": 14.6
     },
     "10218": {
-      "rostered": 25.4,
-      "started": 5.7
+      "rostered": 25.3,
+      "started": 5.8
     },
     "10219": {
-      "rostered": 39.5,
+      "rostered": 39.1,
       "started": 5.7
     },
     "10222": {
-      "rostered": 16.5,
+      "rostered": 16.9,
       "started": 1.3
     },
     "10226": {
-      "rostered": 2.1,
+      "rostered": 2,
       "started": 0.2
     },
     "10229": {
-      "rostered": 91.4,
-      "started": 60.9
+      "rostered": 91.2,
+      "started": 59.7
     },
     "10232": {
-      "rostered": 30.9,
-      "started": 4.8
+      "rostered": 31.7,
+      "started": 5.1
     },
     "10235": {
-      "rostered": 3.4,
+      "rostered": 3.5,
       "started": 0.6
     },
     "10236": {
       "rostered": 85.5,
-      "started": 55.3
+      "started": 55.4
     },
     "10859": {
-      "rostered": 93,
-      "started": 74.6
+      "rostered": 94,
+      "started": 74.3
     },
     "10873": {
-      "rostered": 1.8,
-      "started": 0.8
+      "rostered": 3.4,
+      "started": 1.4
     },
     "10878": {
       "rostered": 1.6,
-      "started": 0.6
+      "started": 1.1
     },
     "10879": {
-      "rostered": 1.7,
-      "started": 0.6
+      "rostered": 2.2,
+      "started": 0.7
     },
     "10880": {
-      "rostered": 31.1,
-      "started": 10.2
+      "rostered": 31.3,
+      "started": 9.9
     },
     "10881": {
-      "rostered": 7.2,
-      "started": 2.8
-    },
-    "10883": {
-      "rostered": 2.1,
-      "started": 1
-    },
-    "10885": {
-      "rostered": 10,
-      "started": 6.4
-    },
-    "10888": {
-      "rostered": 19.5,
-      "started": 13
-    },
-    "10891": {
-      "rostered": 30.5,
-      "started": 23.8
-    },
-    "10892": {
-      "rostered": 82,
-      "started": 69.1
-    },
-    "10898": {
-      "rostered": 22.3,
-      "started": 12.7
-    },
-    "10905": {
-      "rostered": 13.8,
-      "started": 9.5
-    },
-    "10914": {
-      "rostered": 14.1,
-      "started": 6
-    },
-    "10916": {
-      "rostered": 3,
-      "started": 0.8
-    },
-    "10917": {
-      "rostered": 36.1,
-      "started": 23.4
-    },
-    "10921": {
-      "rostered": 6.9,
+      "rostered": 8.1,
       "started": 3.2
     },
-    "10923": {
-      "rostered": 7.5,
-      "started": 4.7
-    },
-    "10927": {
-      "rostered": 26.2,
-      "started": 20.6
-    },
-    "10930": {
-      "rostered": 1.1,
-      "started": 0.1
-    },
-    "10933": {
-      "rostered": 3.9,
-      "started": 0.8
-    },
-    "10935": {
-      "rostered": 6,
-      "started": 3.4
-    },
-    "10936": {
-      "rostered": 4.8,
-      "started": 3.8
-    },
-    "10940": {
-      "rostered": 7.1,
-      "started": 2.8
-    },
-    "10947": {
-      "rostered": 15.4,
-      "started": 7.8
-    },
-    "10949": {
-      "rostered": 14.9,
-      "started": 7.6
-    },
-    "10955": {
+    "10883": {
       "rostered": 2,
       "started": 0.9
     },
+    "10885": {
+      "rostered": 10.3,
+      "started": 6.1
+    },
+    "10888": {
+      "rostered": 22.7,
+      "started": 15.8
+    },
+    "10891": {
+      "rostered": 30.8,
+      "started": 24.1
+    },
+    "10892": {
+      "rostered": 80.1,
+      "started": 67.8
+    },
+    "10898": {
+      "rostered": 24.3,
+      "started": 15.1
+    },
+    "10905": {
+      "rostered": 14.8,
+      "started": 9.8
+    },
+    "10911": {
+      "rostered": 1.2,
+      "started": 0.4
+    },
+    "10913": {
+      "rostered": 1.5,
+      "started": 0.5
+    },
+    "10914": {
+      "rostered": 15.5,
+      "started": 6.8
+    },
+    "10916": {
+      "rostered": 3.9,
+      "started": 0.8
+    },
+    "10917": {
+      "rostered": 37.3,
+      "started": 24.8
+    },
+    "10921": {
+      "rostered": 7.8,
+      "started": 3.6
+    },
+    "10923": {
+      "rostered": 7.9,
+      "started": 5.8
+    },
+    "10927": {
+      "rostered": 25.9,
+      "started": 19.7
+    },
+    "10930": {
+      "rostered": 1.6,
+      "started": 0.4
+    },
+    "10933": {
+      "rostered": 4,
+      "started": 0.8
+    },
+    "10935": {
+      "rostered": 7,
+      "started": 4.4
+    },
+    "10936": {
+      "rostered": 5.6,
+      "started": 3.8
+    },
+    "10940": {
+      "rostered": 8.5,
+      "started": 4.8
+    },
+    "10944": {
+      "rostered": 1,
+      "started": 0.3
+    },
+    "10947": {
+      "rostered": 14.8,
+      "started": 7.8
+    },
+    "10949": {
+      "rostered": 16.6,
+      "started": 9.3
+    },
+    "10955": {
+      "rostered": 2.1,
+      "started": 1.1
+    },
     "10957": {
-      "rostered": 1.3,
-      "started": 0.6
+      "rostered": 1.9,
+      "started": 1
     },
     "10970": {
-      "rostered": 4.6,
-      "started": 1.8
+      "rostered": 4.9,
+      "started": 1.6
     },
     "10974": {
-      "rostered": 2.5,
-      "started": 1.1
+      "rostered": 3,
+      "started": 1.4
     },
     "10980": {
-      "rostered": 1.8,
+      "rostered": 1.7,
       "started": 0.3
+    },
+    "10985": {
+      "rostered": 1.2,
+      "started": 0.8
     },
     "11017": {
-      "rostered": 6.1,
-      "started": 1.5
+      "rostered": 6.8,
+      "started": 2.4
     },
     "11086": {
-      "rostered": 2.3,
-      "started": 0.3
+      "rostered": 2.7,
+      "started": 0.5
     },
     "11199": {
-      "rostered": 2.9,
-      "started": 0.3
+      "rostered": 2.8,
+      "started": 0.4
     },
     "11261": {
-      "rostered": 1.5,
-      "started": 1.1
+      "rostered": 1.6,
+      "started": 1.2
     },
     "11292": {
-      "rostered": 5.6,
+      "rostered": 5.5,
       "started": 1.4
     },
     "11328": {
-      "rostered": 5.7,
+      "rostered": 6.1,
       "started": 4
     },
     "11352": {
-      "rostered": 1.1,
-      "started": 0.3
+      "rostered": 1.7,
+      "started": 0.7
     },
     "11370": {
-      "rostered": 1.6,
+      "rostered": 1.7,
       "started": 0.2
     },
     "11435": {
-      "rostered": 32.2,
-      "started": 5
+      "rostered": 31.8,
+      "started": 4.8
     },
     "11470": {
-      "rostered": 10.2,
-      "started": 5.6
+      "rostered": 11.5,
+      "started": 6.6
     },
     "11533": {
-      "rostered": 79.3,
-      "started": 49.3
+      "rostered": 79.8,
+      "started": 50.3
     },
     "11539": {
       "rostered": 74.4,
-      "started": 68.4
+      "started": 68.1
     },
     "11557": {
-      "rostered": 25.9,
-      "started": 7.6
+      "rostered": 25.7,
+      "started": 7.5
     },
     "11559": {
-      "rostered": 10.9,
+      "rostered": 11.2,
       "started": 1.2
     },
     "11560": {
-      "rostered": 93.7,
-      "started": 72.1
+      "rostered": 93.5,
+      "started": 72.5
     },
     "11562": {
-      "rostered": 8.3,
+      "rostered": 8.5,
       "started": 3.7
     },
     "11563": {
-      "rostered": 62.8,
-      "started": 33.2
+      "rostered": 63,
+      "started": 33.1
     },
     "11564": {
-      "rostered": 50.1,
-      "started": 10
+      "rostered": 50.5,
+      "started": 9.7
     },
     "11565": {
       "rostered": 26.7,
-      "started": 7.9
+      "started": 8.1
     },
     "11566": {
-      "rostered": 83.1,
-      "started": 50.1
+      "rostered": 84,
+      "started": 50.5
     },
     "11571": {
-      "rostered": 1,
+      "rostered": 1.1,
       "started": 0.1
     },
     "11575": {
-      "rostered": 4.1,
-      "started": 0.3
+      "rostered": 4,
+      "started": 0.2
     },
     "11576": {
-      "rostered": 69.9,
-      "started": 20.9
+      "rostered": 70.6,
+      "started": 21.7
     },
     "11577": {
-      "rostered": 8.4,
-      "started": 1.1
+      "rostered": 8.6,
+      "started": 1.2
     },
     "11579": {
-      "rostered": 24.8,
+      "rostered": 24.5,
       "started": 5.1
     },
     "11581": {
-      "rostered": 11.3,
+      "rostered": 11.5,
       "started": 1.7
     },
     "11583": {
       "rostered": 25,
-      "started": 3.3
+      "started": 3.2
     },
     "11584": {
-      "rostered": 94.5,
-      "started": 29.1
+      "rostered": 95.1,
+      "started": 26.8
     },
     "11586": {
-      "rostered": 93.2,
-      "started": 84.3
+      "rostered": 93.9,
+      "started": 85.1
     },
     "11588": {
-      "rostered": 7.9,
-      "started": 2
+      "rostered": 8.7,
+      "started": 2.3
     },
     "11589": {
-      "rostered": 1.6,
-      "started": 0.2
+      "rostered": 1.5,
+      "started": 0.1
     },
     "11593": {
-      "rostered": 1.3,
+      "rostered": 1.2,
       "started": 0.2
     },
     "11597": {
@@ -1779,436 +1866,440 @@
       "started": 0.3
     },
     "11603": {
-      "rostered": 37.3,
-      "started": 15
+      "rostered": 37.5,
+      "started": 15.1
     },
     "11604": {
-      "rostered": 98.1,
-      "started": 90
+      "rostered": 98.9,
+      "started": 91.7
     },
     "11610": {
-      "rostered": 24.6,
+      "rostered": 25.8,
       "started": 2.1
     },
     "11618": {
-      "rostered": 4.1,
+      "rostered": 4.3,
       "started": 0.2
     },
     "11620": {
       "rostered": 91.6,
-      "started": 77.2
+      "started": 77.4
     },
     "11624": {
-      "rostered": 41.1,
-      "started": 8
+      "rostered": 40.5,
+      "started": 7.8
     },
     "11625": {
-      "rostered": 40.6,
-      "started": 8.2
+      "rostered": 41,
+      "started": 8.1
     },
     "11627": {
-      "rostered": 2.1,
+      "rostered": 2,
       "started": 0.2
     },
     "11628": {
-      "rostered": 42.1,
+      "rostered": 42.5,
       "started": 11.2
     },
     "11630": {
       "rostered": 4,
-      "started": 0.3
+      "started": 0.4
     },
     "11631": {
-      "rostered": 22.9,
-      "started": 5.8
+      "rostered": 23.5,
+      "started": 6
     },
     "11632": {
-      "rostered": 96.5,
-      "started": 83.8
+      "rostered": 97.5,
+      "started": 84.4
     },
     "11635": {
-      "rostered": 89.7,
-      "started": 74.1
+      "rostered": 89.5,
+      "started": 74.3
     },
     "11637": {
-      "rostered": 25.9,
+      "rostered": 25.7,
       "started": 5.2
     },
     "11638": {
-      "rostered": 2,
+      "rostered": 1.9,
       "started": 0.6
     },
     "11643": {
-      "rostered": 10.3,
-      "started": 1.2
+      "rostered": 10.6,
+      "started": 1.9
     },
     "11646": {
-      "rostered": 86,
-      "started": 58.3
+      "rostered": 86.9,
+      "started": 59.4
     },
     "11647": {
-      "rostered": 7.9,
-      "started": 0.6
+      "rostered": 8.1,
+      "started": 0.7
     },
     "11648": {
-      "rostered": 4.9,
-      "started": 2.2
+      "rostered": 5.1,
+      "started": 2.4
     },
     "11653": {
       "rostered": 1,
       "started": 0.8
     },
     "11655": {
-      "rostered": 18.6,
-      "started": 2.2
+      "rostered": 18.4,
+      "started": 2.1
     },
     "11656": {
-      "rostered": 2.7,
-      "started": 0.8
+      "rostered": 2.3,
+      "started": 0.5
     },
     "11662": {
-      "rostered": 1.7,
-      "started": 0.6
+      "rostered": 2.6,
+      "started": 1
     },
     "11663": {
-      "rostered": 5.6,
-      "started": 3
+      "rostered": 7.1,
+      "started": 4.1
     },
     "11665": {
-      "rostered": 22.5,
-      "started": 12.3
+      "rostered": 23.2,
+      "started": 12.9
     },
     "11667": {
-      "rostered": 39.5,
-      "started": 30.3
+      "rostered": 41.4,
+      "started": 33.2
     },
     "11668": {
-      "rostered": 13,
-      "started": 9.4
+      "rostered": 14.5,
+      "started": 10.6
     },
     "11669": {
-      "rostered": 10.5,
-      "started": 4.4
+      "rostered": 13,
+      "started": 5.7
     },
     "11674": {
       "rostered": 3.4,
-      "started": 1
+      "started": 1.3
     },
     "11675": {
-      "rostered": 3.1,
-      "started": 1.6
+      "rostered": 3.4,
+      "started": 1.4
     },
     "11676": {
       "rostered": 1.5,
-      "started": 0.6
+      "started": 0.5
     },
     "11678": {
-      "rostered": 29.3,
-      "started": 19.9
+      "rostered": 28.9,
+      "started": 19.5
     },
     "11682": {
-      "rostered": 18.4,
-      "started": 13.1
+      "rostered": 19,
+      "started": 13.6
     },
     "11685": {
-      "rostered": 31.6,
-      "started": 25.2
+      "rostered": 32.2,
+      "started": 26.5
     },
     "11686": {
-      "rostered": 1,
-      "started": 0.6
+      "rostered": 1.6,
+      "started": 0.3
     },
     "11687": {
-      "rostered": 19.9,
-      "started": 7
+      "rostered": 24.4,
+      "started": 7.9
     },
     "11703": {
-      "rostered": 3.6,
-      "started": 1
+      "rostered": 3.4,
+      "started": 0.6
     },
     "11705": {
       "rostered": 31.1,
-      "started": 24.3
+      "started": 24.8
     },
     "11710": {
-      "rostered": 3.5,
-      "started": 1.9
+      "rostered": 3.8,
+      "started": 1.6
     },
     "11712": {
-      "rostered": 1.2,
-      "started": 0.7
+      "rostered": 1.9,
+      "started": 0.8
     },
     "11724": {
-      "rostered": 1.4,
-      "started": 0.2
+      "rostered": 1.6,
+      "started": 0.3
     },
     "11726": {
-      "rostered": 1,
-      "started": 0.1
+      "rostered": 1.4,
+      "started": 0.3
     },
     "11727": {
-      "rostered": 34.8,
-      "started": 26.7
+      "rostered": 36.6,
+      "started": 28.3
     },
     "11729": {
-      "rostered": 26.9,
-      "started": 4.6
+      "rostered": 26.1,
+      "started": 3.5
     },
     "11731": {
-      "rostered": 6,
-      "started": 1.1
+      "rostered": 5.9,
+      "started": 1.4
+    },
+    "11734": {
+      "rostered": 1.2,
+      "started": 0.1
     },
     "11739": {
-      "rostered": 59.7,
-      "started": 51.2
+      "rostered": 60.6,
+      "started": 52.8
     },
     "11742": {
-      "rostered": 12,
-      "started": 6.6
+      "rostered": 12.2,
+      "started": 6.5
     },
     "11752": {
-      "rostered": 6.6,
+      "rostered": 6.7,
       "started": 2.7
     },
     "11760": {
-      "rostered": 21.7,
-      "started": 13
+      "rostered": 22.2,
+      "started": 14
     },
     "11762": {
-      "rostered": 2.1,
+      "rostered": 2,
       "started": 0.8
     },
     "11783": {
-      "rostered": 35.3,
-      "started": 3.5
+      "rostered": 34.6,
+      "started": 3.4
     },
     "11786": {
-      "rostered": 87.5,
-      "started": 81.8
+      "rostered": 87.8,
+      "started": 82.1
     },
     "11792": {
-      "rostered": 85,
-      "started": 80.8
+      "rostered": 85.4,
+      "started": 81
     },
     "11819": {
-      "rostered": 3,
-      "started": 2.4
+      "rostered": 3.4,
+      "started": 2.5
     },
     "11834": {
-      "rostered": 45.7,
-      "started": 12.1
+      "rostered": 46.5,
+      "started": 12.5
     },
     "12015": {
-      "rostered": 5.5,
+      "rostered": 5.6,
       "started": 4.6
     },
     "12048": {
-      "rostered": 2.1,
+      "rostered": 2,
       "started": 0.2
     },
     "12140": {
-      "rostered": 1.3,
-      "started": 0.3
+      "rostered": 1.4,
+      "started": 0.2
     },
     "12185": {
-      "rostered": 74.6,
-      "started": 67.6
+      "rostered": 75.6,
+      "started": 68.9
     },
     "12455": {
-      "rostered": 1.1,
+      "rostered": 1,
       "started": 0.1
     },
     "12457": {
-      "rostered": 2,
+      "rostered": 1.9,
       "started": 0.1
     },
     "12467": {
-      "rostered": 1.5,
-      "started": 0.1
+      "rostered": 1.4,
+      "started": 0
     },
     "12469": {
       "rostered": 62.4,
-      "started": 27.4
+      "started": 28.2
     },
     "12472": {
-      "rostered": 47.4,
-      "started": 18.2
+      "rostered": 50,
+      "started": 21.9
     },
     "12474": {
-      "rostered": 69.6,
-      "started": 24.1
+      "rostered": 70.3,
+      "started": 23.9
     },
     "12476": {
       "rostered": 1.3,
       "started": 0.1
     },
     "12481": {
-      "rostered": 89.6,
-      "started": 50.3
+      "rostered": 90.7,
+      "started": 50.9
     },
     "12482": {
       "rostered": 1,
       "started": 0.2
     },
     "12483": {
-      "rostered": 4.7,
-      "started": 0.3
+      "rostered": 4.6,
+      "started": 0.2
     },
     "12484": {
       "rostered": 3.2,
       "started": 0.2
     },
     "12487": {
-      "rostered": 9,
+      "rostered": 8.9,
       "started": 0.3
     },
     "12489": {
-      "rostered": 76.5,
+      "rostered": 77.4,
       "started": 40.7
     },
     "12490": {
-      "rostered": 92,
-      "started": 63.9
+      "rostered": 93.1,
+      "started": 64.6
     },
     "12491": {
-      "rostered": 10.8,
-      "started": 1.5
+      "rostered": 10.7,
+      "started": 1.4
     },
     "12492": {
-      "rostered": 74.5,
-      "started": 47.8
+      "rostered": 75.2,
+      "started": 48.1
     },
     "12493": {
-      "rostered": 10.3,
-      "started": 4.4
+      "rostered": 9.8,
+      "started": 4.1
     },
     "12494": {
       "rostered": 2.2,
       "started": 0.4
     },
     "12495": {
-      "rostered": 79.9,
-      "started": 16.9
+      "rostered": 80.1,
+      "started": 10.8
     },
     "12496": {
       "rostered": 1.1,
       "started": 0.2
     },
     "12497": {
-      "rostered": 2.3,
+      "rostered": 2.2,
       "started": 0.2
     },
     "12498": {
       "rostered": 7.2,
-      "started": 1.8
+      "started": 1.7
     },
     "12499": {
       "rostered": 26.5,
       "started": 6.8
     },
     "12500": {
-      "rostered": 2,
-      "started": 0.7
+      "rostered": 2.1,
+      "started": 0.9
     },
     "12501": {
-      "rostered": 96,
-      "started": 87.1
+      "rostered": 96.8,
+      "started": 87.9
     },
     "12502": {
-      "rostered": 7.5,
+      "rostered": 7.6,
       "started": 2.2
     },
     "12504": {
       "rostered": 4.9,
-      "started": 0.5
+      "started": 0.4
     },
     "12506": {
-      "rostered": 90.9,
-      "started": 73.3
+      "rostered": 91.9,
+      "started": 74.7
     },
     "12507": {
-      "rostered": 91.1,
-      "started": 65.6
+      "rostered": 91.2,
+      "started": 65.7
     },
     "12508": {
-      "rostered": 15.8,
-      "started": 3.6
+      "rostered": 16.4,
+      "started": 3.8
     },
     "12509": {
-      "rostered": 7.3,
-      "started": 0.8
+      "rostered": 7.2,
+      "started": 0.7
     },
     "12512": {
-      "rostered": 84.4,
-      "started": 17.1
+      "rostered": 85,
+      "started": 15.9
     },
     "12514": {
-      "rostered": 86.9,
-      "started": 51.8
+      "rostered": 87.8,
+      "started": 51.9
     },
     "12517": {
-      "rostered": 80.8,
+      "rostered": 81.2,
       "started": 12.9
     },
     "12518": {
-      "rostered": 89.4,
-      "started": 63.3
+      "rostered": 90.4,
+      "started": 64.3
     },
     "12519": {
-      "rostered": 93.9,
-      "started": 77.7
+      "rostered": 94,
+      "started": 78.1
     },
     "12520": {
-      "rostered": 5.3,
-      "started": 1.2
+      "rostered": 5.5,
+      "started": 1.3
     },
     "12521": {
       "rostered": 1.1,
       "started": 0
     },
     "12522": {
-      "rostered": 68.7,
-      "started": 45.6
+      "rostered": 69.3,
+      "started": 46.8
     },
     "12524": {
-      "rostered": 41.3,
-      "started": 18.2
+      "rostered": 41.1,
+      "started": 18.5
     },
     "12526": {
-      "rostered": 96.2,
-      "started": 90.5
+      "rostered": 97.3,
+      "started": 91.3
     },
     "12527": {
-      "rostered": 95.7,
-      "started": 81.4
+      "rostered": 96.9,
+      "started": 82.3
     },
     "12529": {
-      "rostered": 38.3,
-      "started": 7.1
+      "rostered": 37.8,
+      "started": 6.7
     },
     "12530": {
-      "rostered": 10.2,
+      "rostered": 10.4,
       "started": 3.7
     },
     "12533": {
-      "rostered": 79.9,
-      "started": 51.1
+      "rostered": 80.7,
+      "started": 52.3
     },
     "12534": {
-      "rostered": 81.9,
-      "started": 37.5
+      "rostered": 81.8,
+      "started": 38.4
     },
     "12535": {
       "rostered": 4,
       "started": 0.5
     },
     "12536": {
-      "rostered": 4.7,
-      "started": 0.1
+      "rostered": 4.4,
+      "started": 0.2
     },
     "12540": {
-      "rostered": 16.9,
-      "started": 1.3
+      "rostered": 17,
+      "started": 1.2
     },
     "12542": {
       "rostered": 1.3,
@@ -2219,395 +2310,431 @@
       "started": 0.1
     },
     "12545": {
-      "rostered": 28.3,
+      "rostered": 28.5,
       "started": 3.3
     },
     "12547": {
-      "rostered": 2.2,
+      "rostered": 2.1,
       "started": 0.2
     },
     "12556": {
-      "rostered": 11.1,
-      "started": 3.7
+      "rostered": 11.3,
+      "started": 4.1
     },
     "12566": {
-      "rostered": 11.1,
-      "started": 5.4
+      "rostered": 12.9,
+      "started": 7.4
     },
     "12567": {
-      "rostered": 18.4,
-      "started": 8.7
+      "rostered": 19.5,
+      "started": 9.9
+    },
+    "12568": {
+      "rostered": 1.3,
+      "started": 0.1
     },
     "12571": {
-      "rostered": 14.1,
-      "started": 9.2
+      "rostered": 15,
+      "started": 9.4
     },
     "12573": {
-      "rostered": 4.2,
-      "started": 1.7
+      "rostered": 4.9,
+      "started": 2.5
     },
     "12574": {
-      "rostered": 22.5,
-      "started": 12
+      "rostered": 24.4,
+      "started": 14.1
     },
     "12578": {
-      "rostered": 45.9,
-      "started": 16.1
+      "rostered": 46,
+      "started": 16.4
     },
     "12585": {
-      "rostered": 1.8,
+      "rostered": 1.6,
       "started": 0.3
     },
     "12588": {
-      "rostered": 6.5,
-      "started": 3.8
+      "rostered": 6.6,
+      "started": 4.3
     },
     "12591": {
-      "rostered": 20.1,
-      "started": 11
+      "rostered": 19.6,
+      "started": 11.5
     },
     "12597": {
-      "rostered": 26.4,
-      "started": 15.8
+      "rostered": 28.2,
+      "started": 19.2
+    },
+    "12602": {
+      "rostered": 1,
+      "started": 0.3
     },
     "12604": {
-      "rostered": 1,
-      "started": 0.4
+      "rostered": 1.6,
+      "started": 0.6
     },
     "12605": {
-      "rostered": 6.3,
-      "started": 4.1
+      "rostered": 8.2,
+      "started": 5.2
     },
     "12614": {
-      "rostered": 1,
+      "rostered": 1.5,
       "started": 0.1
     },
     "12617": {
-      "rostered": 49.1,
-      "started": 33.7
+      "rostered": 49,
+      "started": 35.5
     },
     "12619": {
-      "rostered": 3.3,
-      "started": 2.1
+      "rostered": 4.1,
+      "started": 2.6
     },
     "12622": {
-      "rostered": 4.2,
+      "rostered": 5.7,
       "started": 2.8
     },
     "12634": {
       "rostered": 1.6,
-      "started": 0.2
+      "started": 0.3
     },
     "12640": {
-      "rostered": 1.9,
-      "started": 0.7
+      "rostered": 2.4,
+      "started": 0.6
     },
     "12646": {
-      "rostered": 23.2,
-      "started": 16.6
+      "rostered": 24.7,
+      "started": 17.9
     },
     "12648": {
-      "rostered": 1.9,
+      "rostered": 1.4,
       "started": 0.2
     },
+    "12650": {
+      "rostered": 1.1,
+      "started": 0.3
+    },
     "12652": {
-      "rostered": 1.5,
-      "started": 0.7
+      "rostered": 1.6,
+      "started": 0.9
     },
     "12654": {
+      "rostered": 1.4,
+      "started": 0.3
+    },
+    "12668": {
       "rostered": 1.1,
-      "started": 0.4
+      "started": 0.7
     },
     "12711": {
-      "rostered": 7.6,
-      "started": 3.2
+      "rostered": 7.3,
+      "started": 3.1
     },
     "12713": {
-      "rostered": 6,
-      "started": 4.6
+      "rostered": 5.8,
+      "started": 4.5
     },
     "12718": {
-      "rostered": 49.8,
-      "started": 20
+      "rostered": 50.2,
+      "started": 20.7
     },
     "12787": {
-      "rostered": 35,
-      "started": 6.9
+      "rostered": 35.5,
+      "started": 7.1
     },
     "12961": {
-      "rostered": 5.1,
-      "started": 4.3
+      "rostered": 5.4,
+      "started": 4.6
     },
     "12978": {
-      "rostered": 7,
-      "started": 3.5
+      "rostered": 9.1,
+      "started": 4.5
     },
     "13075": {
-      "rostered": 1.3,
+      "rostered": 1.4,
       "started": 0.3
     },
     "13150": {
-      "rostered": 6.1,
-      "started": 1.1
+      "rostered": 6.4,
+      "started": 1.2
     },
     "13165": {
-      "rostered": 2.8,
-      "started": 1.5
+      "rostered": 2.7,
+      "started": 2
     },
     "13264": {
-      "rostered": 2.2,
+      "rostered": 2.1,
       "started": 0.6
     },
     "13268": {
-      "rostered": 1.8,
-      "started": 0.1
+      "rostered": 1.9,
+      "started": 0
     },
     "13269": {
-      "rostered": 45.8,
-      "started": 14.6
+      "rostered": 45.9,
+      "started": 14.3
     },
     "13272": {
-      "rostered": 3.2,
+      "rostered": 3.5,
       "started": 0.1
     },
     "13274": {
-      "rostered": 31.3,
-      "started": 5.6
+      "rostered": 31.7,
+      "started": 5.5
     },
     "13275": {
-      "rostered": 1.9,
+      "rostered": 2,
       "started": 0.1
     },
     "13276": {
-      "rostered": 55.2,
-      "started": 15
+      "rostered": 55.6,
+      "started": 14.8
     },
     "13278": {
-      "rostered": 1.2,
+      "rostered": 1.3,
       "started": 0.2
     },
     "13279": {
-      "rostered": 93.4,
-      "started": 83.9
+      "rostered": 94.1,
+      "started": 84.2
     },
     "13281": {
-      "rostered": 62.4,
-      "started": 14.6
+      "rostered": 63.1,
+      "started": 14.5
     },
     "13285": {
-      "rostered": 32.3,
-      "started": 4.4
+      "rostered": 32.6,
+      "started": 4.3
     },
     "13286": {
-      "rostered": 31.6,
+      "rostered": 32.1,
       "started": 5.5
     },
     "13287": {
-      "rostered": 80.7,
+      "rostered": 81.5,
       "started": 10.5
     },
     "13288": {
-      "rostered": 3.9,
+      "rostered": 4,
       "started": 0.2
     },
     "13293": {
-      "rostered": 11.1,
-      "started": 0.9
+      "rostered": 11.2,
+      "started": 0.8
     },
     "13294": {
-      "rostered": 49.4,
-      "started": 11.2
+      "rostered": 49.9,
+      "started": 11.3
     },
     "13296": {
-      "rostered": 55.6,
-      "started": 19
+      "rostered": 56.3,
+      "started": 19.9
     },
     "13297": {
-      "rostered": 2.3,
-      "started": 0.3
+      "rostered": 2.2,
+      "started": 0.2
     },
     "13298": {
-      "rostered": 83.8,
-      "started": 56.3
+      "rostered": 84.1,
+      "started": 57.1
     },
     "13301": {
-      "rostered": 26.1,
-      "started": 1.3
+      "rostered": 26.5,
+      "started": 1.9
     },
     "13305": {
-      "rostered": 20.5,
-      "started": 2
+      "rostered": 21.4,
+      "started": 2.1
     },
     "13311": {
-      "rostered": 4.1,
+      "rostered": 4.3,
       "started": 0.4
     },
     "13317": {
-      "rostered": 32.4,
-      "started": 7.3
+      "rostered": 33.2,
+      "started": 8.2
     },
     "13320": {
       "rostered": 3.6,
       "started": 0.2
     },
     "13322": {
-      "rostered": 13.5,
+      "rostered": 13.7,
       "started": 3.6
     },
     "13330": {
       "rostered": 13.1,
-      "started": 2.7
+      "started": 2.6
     },
     "13337": {
       "rostered": 74.4,
-      "started": 9.8
+      "started": 9.7
     },
     "13340": {
-      "rostered": 11.8,
+      "rostered": 11.4,
       "started": 5.3
     },
     "13341": {
-      "rostered": 5.6,
-      "started": 2.3
+      "rostered": 7,
+      "started": 2.1
     },
     "13345": {
-      "rostered": 93.8,
+      "rostered": 94,
       "started": 83
     },
     "13346": {
-      "rostered": 63.5,
-      "started": 15.9
+      "rostered": 64.4,
+      "started": 16.1
     },
     "13347": {
       "rostered": 2,
       "started": 0.1
     },
     "13349": {
-      "rostered": 2.7,
+      "rostered": 2.8,
       "started": 0.3
     },
+    "13358": {
+      "rostered": 1,
+      "started": 0.1
+    },
     "13359": {
-      "rostered": 1.6,
+      "rostered": 2,
       "started": 0.6
     },
     "13360": {
-      "rostered": 5.3,
+      "rostered": 5.5,
       "started": 2.2
     },
+    "13362": {
+      "rostered": 1.3,
+      "started": 0.1
+    },
     "13363": {
-      "rostered": 63.2,
-      "started": 51.6
+      "rostered": 63,
+      "started": 53.5
     },
     "13364": {
-      "rostered": 3.1,
-      "started": 0.8
+      "rostered": 3.2,
+      "started": 0.7
     },
     "13365": {
-      "rostered": 33.3,
-      "started": 26.9
+      "rostered": 34.9,
+      "started": 28
+    },
+    "13366": {
+      "rostered": 1,
+      "started": 0.1
     },
     "13368": {
-      "rostered": 4.5,
-      "started": 2
+      "rostered": 4.1,
+      "started": 2.1
     },
     "13369": {
-      "rostered": 1.5,
-      "started": 0.5
+      "rostered": 2.2,
+      "started": 0.4
     },
     "13370": {
-      "rostered": 1.7,
-      "started": 0.3
+      "rostered": 2.1,
+      "started": 0.5
     },
     "13371": {
-      "rostered": 48,
-      "started": 39.9
+      "rostered": 48.5,
+      "started": 41.2
     },
     "13372": {
-      "rostered": 1.1,
-      "started": 0.3
+      "rostered": 1.7,
+      "started": 0.5
     },
     "13374": {
-      "rostered": 1,
+      "rostered": 1.9,
       "started": 0.3
     },
     "13375": {
-      "rostered": 70.8,
-      "started": 60.8
+      "rostered": 71.8,
+      "started": 62.5
     },
     "13376": {
       "rostered": 48.3,
-      "started": 26.4
+      "started": 28.2
     },
     "13377": {
-      "rostered": 86.7,
-      "started": 78.3
+      "rostered": 87.6,
+      "started": 79.8
     },
     "13379": {
-      "rostered": 49.1,
-      "started": 40.2
+      "rostered": 50.2,
+      "started": 41.7
     },
     "13381": {
-      "rostered": 4.5,
-      "started": 1.5
+      "rostered": 5.1,
+      "started": 2.2
+    },
+    "13382": {
+      "rostered": 1.5,
+      "started": 0.5
     },
     "13384": {
-      "rostered": 6.5,
+      "rostered": 8.3,
       "started": 3.8
     },
     "13385": {
-      "rostered": 6,
-      "started": 2
+      "rostered": 7.6,
+      "started": 2.6
     },
     "13387": {
-      "rostered": 1.4,
-      "started": 0.1
+      "rostered": 1.9,
+      "started": 0.2
     },
     "13388": {
-      "rostered": 12.1,
-      "started": 6.7
+      "rostered": 13.1,
+      "started": 7.3
     },
     "13389": {
-      "rostered": 3.2,
-      "started": 1.2
+      "rostered": 3.4,
+      "started": 1.3
     },
     "13390": {
       "rostered": 3.2,
       "started": 0.8
     },
     "13391": {
-      "rostered": 1.7,
-      "started": 0.4
+      "rostered": 2.1,
+      "started": 0.5
     },
     "13394": {
-      "rostered": 22.8,
-      "started": 3.4
+      "rostered": 22.1,
+      "started": 3.1
     },
     "13395": {
-      "rostered": 5.5,
-      "started": 2.2
+      "rostered": 5.2,
+      "started": 2.4
     },
     "13397": {
-      "rostered": 1.2,
-      "started": 0.3
+      "rostered": 1.8,
+      "started": 0.5
     },
     "13398": {
-      "rostered": 1.6,
-      "started": 0.7
+      "rostered": 2.1,
+      "started": 0.6
+    },
+    "13399": {
+      "rostered": 1.4,
+      "started": 0.1
     },
     "13402": {
-      "rostered": 1.4,
+      "rostered": 1.3,
       "started": 0
     },
     "13405": {
-      "rostered": 3.8,
-      "started": 0.3
+      "rostered": 4.4,
+      "started": 0.7
     },
     "13406": {
-      "rostered": 3,
-      "started": 1.2
+      "rostered": 2.9,
+      "started": 1.1
     },
     "13411": {
-      "rostered": 1.4,
+      "rostered": 1.3,
       "started": 0.2
     },
     "13413": {
@@ -2615,11 +2742,11 @@
       "started": 0.4
     },
     "13414": {
-      "rostered": 40.8,
-      "started": 3.4
+      "rostered": 40.3,
+      "started": 3.3
     },
     "13417": {
-      "rostered": 21.2,
+      "rostered": 21.4,
       "started": 0.2
     },
     "13421": {
@@ -2627,184 +2754,184 @@
       "started": 1.5
     },
     "13424": {
-      "rostered": 12.5,
-      "started": 1
+      "rostered": 12.7,
+      "started": 0.9
     },
     "13453": {
-      "rostered": 48.1,
-      "started": 38.1
+      "rostered": 50.4,
+      "started": 41.3
     },
     "13457": {
-      "rostered": 1,
-      "started": 0.6
+      "rostered": 1.4,
+      "started": 0.3
     },
     "13458": {
-      "rostered": 2.8,
+      "rostered": 3.4,
       "started": 0.8
     },
+    "13481": {
+      "rostered": 1.1,
+      "started": 0.3
+    },
     "13482": {
-      "rostered": 9.1,
-      "started": 4.8
+      "rostered": 10.3,
+      "started": 6
     },
     "13485": {
-      "rostered": 1.2,
-      "started": 1
+      "rostered": 2,
+      "started": 1.4
     },
     "13488": {
       "rostered": 1.2,
-      "started": 0.1
-    },
-    "13517": {
-      "rostered": 1.2,
-      "started": 0.6
-    },
-    "13520": {
-      "rostered": 1,
       "started": 0.3
     },
+    "13517": {
+      "rostered": 1.3,
+      "started": 0.5
+    },
     "13545": {
-      "rostered": 29,
-      "started": 23.2
+      "rostered": 30,
+      "started": 24.4
+    },
+    "13555": {
+      "rostered": 1.2,
+      "started": 0.5
     },
     "13670": {
-      "rostered": 26,
-      "started": 5.8
+      "rostered": 27,
+      "started": 6.6
     },
     "13833": {
-      "rostered": 9.5,
-      "started": 7.1
+      "rostered": 8,
+      "started": 5.6
     },
     "13968": {
-      "rostered": 46.1,
-      "started": 40.6
+      "rostered": 46.4,
+      "started": 40.8
     },
     "HOU": {
-      "rostered": 72.3,
-      "started": 52.1
+      "rostered": 73.2,
+      "started": 53.2
     },
     "NE": {
-      "rostered": 22.8,
+      "rostered": 23,
       "started": 14.2
     },
     "BAL": {
-      "rostered": 31.2,
-      "started": 21.5
+      "rostered": 31.5,
+      "started": 21.7
     },
     "PIT": {
       "rostered": 72.6,
-      "started": 55.4
+      "started": 55.8
     },
     "IND": {
-      "rostered": 7.2,
-      "started": 3.8
+      "rostered": 7.4,
+      "started": 3.9
     },
     "ARI": {
-      "rostered": 1.5,
+      "rostered": 1.4,
       "started": 0.7
     },
     "SEA": {
-      "rostered": 94.4,
+      "rostered": 94.5,
       "started": 85.8
     },
     "LV": {
-      "rostered": 13.9,
-      "started": 9.3
+      "rostered": 13.6,
+      "started": 8.9
     },
     "NYJ": {
-      "rostered": 22.2,
-      "started": 18
+      "rostered": 23.1,
+      "started": 18.9
     },
     "DAL": {
-      "rostered": 6.5,
-      "started": 3
+      "rostered": 6.4,
+      "started": 3.1
     },
     "WAS": {
-      "rostered": 42.4,
-      "started": 36.3
+      "rostered": 43.5,
+      "started": 37.7
     },
     "LAC": {
-      "rostered": 8.2,
-      "started": 4.9
+      "rostered": 8.1,
+      "started": 4.7
     },
     "TB": {
-      "rostered": 75.8,
-      "started": 64.1
+      "rostered": 76.6,
+      "started": 64.9
     },
     "CLE": {
-      "rostered": 53.9,
-      "started": 38.9
+      "rostered": 53.4,
+      "started": 38.5
     },
     "ATL": {
       "rostered": 1.9,
-      "started": 1.2
+      "started": 1.1
     },
     "CAR": {
-      "rostered": 16,
-      "started": 10.6
+      "rostered": 15.5,
+      "started": 10.3
     },
     "JAX": {
-      "rostered": 57.7,
-      "started": 41.6
+      "rostered": 57.2,
+      "started": 40.9
     },
     "LAR": {
-      "rostered": 59.4,
-      "started": 31.3
-    },
-    "NO": {
-      "rostered": 7.2,
-      "started": 3.2
-    },
-    "GB": {
-      "rostered": 69.3,
-      "started": 59.8
-    },
-    "MIA": {
-      "rostered": 1,
-      "started": 0.6
-    },
-    "DET": {
-      "rostered": 44.1,
+      "rostered": 58.5,
       "started": 31.4
     },
+    "NO": {
+      "rostered": 7.1,
+      "started": 3.3
+    },
+    "GB": {
+      "rostered": 69.5,
+      "started": 60.3
+    },
+    "DET": {
+      "rostered": 44.4,
+      "started": 31.7
+    },
     "BUF": {
-      "rostered": 42.8,
-      "started": 25.5
+      "rostered": 42.2,
+      "started": 24.9
     },
     "PHI": {
-      "rostered": 32.6,
-      "started": 25.1
+      "rostered": 32.8,
+      "started": 25.4
     },
     "SF": {
-      "rostered": 79.8,
-      "started": 68.1
+      "rostered": 79.5,
+      "started": 67.8
     },
     "NYG": {
       "rostered": 13.2,
-      "started": 9.6
+      "started": 9.7
     },
     "TEN": {
-      "rostered": 2,
-      "started": 1.5
+      "rostered": 1.9,
+      "started": 1.3
     },
     "CHI": {
-      "rostered": 53,
-      "started": 31.7
+      "rostered": 52.6,
+      "started": 31.3
     },
     "CIN": {
-      "rostered": 41.5,
-      "started": 25.1
+      "rostered": 40.6,
+      "started": 24.6
     },
     "DEN": {
-      "rostered": 88.5,
-      "started": 77.7
+      "rostered": 89.3,
+      "started": 78.6
     },
     "KC": {
-      "rostered": 75.4,
-      "started": 65.2
+      "rostered": 76.4,
+      "started": 67
     },
     "MIN": {
-      "rostered": 94,
-      "started": 75.7
+      "rostered": 94.2,
+      "started": 74.6
     }
   }
 }
