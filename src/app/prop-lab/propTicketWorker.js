@@ -39,7 +39,7 @@ function dependency(left, right, model) {
 }
 
 function quickScore(legs, model) {
-  let logProbability = legs.reduce((sum, leg) => sum + Math.log(clamp(Number(leg.probability), 0.001, 0.999)), 0);
+  let logProbability = legs.reduce((sum, leg) => sum + legUtility(leg), 0);
   let unsupported = false;
   for (let i = 0; i < legs.length; i += 1) for (let j = i + 1; j < legs.length; j += 1) {
     if (legs[i].gameKey !== legs[j].gameKey) continue;
@@ -48,6 +48,15 @@ function quickScore(legs, model) {
     else logProbability += row.correlation * 0.06;
   }
   return { score: logProbability - (unsupported ? 0.2 : 0), unsupported };
+}
+
+// The user's probability floor protects hit rate. Inside that safe pool, give
+// price-relative value enough weight to avoid blindly choosing the shortest rung.
+function legUtility(leg) {
+  const probability = clamp(Number(leg.probability), 0.001, 0.999);
+  const implied = clamp(Number(leg.impliedProbability) || probability, 0.001, 0.999);
+  const valueRatio = clamp(probability / implied, 0.75, 1.5);
+  return Math.log(probability) + 3 * Math.log(valueRatio);
 }
 
 function cholesky(matrix) {
@@ -140,7 +149,7 @@ function buildForSize(pool, size, lockedIds, excludedIds, model, seed, alternati
     for (const state of beam) for (const candidate of candidates) {
       if (state.players.has(candidate.playerId) || state.legs.some((leg) => leg.id === candidate.id)) continue;
       const legs = [...state.legs, candidate];
-      let score = state.score + Math.log(clamp(Number(candidate.probability), 0.001, 0.999));
+      let score = state.score + legUtility(candidate);
       let unsupported = state.unsupported;
       for (const leg of state.legs) {
         if (leg.gameKey !== candidate.gameKey) continue;
@@ -167,10 +176,11 @@ function buildForSize(pool, size, lockedIds, excludedIds, model, seed, alternati
       recommendationId: `prop-${hashSeed(`${seed}:${size}:${state.legs.map((leg) => leg.id).sort().join("-")}`).toString(16)}`,
       legs: state.legs, legCount: size, probability: simulation.probability,
       supported: simulation.supported, dependencySample: simulation.dependencySample,
-      evidenceScore, gameCounts, maxLegsInGame: Math.max(...Object.values(gameCounts)),
+      evidenceScore, valueScore: state.legs.reduce((sum, leg) => sum + Number(leg.expectedValue || 0), 0) / state.legs.length,
+      optimizerScore: state.score, gameCounts, maxLegsInGame: Math.max(...Object.values(gameCounts)),
     };
   }).filter((ticket) => ticket.supported && Number.isFinite(ticket.probability))
-    .sort((a, b) => b.probability - a.probability || b.evidenceScore - a.evidenceScore);
+    .sort((a, b) => b.optimizerScore - a.optimizerScore || b.probability - a.probability || b.evidenceScore - a.evidenceScore);
   return selectDistinctTickets(scored, alternatives, size);
 }
 
@@ -190,6 +200,7 @@ function rescoreTicket(ticket, replacement, replacedLegId, model, seed) {
     supported: simulation.supported,
     dependencySample: simulation.dependencySample,
     evidenceScore: legs.reduce((sum, leg) => sum + Number(leg.evidenceScore || 0), 0) / legs.length,
+    valueScore: legs.reduce((sum, leg) => sum + Number(leg.expectedValue || 0), 0) / legs.length,
     gameCounts,
     maxLegsInGame: Math.max(...Object.values(gameCounts)),
   };
@@ -203,7 +214,7 @@ self.onmessage = (event) => {
   }
   const { predictions, selectedGames, enabledMarkets, minimumProbability, minimumEvidence, minLegs, maxLegs, lockedIds, excludedIds, dependencyModel, seed } = event.data;
   const eligible = predictions.filter((row) => selectedGames.includes(row.gameKey) && enabledMarkets.includes(row.market) && Number(row.probability) >= minimumProbability && Number(row.evidenceScore) >= minimumEvidence && Date.parse(row.kickoff) > Date.now())
-    .sort((left, right) => Number(right.probability) - Number(left.probability) || Number(right.evidenceScore) - Number(left.evidenceScore));
+    .sort((left, right) => legUtility(right) - legUtility(left) || Number(right.evidenceScore) - Number(left.evidenceScore));
   const perPlayer = new Map();
   const pool = eligible.filter((row) => {
     const count = perPlayer.get(row.playerId) || 0;

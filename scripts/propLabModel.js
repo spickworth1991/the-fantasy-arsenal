@@ -19,6 +19,8 @@ const normalizeName = (value) => String(value || "").toLowerCase()
 const number = (value) => Number.isFinite(Number(value)) ? Number(value) : null;
 const clamp = (value, minimum, maximum) => Math.max(minimum, Math.min(maximum, value));
 const round = (value, places = 4) => Number(Number(value || 0).toFixed(places));
+const impliedProbability = (odds) => odds > 0 ? 100 / (odds + 100) : Math.abs(odds) / (Math.abs(odds) + 100);
+const decimalOdds = (odds) => odds > 0 ? 1 + odds / 100 : 1 + 100 / Math.abs(odds);
 const quantile = (sorted, q) => {
   if (!sorted.length) return null;
   const index = (sorted.length - 1) * q;
@@ -242,6 +244,8 @@ export function buildPropBoard({ root = process.cwd(), season = new Date().getUT
       ? Number(shadowModels[publishedProbabilityField])
       : estimate.probability;
     if (calibratedProbability < 0.5) continue;
+    const marketImpliedProbability = impliedProbability(offer.price);
+    const expectedValue = calibratedProbability * decimalOdds(offer.price) + estimate.pushProbability - 1;
     predictions.push({
       id, evaluationGroup: `${season}:${forecast.week}:${player.player_id}:${definition.stat}`,
       season, week: Number(forecast.week), gameKey, eventId: offer.eventId,
@@ -259,6 +263,8 @@ export function buildPropBoard({ root = process.cwd(), season = new Date().getUT
       confidence: Number(player.confidence || 0), volatility: player.volatility || null,
       opportunity: forecast.opportunity_projection || null, availability: forecast.availability || null,
       sportsbook: offer.sportsbook, sportsbookKey: offer.sportsbookKey, sportsbookOdds: offer.price,
+      impliedProbability: round(marketImpliedProbability), valueEdge: round(calibratedProbability - marketImpliedProbability),
+      expectedValue: round(expectedValue),
       alternate: offer.alternate, deeplink: offer.deeplink,
       shadowModels,
     });
