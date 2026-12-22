@@ -69,6 +69,7 @@ if (!meta?.model_build_id) throw new Error(`No current ${season} projection mode
 
 const shards = (meta.player_shards || []).map((entry) => read(path.join(root, "public", entry.path.replace(/^\//, "")), { players: [] }));
 const sourcePlayers = shards.flatMap((entry) => entry.players || []);
+const historyByPlayerId = new Map((history.players || []).map((player) => [String(player.player_id), player]));
 const now = Date.now();
 const futureWeeks = sourcePlayers.flatMap((player) => player.weeks || [])
   .filter((week) => !week.completed && !week.bye && Date.parse(week.kickoff || "") > now - 6 * 3600000)
@@ -91,10 +92,21 @@ for (const player of sourcePlayers) {
   const qbMarketFactor = player.position === "QB" && week.market?.implied_points != null
     ? Math.max(.8, Math.min(1.25, Number(week.market.implied_points) / 22)) : 1;
   const projection = calibratedProjection * qbMarketFactor;
+  const completedDkScores = Object.entries(historyByPlayerId.get(String(player.player_id))?.weekly_stats || {})
+    .filter(([weekNumber, stats]) => Number(weekNumber) < forecastWeek && Number(stats?.gp ?? stats?.gms_active ?? 0) > 0)
+    .sort((left, right) => Number(left[0]) - Number(right[0]))
+    .map(([, stats]) => scoreDraftKings(stats, player.position));
+  const recentDkScores = completedDkScores.slice(-3);
+  const seasonDkAverage = average(completedDkScores);
+  const recentDkAverage = average(recentDkScores);
+  const empiricalDkCeiling = quantile(completedDkScores, .9);
+  const captainFormFactor = completedDkScores.length >= 3 && projection > 0
+    ? Math.max(.55, Math.min(1.2, recentDkAverage / projection)) : 1;
   const profile = week.outcome_profile || {};
   const opportunityFactor = rawStatProjection > 0 ? Math.max(.5, Math.min(2, incumbentProjection / rawStatProjection)) : 1;
   const p10 = Number(profile.p10 ?? profile.simulation?.p10 ?? projection * 0.48) * opportunityFactor;
-  const p90 = Number(profile.p90 ?? profile.simulation?.p90 ?? projection * 1.58) * opportunityFactor;
+  const modelP90 = Number(profile.p90 ?? profile.simulation?.p90 ?? projection * 1.58) * opportunityFactor;
+  const p90 = completedDkScores.length >= 5 ? modelP90 * .55 + empiricalDkCeiling * .45 : modelP90;
   const status = String(week.availability?.status || "").toLowerCase() || null;
   const depth = player.depth_chart_order ?? null;
   const unavailableStatus = ["out", "ir", "pup", "suspended", "inactive"].includes(status);
@@ -109,6 +121,7 @@ for (const player of sourcePlayers) {
     p10: round(Math.max(player.position === "K" ? 0 : -2, calibrate(p10, player.position) * qbMarketFactor)), median: round(calibrate(Number(profile.median ?? rawStatProjection) * opportunityFactor, player.position) * qbMarketFactor),
     p90: round(Math.max(projection, calibrate(p90, player.position) * qbMarketFactor)), confidence: Number(player.confidence || 0),
     evidenceGames: Number(player.volatility?.games || profile.sample || 0), volatility: round(Number(player.volatility?.cv || profile.historical_cv || 0.45)),
+    dkForm: { games: completedDkScores.length, seasonAverage: round(seasonDkAverage), recent3Average: round(recentDkAverage), empiricalP90: round(empiricalDkCeiling), captainFormFactor: round(captainFormFactor) },
     boomProbability: round(Number(profile.boom_probability || 0)), bustProbability: round(Number(profile.bust_probability || 0)),
     status, available: !unavailableStatus && !nonStartingQuarterback,
     availabilityReason: unavailableStatus ? status : nonStartingQuarterback ? `QB${depth} on current depth chart` : null,

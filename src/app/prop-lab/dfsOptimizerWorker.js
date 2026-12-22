@@ -62,7 +62,12 @@ function makeCandidates(players, format, seed, constraints = {}) {
     const ceilingWeight = variant % 4 === 0 ? 0.2 : variant % 4 === 1 ? 0.08 : 0.13;
     const leverageWeight = variant % 5 === 0 ? 5 : variant % 5 === 1 ? 2 : 3.2;
     const jitter = variant < 3 ? 0 : 2.4;
-    const scored = pool.map((player) => ({ player, score: Number(player.projection) + ceilingWeight * (Number(player.p90) - Number(player.projection)) + leverageWeight * Number(player.leverage || 0) + normal(random) * jitter + (locked.has(player.dkId) ? 100000 : 0) }));
+    const scored = pool.map((player) => {
+      const projection = Number(player.projection);
+      const baseScore = projection + ceilingWeight * (Number(player.p90) - projection) + leverageWeight * Number(player.leverage || 0) + normal(random) * jitter + (locked.has(player.dkId) ? 100000 : 0);
+      const captainFormFactor = clamp(Number(player.dkForm?.captainFormFactor) || 1, .55, 1.2);
+      return { player, score: baseScore, captainScore: baseScore * captainFormFactor };
+    });
     let beam = [{ rows: [], used: new Set(), salary: 0, score: 0 }];
     for (let slotIndex = 0; slotIndex < rules.slots.length; slotIndex += 1) {
       const slot = rules.slots[slotIndex];
@@ -77,7 +82,8 @@ function makeCandidates(players, format, seed, constraints = {}) {
           const remainingSlots = rules.slots.length - slotIndex - 1;
           if (remainingSlots && nextSalary > rules.salaryCap - remainingSlots * 200) continue;
           const nextUsed = new Set(state.used); nextUsed.add(player.dkId);
-          next.push({ rows: [...state.rows, { slot, player }], used: nextUsed, salary: nextSalary, score: state.score + item.score * (slot === "CPT" ? 1.5 : 1) });
+          const slotScore = slot === "CPT" ? item.captainScore * 1.5 : item.score;
+          next.push({ rows: [...state.rows, { slot, player }], used: nextUsed, salary: nextSalary, score: state.score + slotScore });
         }
       }
       const deduped = new Map();
