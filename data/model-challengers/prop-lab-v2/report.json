@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T05:13:43.018Z",
+  "generatedAt": "2026-12-25T05:11:17.162Z",
   "methodology": "Chronological weekly replay. Every target offer is scored using only frozen projection errors and settled offers from earlier weeks. Alternate lines are equally weighted within player-game-market groups. Promotion requires aggregate Brier, log-loss, and calibration improvement plus Brier and log-loss improvement in at least 60% of completed weeks.",
   "completedWeeks": [
     3,
@@ -8,7 +8,7 @@
     14,
     15
   ],
-  "statProjectionRows": 7319,
+  "statProjectionRows": 7358,
   "settledOffers": 6550,
   "arms": {
     "incumbent": {
