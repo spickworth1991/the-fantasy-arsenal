@@ -2,1124 +2,1136 @@
   "Jaxon Smith-Njigba": {
     "pos": "WR",
     "team": "SEA",
-    "one_qb": 10208,
-    "superflex": 9336
+    "one_qb": 10089,
+    "superflex": 8803
   },
   "Ja'Marr Chase": {
     "pos": "WR",
     "team": "CIN",
-    "one_qb": 9994,
-    "superflex": 8928
+    "one_qb": 9948,
+    "superflex": 8639
   },
   "Bijan Robinson": {
     "pos": "RB",
     "team": "ATL",
     "one_qb": 9580,
-    "superflex": 8439
-  },
-  "Jahmyr Gibbs": {
-    "pos": "RB",
-    "team": "DET",
-    "one_qb": 9336,
-    "superflex": 7957
-  },
-  "Amon-Ra St. Brown": {
-    "pos": "WR",
-    "team": "DET",
-    "one_qb": 9249,
-    "superflex": 8108
+    "superflex": 8321
   },
   "CeeDee Lamb": {
     "pos": "WR",
     "team": "DAL",
-    "one_qb": 9162,
+    "one_qb": 9249,
     "superflex": 8032
   },
-  "Justin Jefferson": {
+  "Jahmyr Gibbs": {
+    "pos": "RB",
+    "team": "DET",
+    "one_qb": 9184,
+    "superflex": 7574
+  },
+  "Amon-Ra St. Brown": {
     "pos": "WR",
-    "team": "MIN",
-    "one_qb": 8783,
-    "superflex": 7736
+    "team": "DET",
+    "one_qb": 9141,
+    "superflex": 7772
   },
   "Puka Nacua": {
     "pos": "WR",
     "team": "LAR",
-    "one_qb": 8559,
-    "superflex": 7192
+    "one_qb": 8700,
+    "superflex": 7260
+  },
+  "Justin Jefferson": {
+    "pos": "WR",
+    "team": "MIN",
+    "one_qb": 8579,
+    "superflex": 7363
   },
   "Kenneth Walker III": {
     "pos": "RB",
     "team": "KC",
-    "one_qb": 8243,
-    "superflex": 6766
+    "one_qb": 8360,
+    "superflex": 6671
   },
   "Malik Nabers": {
     "pos": "WR",
     "team": "NYG",
-    "one_qb": 8204,
-    "superflex": 6516
-  },
-  "Jeremiyah Love": {
-    "pos": "RB",
-    "team": "ARI",
-    "one_qb": 7827,
-    "superflex": 6232
-  },
-  "James Cook III": {
-    "pos": "RB",
-    "team": "BUF",
-    "one_qb": 7646,
+    "one_qb": 7976,
     "superflex": 6145
   },
   "Ashton Jeanty": {
     "pos": "RB",
     "team": "LV",
-    "one_qb": 7610,
-    "superflex": 6073
+    "one_qb": 7827,
+    "superflex": 6116
+  },
+  "James Cook III": {
+    "pos": "RB",
+    "team": "BUF",
+    "one_qb": 7700,
+    "superflex": 5974
   },
   "Drake London": {
     "pos": "WR",
     "team": "ATL",
-    "one_qb": 7295,
-    "superflex": 5890
-  },
-  "Josh Allen": {
-    "pos": "QB",
-    "team": "BUF",
-    "one_qb": 6671,
-    "superflex": 10065
+    "one_qb": 7075,
+    "superflex": 5620
   },
   "Tetairoa McMillan": {
     "pos": "WR",
     "team": "CAR",
-    "one_qb": 6563,
-    "superflex": 4950
+    "one_qb": 6846,
+    "superflex": 5092
+  },
+  "Josh Allen": {
+    "pos": "QB",
+    "team": "BUF",
+    "one_qb": 6703,
+    "superflex": 10089
   },
   "Matthew Golden": {
     "pos": "WR",
     "team": "GB",
-    "one_qb": 6486,
-    "superflex": 4973
+    "one_qb": 6593,
+    "superflex": 4915
   },
   "Chris Olave": {
     "pos": "WR",
     "team": "NO",
-    "one_qb": 6410,
-    "superflex": 4712
+    "one_qb": 6471,
+    "superflex": 4689
   },
   "2026 Pick 1.01": {
     "pos": "PICK",
     "team": "NA",
-    "one_qb": 6240,
-    "superflex": 7310
-  },
-  "Brock Bowers": {
-    "pos": "TE",
-    "team": "LV",
-    "one_qb": 6159,
-    "superflex": 4790
+    "one_qb": 6181,
+    "superflex": 7178
   },
   "Jonathan Taylor": {
     "pos": "RB",
     "team": "IND",
-    "one_qb": 6101,
+    "one_qb": 6145,
     "superflex": 4495
   },
-  "Garrett Wilson": {
-    "pos": "WR",
-    "team": "NYJ",
-    "one_qb": 5821,
-    "superflex": 4309
-  },
-  "Trey McBride": {
+  "Brock Bowers": {
     "pos": "TE",
-    "team": "ARI",
-    "one_qb": 5794,
-    "superflex": 4401
+    "team": "LV",
+    "one_qb": 6087,
+    "superflex": 4635
   },
-  "Nico Collins": {
-    "pos": "WR",
-    "team": "HOU",
-    "one_qb": 5753,
-    "superflex": 4199
+  "Jeremiyah Love": {
+    "pos": "RB",
+    "team": "ARI",
+    "one_qb": 5932,
+    "superflex": 4701
   },
   "Carnell Tate": {
     "pos": "WR",
     "team": "TEN",
-    "one_qb": 5528,
-    "superflex": 4073
+    "one_qb": 5740,
+    "superflex": 4131
   },
-  "2026 Pick 1.02": {
-    "pos": "PICK",
-    "team": "NA",
-    "one_qb": 5492,
-    "superflex": 6002
-  },
-  "Parker Washington": {
+  "Garrett Wilson": {
     "pos": "WR",
-    "team": "JAC",
-    "one_qb": 5312,
-    "superflex": 4006
-  },
-  "Drake Maye": {
-    "pos": "QB",
-    "team": "NE",
-    "one_qb": 5164,
-    "superflex": 6203
-  },
-  "Christian McCaffrey": {
-    "pos": "RB",
-    "team": "SF",
-    "one_qb": 5140,
-    "superflex": 3950
-  },
-  "Luther Burden III": {
-    "pos": "WR",
-    "team": "CHI",
-    "one_qb": 5128,
-    "superflex": 3716
+    "team": "NYJ",
+    "one_qb": 5620,
+    "superflex": 4140
   },
   "De'Von Achane": {
     "pos": "RB",
     "team": "MIA",
-    "one_qb": 5116,
-    "superflex": 3868
+    "one_qb": 5567,
+    "superflex": 4150
   },
-  "Breece Hall": {
-    "pos": "RB",
-    "team": "NYJ",
-    "one_qb": 5116,
-    "superflex": 3868
+  "Trey McBride": {
+    "pos": "TE",
+    "team": "ARI",
+    "one_qb": 5476,
+    "superflex": 4111
+  },
+  "Nico Collins": {
+    "pos": "WR",
+    "team": "HOU",
+    "one_qb": 5476,
+    "superflex": 3969
+  },
+  "2026 Pick 1.02": {
+    "pos": "PICK",
+    "team": "NA",
+    "one_qb": 5412,
+    "superflex": 5918
+  },
+  "Drake Maye": {
+    "pos": "QB",
+    "team": "NE",
+    "one_qb": 5274,
+    "superflex": 6291
+  },
+  "Parker Washington": {
+    "pos": "WR",
+    "team": "JAC",
+    "one_qb": 5213,
+    "superflex": 3895
   },
   "Zay Flowers": {
     "pos": "WR",
     "team": "BAL",
-    "one_qb": 5103,
-    "superflex": 4474
+    "one_qb": 5116,
+    "superflex": 4453
   },
   "Christian Watson": {
     "pos": "WR",
     "team": "GB",
-    "one_qb": 5068,
-    "superflex": 3707
+    "one_qb": 5103,
+    "superflex": 3690
+  },
+  "Christian McCaffrey": {
+    "pos": "RB",
+    "team": "SF",
+    "one_qb": 5080,
+    "superflex": 3849
   },
   "DeVonta Smith": {
     "pos": "WR",
     "team": "PHI",
-    "one_qb": 4835,
-    "superflex": 3488
+    "one_qb": 5056,
+    "superflex": 3630
+  },
+  "Luther Burden III": {
+    "pos": "WR",
+    "team": "CHI",
+    "one_qb": 4973,
+    "superflex": 3562
   },
   "George Pickens": {
     "pos": "WR",
     "team": "DAL",
-    "one_qb": 4756,
+    "one_qb": 4801,
     "superflex": 4329
+  },
+  "Breece Hall": {
+    "pos": "RB",
+    "team": "NYJ",
+    "one_qb": 4613,
+    "superflex": 3521
   },
   "2027 Early 1st": {
     "pos": "PICK",
     "team": "NA",
-    "one_qb": 4616,
-    "superflex": 5183
-  },
-  "Bucky Irving": {
-    "pos": "RB",
-    "team": "TB",
-    "one_qb": 4591,
-    "superflex": 3343
-  },
-  "2026 Pick 1.03": {
-    "pos": "PICK",
-    "team": "NA",
-    "one_qb": 4466,
-    "superflex": 4944
-  },
-  "Bhayshul Tuten": {
-    "pos": "RB",
-    "team": "JAC",
-    "one_qb": 4329,
-    "superflex": 3130
+    "one_qb": 4566,
+    "superflex": 5119
   },
   "Joe Burrow": {
     "pos": "QB",
     "team": "CIN",
-    "one_qb": 4319,
-    "superflex": 8619
+    "one_qb": 4443,
+    "superflex": 8721
+  },
+  "2026 Pick 1.03": {
+    "pos": "PICK",
+    "team": "NA",
+    "one_qb": 4415,
+    "superflex": 4893
+  },
+  "Bhayshul Tuten": {
+    "pos": "RB",
+    "team": "JAC",
+    "one_qb": 4370,
+    "superflex": 3145
   },
   "Rome Odunze": {
     "pos": "WR",
     "team": "CHI",
-    "one_qb": 4160,
-    "superflex": 3065
+    "one_qb": 4269,
+    "superflex": 3160
   },
   "Tee Higgins": {
     "pos": "WR",
     "team": "CIN",
-    "one_qb": 4150,
-    "superflex": 3537
+    "one_qb": 4229,
+    "superflex": 3630
   },
   "Caleb Williams": {
     "pos": "QB",
     "team": "CHI",
     "one_qb": 4150,
-    "superflex": 8538
-  },
-  "Colston Loveland": {
-    "pos": "TE",
-    "team": "CHI",
-    "one_qb": 4102,
-    "superflex": 2966
+    "superflex": 8599
   },
   "Emeka Egbuka": {
     "pos": "WR",
     "team": "TB",
-    "one_qb": 4035,
-    "superflex": 2883
+    "one_qb": 3960,
+    "superflex": 2849
+  },
+  "Colston Loveland": {
+    "pos": "TE",
+    "team": "CHI",
+    "one_qb": 3868,
+    "superflex": 2836
   },
   "Sam LaPorta": {
     "pos": "TE",
     "team": "DET",
-    "one_qb": 3831,
-    "superflex": 3022
-  },
-  "Omarion Hampton": {
-    "pos": "RB",
-    "team": "LAC",
-    "one_qb": 3804,
-    "superflex": 2816
+    "one_qb": 3840,
+    "superflex": 3050
   },
   "Patrick Mahomes II": {
     "pos": "QB",
     "team": "KC",
-    "one_qb": 3804,
-    "superflex": 7791
-  },
-  "Lamar Jackson": {
-    "pos": "QB",
-    "team": "BAL",
-    "one_qb": 3769,
-    "superflex": 7846
+    "one_qb": 3699,
+    "superflex": 7827
   },
   "2026 Pick 1.04": {
     "pos": "PICK",
     "team": "NA",
-    "one_qb": 3643,
-    "superflex": 4084
+    "one_qb": 3613,
+    "superflex": 4057
   },
   "KC Concepcion Jr.": {
     "pos": "WR",
     "team": "CLE",
-    "one_qb": 3455,
-    "superflex": 2545
-  },
-  "Jordyn Tyson": {
-    "pos": "WR",
-    "team": "NO",
-    "one_qb": 3423,
-    "superflex": 2534
-  },
-  "Brock Purdy": {
-    "pos": "QB",
-    "team": "SF",
-    "one_qb": 3281,
-    "superflex": 6846
-  },
-  "Tyler Warren": {
-    "pos": "TE",
-    "team": "IND",
-    "one_qb": 3281,
-    "superflex": 2406
-  },
-  "Jayden Daniels": {
-    "pos": "QB",
-    "team": "WAS",
-    "one_qb": 3258,
-    "superflex": 6547
+    "one_qb": 3604,
+    "superflex": 2643
   },
   "Javonte Williams": {
     "pos": "RB",
     "team": "DAL",
-    "one_qb": 3243,
-    "superflex": 2434
+    "one_qb": 3579,
+    "superflex": 2624
   },
-  "Trevor Lawrence": {
+  "Brock Purdy": {
     "pos": "QB",
-    "team": "JAC",
-    "one_qb": 3190,
-    "superflex": 6798
+    "team": "SF",
+    "one_qb": 3521,
+    "superflex": 7009
   },
-  "A.J. Brown": {
-    "pos": "WR",
-    "team": "NE",
-    "one_qb": 3086,
-    "superflex": 2372
+  "Omarion Hampton": {
+    "pos": "RB",
+    "team": "LAC",
+    "one_qb": 3375,
+    "superflex": 2545
   },
-  "Harold Fannin Jr.": {
+  "Tyler Warren": {
     "pos": "TE",
-    "team": "CLE",
-    "one_qb": 3072,
-    "superflex": 2263
+    "team": "IND",
+    "one_qb": 3375,
+    "superflex": 2504
+  },
+  "Lamar Jackson": {
+    "pos": "QB",
+    "team": "BAL",
+    "one_qb": 3343,
+    "superflex": 7312
   },
   "Jameson Williams": {
     "pos": "WR",
     "team": "DET",
-    "one_qb": 3036,
-    "superflex": 2175
-  },
-  "Ladd McConkey": {
-    "pos": "WR",
-    "team": "LAC",
-    "one_qb": 3022,
-    "superflex": 2253
-  },
-  "2026 Pick 1.05": {
-    "pos": "PICK",
-    "team": "NA",
-    "one_qb": 2983,
-    "superflex": 3384
+    "one_qb": 3281,
+    "superflex": 2372
   },
   "Isaiah Likely": {
     "pos": "TE",
     "team": "NYG",
-    "one_qb": 2966,
-    "superflex": 2175
+    "one_qb": 3243,
+    "superflex": 2378
+  },
+  "A.J. Brown": {
+    "pos": "WR",
+    "team": "NE",
+    "one_qb": 3138,
+    "superflex": 2417
+  },
+  "Harold Fannin Jr.": {
+    "pos": "TE",
+    "team": "CLE",
+    "one_qb": 3130,
+    "superflex": 2306
+  },
+  "Jordyn Tyson": {
+    "pos": "WR",
+    "team": "NO",
+    "one_qb": 3116,
+    "superflex": 2323
+  },
+  "Trevor Lawrence": {
+    "pos": "QB",
+    "team": "JAC",
+    "one_qb": 3108,
+    "superflex": 6943
   },
   "C.J. Stroud": {
     "pos": "QB",
     "team": "HOU",
-    "one_qb": 2897,
-    "superflex": 6687
+    "one_qb": 3022,
+    "superflex": 7025
   },
-  "Jaylen Waddle": {
+  "2026 Pick 1.05": {
+    "pos": "PICK",
+    "team": "NA",
+    "one_qb": 2966,
+    "superflex": 3373
+  },
+  "Ladd McConkey": {
     "pos": "WR",
-    "team": "DEN",
-    "one_qb": 2783,
-    "superflex": 2124
-  },
-  "Jonah Coleman": {
-    "pos": "RB",
-    "team": "DEN",
-    "one_qb": 2700,
-    "superflex": 1956
-  },
-  "Kyren Williams": {
-    "pos": "RB",
-    "team": "LAR",
-    "one_qb": 2687,
-    "superflex": 1699
+    "team": "LAC",
+    "one_qb": 2883,
+    "superflex": 2190
   },
   "Jordan Love": {
     "pos": "QB",
     "team": "GB",
-    "one_qb": 2594,
-    "superflex": 6703
+    "one_qb": 2764,
+    "superflex": 6960
   },
-  "Chase Brown": {
+  "Kyren Williams": {
     "pos": "RB",
-    "team": "CIN",
-    "one_qb": 2576,
-    "superflex": 1911
+    "team": "LAR",
+    "one_qb": 2693,
+    "superflex": 1719
+  },
+  "Jayden Daniels": {
+    "pos": "QB",
+    "team": "WAS",
+    "one_qb": 2637,
+    "superflex": 6059
+  },
+  "Jonah Coleman": {
+    "pos": "RB",
+    "team": "DEN",
+    "one_qb": 2624,
+    "superflex": 1902
+  },
+  "Bucky Irving": {
+    "pos": "RB",
+    "team": "TB",
+    "one_qb": 2594,
+    "superflex": 1994
   },
   "Blake Corum": {
     "pos": "RB",
     "team": "LAR",
-    "one_qb": 2516,
-    "superflex": 1875
-  },
-  "Denzel Boston": {
-    "pos": "WR",
-    "team": "CLE",
-    "one_qb": 2475,
-    "superflex": 1845
+    "one_qb": 2492,
+    "superflex": 1898
   },
   "Makai Lemon": {
     "pos": "WR",
     "team": "PHI",
-    "one_qb": 2457,
-    "superflex": 1853
+    "one_qb": 2475,
+    "superflex": 1898
   },
   "2026 Pick 1.06": {
     "pos": "PICK",
     "team": "NA",
-    "one_qb": 2450,
-    "superflex": 2811
+    "one_qb": 2443,
+    "superflex": 2812
+  },
+  "Denzel Boston": {
+    "pos": "WR",
+    "team": "CLE",
+    "one_qb": 2345,
+    "superflex": 1760
   },
   "Jalen Hurts": {
     "pos": "QB",
     "team": "PHI",
-    "one_qb": 2423,
-    "superflex": 6174
+    "one_qb": 2334,
+    "superflex": 6563
   },
-  "Rashee Rice": {
+  "Jaylen Waddle": {
     "pos": "WR",
-    "team": "KC",
-    "one_qb": 2389,
-    "superflex": 1810
-  },
-  "Quinshon Judkins": {
-    "pos": "RB",
-    "team": "CLE",
-    "one_qb": 2317,
-    "superflex": 1699
-  },
-  "Dalton Kincaid": {
-    "pos": "TE",
-    "team": "BUF",
-    "one_qb": 2263,
-    "superflex": 1740
+    "team": "DEN",
+    "one_qb": 2328,
+    "superflex": 1828
   },
   "DJ Moore": {
     "pos": "WR",
     "team": "BUF",
-    "one_qb": 2232,
-    "superflex": 1217
+    "one_qb": 2285,
+    "superflex": 1252
   },
-  "D'Andre Swift": {
-    "pos": "RB",
-    "team": "CHI",
-    "one_qb": 2216,
-    "superflex": 1652
+  "Dalton Kincaid": {
+    "pos": "TE",
+    "team": "BUF",
+    "one_qb": 2206,
+    "superflex": 1727
   },
-  "Saquon Barkley": {
+  "Chase Brown": {
     "pos": "RB",
-    "team": "PHI",
-    "one_qb": 2164,
-    "superflex": 1108
+    "team": "CIN",
+    "one_qb": 2149,
+    "superflex": 1633
+  },
+  "Quinshon Judkins": {
+    "pos": "RB",
+    "team": "CLE",
+    "one_qb": 2139,
+    "superflex": 1595
   },
   "2027 1st": {
     "pos": "PICK",
     "team": "NA",
-    "one_qb": 2139,
-    "superflex": 2479
+    "one_qb": 2135,
+    "superflex": 2481
+  },
+  "D'Andre Swift": {
+    "pos": "RB",
+    "team": "CHI",
+    "one_qb": 2134,
+    "superflex": 1602
   },
   "2027 Mid 1st": {
     "pos": "PICK",
     "team": "NA",
-    "one_qb": 2116,
-    "superflex": 2441
-  },
-  "2026 Pick 1.07": {
-    "pos": "PICK",
-    "team": "NA",
-    "one_qb": 2019,
-    "superflex": 2342
-  },
-  "Travis Etienne Jr.": {
-    "pos": "RB",
-    "team": "NO",
-    "one_qb": 1889,
-    "superflex": 1408
+    "one_qb": 2113,
+    "superflex": 2446
   },
   "Chuba Hubbard": {
     "pos": "RB",
     "team": "CAR",
-    "one_qb": 1875,
-    "superflex": 1425
+    "one_qb": 2060,
+    "superflex": 1539
+  },
+  "2026 Pick 1.07": {
+    "pos": "PICK",
+    "team": "NA",
+    "one_qb": 2018,
+    "superflex": 2351
+  },
+  "Rashee Rice": {
+    "pos": "WR",
+    "team": "KC",
+    "one_qb": 1943,
+    "superflex": 1500
   },
   "Kyle Pitts Sr.": {
     "pos": "TE",
     "team": "ATL",
-    "one_qb": 1836,
-    "superflex": 901
+    "one_qb": 1823,
+    "superflex": 907
   },
-  "DK Metcalf": {
-    "pos": "WR",
-    "team": "PIT",
-    "one_qb": 1785,
-    "superflex": 741
+  "Travis Etienne Jr.": {
+    "pos": "RB",
+    "team": "NO",
+    "one_qb": 1794,
+    "superflex": 1346
+  },
+  "Saquon Barkley": {
+    "pos": "RB",
+    "team": "PHI",
+    "one_qb": 1719,
+    "superflex": 801
   },
   "2028 1st": {
     "pos": "PICK",
     "team": "NA",
-    "one_qb": 1711,
-    "superflex": 1983
+    "one_qb": 1708,
+    "superflex": 1985
   },
   "2026 Pick 1.08": {
     "pos": "PICK",
     "team": "NA",
-    "one_qb": 1669,
-    "superflex": 1957
-  },
-  "Tucker Kraft": {
-    "pos": "TE",
-    "team": "GB",
-    "one_qb": 1660,
-    "superflex": 1258
+    "one_qb": 1672,
+    "superflex": 1970
   },
   "Jalen Coker": {
     "pos": "WR",
     "team": "CAR",
-    "one_qb": 1610,
-    "superflex": 1237
+    "one_qb": 1633,
+    "superflex": 1273
   },
-  "Jaylen Warren": {
-    "pos": "RB",
+  "DK Metcalf": {
+    "pos": "WR",
     "team": "PIT",
-    "one_qb": 1565,
-    "superflex": 1200
-  },
-  "Kenyon Sadiq": {
-    "pos": "TE",
-    "team": "NYJ",
-    "one_qb": 1483,
-    "superflex": 1105
-  },
-  "2026 Pick 1.09": {
-    "pos": "PICK",
-    "team": "NA",
-    "one_qb": 1384,
-    "superflex": 1640
+    "one_qb": 1595,
+    "superflex": 644
   },
   "Michael Wilson": {
     "pos": "WR",
     "team": "ARI",
-    "one_qb": 1375,
-    "superflex": 1042
+    "one_qb": 1536,
+    "superflex": 1153
+  },
+  "Kenyon Sadiq": {
+    "pos": "TE",
+    "team": "NYJ",
+    "one_qb": 1476,
+    "superflex": 1108
+  },
+  "Jaylen Warren": {
+    "pos": "RB",
+    "team": "PIT",
+    "one_qb": 1458,
+    "superflex": 1126
+  },
+  "Tucker Kraft": {
+    "pos": "TE",
+    "team": "GB",
+    "one_qb": 1452,
+    "superflex": 1118
+  },
+  "2026 Pick 1.09": {
+    "pos": "PICK",
+    "team": "NA",
+    "one_qb": 1390,
+    "superflex": 1656
   },
   "Omar Cooper Jr.": {
     "pos": "WR",
     "team": "NYJ",
-    "one_qb": 1369,
-    "superflex": 1080
-  },
-  "Josh Downs": {
-    "pos": "WR",
-    "team": "KC",
-    "one_qb": 1369,
-    "superflex": 1025
-  },
-  "George Kittle": {
-    "pos": "TE",
-    "team": "SF",
-    "one_qb": 1306,
-    "superflex": 962
-  },
-  "Cam Skattebo": {
-    "pos": "RB",
-    "team": "NYG",
-    "one_qb": 1303,
-    "superflex": 983
-  },
-  "Fernando Mendoza": {
-    "pos": "QB",
-    "team": "LV",
-    "one_qb": 1282,
-    "superflex": 4025
-  },
-  "Marvin Harrison Jr.": {
-    "pos": "WR",
-    "team": "HOU",
-    "one_qb": 1229,
-    "superflex": 927
-  },
-  "Dak Prescott": {
-    "pos": "QB",
-    "team": "DAL",
-    "one_qb": 1217,
-    "superflex": 4170
+    "one_qb": 1343,
+    "superflex": 1067
   },
   "Brian Thomas Jr.": {
     "pos": "WR",
     "team": "JAC",
-    "one_qb": 1200,
-    "superflex": 901
+    "one_qb": 1309,
+    "superflex": 978
   },
-  "2026 Pick 1.10": {
-    "pos": "PICK",
-    "team": "NA",
-    "one_qb": 1152,
-    "superflex": 1378
-  },
-  "Jadarian Price": {
-    "pos": "RB",
-    "team": "SEA",
-    "one_qb": 1121,
-    "superflex": 853
-  },
-  "Jordan Addison": {
-    "pos": "WR",
-    "team": "MIN",
-    "one_qb": 1100,
-    "superflex": 844
-  },
-  "TreVeyon Henderson": {
-    "pos": "RB",
-    "team": "NE",
-    "one_qb": 1095,
-    "superflex": 824
-  },
-  "Zach Charbonnet": {
-    "pos": "RB",
-    "team": "SEA",
-    "one_qb": 1082,
-    "superflex": 844
-  },
-  "Derrick Henry": {
-    "pos": "RB",
-    "team": "BAL",
-    "one_qb": 1062,
-    "superflex": 777
+  "Dak Prescott": {
+    "pos": "QB",
+    "team": "DAL",
+    "one_qb": 1297,
+    "superflex": 4391
   },
   "Antonio Williams": {
     "pos": "WR",
     "team": "WAS",
-    "one_qb": 1057,
-    "superflex": 786
+    "one_qb": 1261,
+    "superflex": 940
   },
-  "Alec Pierce": {
-    "pos": "WR",
-    "team": "IND",
-    "one_qb": 1045,
-    "superflex": 795
-  },
-  "Mike Evans": {
-    "pos": "WR",
+  "George Kittle": {
+    "pos": "TE",
     "team": "SF",
-    "one_qb": 1020,
-    "superflex": 750
+    "one_qb": 1237,
+    "superflex": 922
   },
-  "Jared Goff": {
-    "pos": "QB",
-    "team": "DET",
-    "one_qb": 1013,
-    "superflex": 3320
+  "Marvin Harrison Jr.": {
+    "pos": "WR",
+    "team": "HOU",
+    "one_qb": 1194,
+    "superflex": 907
   },
-  "2027 Late 1st": {
+  "Jordan Addison": {
+    "pos": "WR",
+    "team": "MIN",
+    "one_qb": 1186,
+    "superflex": 922
+  },
+  "2026 Pick 1.10": {
     "pos": "PICK",
     "team": "NA",
-    "one_qb": 1001,
-    "superflex": 1204
+    "one_qb": 1159,
+    "superflex": 1395
+  },
+  "Zach Charbonnet": {
+    "pos": "RB",
+    "team": "SEA",
+    "one_qb": 1132,
+    "superflex": 880
+  },
+  "Cam Skattebo": {
+    "pos": "RB",
+    "team": "NYG",
+    "one_qb": 1118,
+    "superflex": 860
+  },
+  "Fernando Mendoza": {
+    "pos": "QB",
+    "team": "LV",
+    "one_qb": 1080,
+    "superflex": 3296
+  },
+  "Josh Downs": {
+    "pos": "WR",
+    "team": "KC",
+    "one_qb": 1050,
+    "superflex": 816
   },
   "Davante Adams": {
     "pos": "WR",
     "team": "LAR",
-    "one_qb": 990,
-    "superflex": 733
+    "one_qb": 1050,
+    "superflex": 782
   },
-  "2026 Pick 1.11": {
-    "pos": "PICK",
-    "team": "NA",
-    "one_qb": 962,
-    "superflex": 1161
+  "Jared Goff": {
+    "pos": "QB",
+    "team": "DET",
+    "one_qb": 1030,
+    "superflex": 3488
   },
   "Cam Ward": {
     "pos": "QB",
     "team": "TEN",
-    "one_qb": 895,
-    "superflex": 3205
+    "one_qb": 1018,
+    "superflex": 3868
   },
-  "Bo Nix": {
-    "pos": "QB",
-    "team": "DEN",
-    "one_qb": 880,
-    "superflex": 3630
-  },
-  "Michael Pittman Jr.": {
-    "pos": "WR",
-    "team": "PIT",
-    "one_qb": 866,
-    "superflex": 226
-  },
-  "Justin Herbert": {
-    "pos": "QB",
-    "team": "LAC",
-    "one_qb": 864,
-    "superflex": 4756
-  },
-  "Emmett Johnson": {
-    "pos": "RB",
-    "team": "KC",
-    "one_qb": 836,
-    "superflex": 645
-  },
-  "De'Zhaun Stribling": {
-    "pos": "WR",
-    "team": "SF",
-    "one_qb": 814,
-    "superflex": 623
-  },
-  "2026 Pick 1.12": {
+  "2027 Late 1st": {
     "pos": "PICK",
     "team": "NA",
-    "one_qb": 805,
-    "superflex": 981
+    "one_qb": 1009,
+    "superflex": 1220
   },
-  "Germie Bernard": {
-    "pos": "WR",
-    "team": "PIT",
-    "one_qb": 781,
-    "superflex": 611
-  },
-  "Kyle Monangai": {
+  "TreVeyon Henderson": {
     "pos": "RB",
-    "team": "CHI",
-    "one_qb": 779,
-    "superflex": 600
+    "team": "NE",
+    "one_qb": 985,
+    "superflex": 755
   },
-  "Caleb Douglas": {
-    "pos": "WR",
-    "team": "MIA",
-    "one_qb": 743,
-    "superflex": 567
-  },
-  "Jaxson Dart": {
-    "pos": "QB",
-    "team": "NYG",
-    "one_qb": 726,
-    "superflex": 2870
-  },
-  "Josh Jacobs": {
-    "pos": "RB",
-    "team": "GB",
-    "one_qb": 721,
-    "superflex": 535
-  },
-  "T.J. Hockenson": {
-    "pos": "TE",
-    "team": "MIN",
-    "one_qb": 701,
-    "superflex": 540
-  },
-  "Jayden Higgins": {
-    "pos": "WR",
-    "team": "HOU",
-    "one_qb": 688,
-    "superflex": 522
-  },
-  "Adonai Mitchell": {
-    "pos": "WR",
-    "team": "NYJ",
-    "one_qb": 681,
-    "superflex": 516
-  },
-  "2026 Pick 2.01": {
+  "2026 Pick 1.11": {
     "pos": "PICK",
     "team": "NA",
-    "one_qb": 676,
-    "superflex": 832
+    "one_qb": 970,
+    "superflex": 1179
   },
   "Pat Bryant": {
     "pos": "WR",
     "team": "DEN",
-    "one_qb": 676,
-    "superflex": 521
+    "one_qb": 949,
+    "superflex": 750
   },
   "Bryce Young": {
     "pos": "QB",
     "team": "CAR",
-    "one_qb": 676,
-    "superflex": 2849
+    "one_qb": 922,
+    "superflex": 3673
   },
-  "Braelon Allen": {
+  "Caleb Douglas": {
+    "pos": "WR",
+    "team": "MIA",
+    "one_qb": 918,
+    "superflex": 699
+  },
+  "Michael Pittman Jr.": {
+    "pos": "WR",
+    "team": "PIT",
+    "one_qb": 899,
+    "superflex": 247
+  },
+  "Jadarian Price": {
     "pos": "RB",
-    "team": "NYJ",
-    "one_qb": 653,
-    "superflex": 521
+    "team": "SEA",
+    "one_qb": 895,
+    "superflex": 701
   },
-  "Terrance Ferguson": {
+  "De'Zhaun Stribling": {
+    "pos": "WR",
+    "team": "SF",
+    "one_qb": 886,
+    "superflex": 683
+  },
+  "Germie Bernard": {
+    "pos": "WR",
+    "team": "PIT",
+    "one_qb": 878,
+    "superflex": 694
+  },
+  "Alec Pierce": {
+    "pos": "WR",
+    "team": "IND",
+    "one_qb": 874,
+    "superflex": 696
+  },
+  "Kyle Monangai": {
+    "pos": "RB",
+    "team": "CHI",
+    "one_qb": 866,
+    "superflex": 664
+  },
+  "Derrick Henry": {
+    "pos": "RB",
+    "team": "BAL",
+    "one_qb": 853,
+    "superflex": 645
+  },
+  "Jaxson Dart": {
+    "pos": "QB",
+    "team": "NYG",
+    "one_qb": 844,
+    "superflex": 3359
+  },
+  "Mike Evans": {
+    "pos": "WR",
+    "team": "SF",
+    "one_qb": 836,
+    "superflex": 636
+  },
+  "2026 Pick 1.12": {
+    "pos": "PICK",
+    "team": "NA",
+    "one_qb": 814,
+    "superflex": 999
+  },
+  "Bo Nix": {
+    "pos": "QB",
+    "team": "DEN",
+    "one_qb": 797,
+    "superflex": 3604
+  },
+  "T.J. Hockenson": {
     "pos": "TE",
-    "team": "LAR",
-    "one_qb": 638,
-    "superflex": 481
-  },
-  "Jonathon Brooks": {
-    "pos": "RB",
-    "team": "CAR",
-    "one_qb": 636,
-    "superflex": 158
-  },
-  "Terry McLaurin": {
-    "pos": "WR",
-    "team": "WAS",
-    "one_qb": 630,
-    "superflex": 464
-  },
-  "Tank Dell": {
-    "pos": "WR",
-    "team": "HOU",
-    "one_qb": 621,
-    "superflex": 137
+    "team": "MIN",
+    "one_qb": 792,
+    "superflex": 619
   },
   "Anthony Richardson Sr.": {
     "pos": "QB",
     "team": "IND",
-    "one_qb": 621,
-    "superflex": 1777
+    "one_qb": 779,
+    "superflex": 1832
   },
-  "Brenton Strange": {
-    "pos": "TE",
-    "team": "JAC",
-    "one_qb": 614,
-    "superflex": 454
-  },
-  "Stefon Diggs": {
+  "Adonai Mitchell": {
     "pos": "WR",
-    "team": "WAS",
-    "one_qb": 592,
-    "superflex": 453
+    "team": "NYJ",
+    "one_qb": 762,
+    "superflex": 592
   },
-  "Tony Pollard": {
+  "Emmett Johnson": {
     "pos": "RB",
-    "team": "TEN",
-    "one_qb": 574,
-    "superflex": 443
+    "team": "KC",
+    "one_qb": 761,
+    "superflex": 594
+  },
+  "Josh Jacobs": {
+    "pos": "RB",
+    "team": "GB",
+    "one_qb": 759,
+    "superflex": 570
   },
   "Chris Bell": {
     "pos": "WR",
     "team": "MIA",
-    "one_qb": 572,
-    "superflex": 423
+    "one_qb": 752,
+    "superflex": 570
   },
-  "2026 Pick 2.02": {
-    "pos": "PICK",
-    "team": "NA",
-    "one_qb": 570,
-    "superflex": 707
-  },
-  "Rhamondre Stevenson": {
-    "pos": "RB",
-    "team": "NE",
-    "one_qb": 563,
-    "superflex": 447
-  },
-  "Tyler Shough": {
-    "pos": "QB",
-    "team": "NO",
-    "one_qb": 559,
-    "superflex": 2783
-  },
-  "Jakobi Meyers": {
+  "Jayden Higgins": {
     "pos": "WR",
-    "team": "JAC",
-    "one_qb": 519,
-    "superflex": 407
+    "team": "HOU",
+    "one_qb": 721,
+    "superflex": 570
+  },
+  "Terry McLaurin": {
+    "pos": "WR",
+    "team": "WAS",
+    "one_qb": 711,
+    "superflex": 533
   },
   "Khalil Shakir": {
     "pos": "WR",
     "team": "BUF",
-    "one_qb": 499,
-    "superflex": 379
+    "one_qb": 697,
+    "superflex": 551
   },
-  "2027 Early 2nd": {
+  "Tyler Shough": {
+    "pos": "QB",
+    "team": "NO",
+    "one_qb": 691,
+    "superflex": 3545
+  },
+  "2026 Pick 2.01": {
     "pos": "PICK",
     "team": "NA",
-    "one_qb": 499,
-    "superflex": 621
+    "one_qb": 685,
+    "superflex": 849
   },
-  "2026 Pick 2.03": {
+  "Justin Herbert": {
+    "pos": "QB",
+    "team": "LAC",
+    "one_qb": 684,
+    "superflex": 5032
+  },
+  "Tony Pollard": {
+    "pos": "RB",
+    "team": "TEN",
+    "one_qb": 630,
+    "superflex": 489
+  },
+  "Terrance Ferguson": {
+    "pos": "TE",
+    "team": "LAR",
+    "one_qb": 630,
+    "superflex": 513
+  },
+  "Braelon Allen": {
+    "pos": "RB",
+    "team": "NYJ",
+    "one_qb": 604,
+    "superflex": 497
+  },
+  "Jonathon Brooks": {
+    "pos": "RB",
+    "team": "CAR",
+    "one_qb": 585,
+    "superflex": 148
+  },
+  "Brenton Strange": {
+    "pos": "TE",
+    "team": "JAC",
+    "one_qb": 579,
+    "superflex": 445
+  },
+  "2026 Pick 2.02": {
     "pos": "PICK",
     "team": "NA",
-    "one_qb": 482,
-    "superflex": 603
+    "one_qb": 578,
+    "superflex": 723
   },
   "Xavier Worthy": {
     "pos": "WR",
     "team": "KC",
-    "one_qb": 448,
-    "superflex": 344
-  },
-  "Eli Stowers": {
-    "pos": "TE",
-    "team": "PHI",
-    "one_qb": 447,
-    "superflex": 350
-  },
-  "Romeo Doubs": {
-    "pos": "WR",
-    "team": "NE",
-    "one_qb": 446,
-    "superflex": 343
+    "one_qb": 570,
+    "superflex": 450
   },
   "Eli Raridon": {
     "pos": "TE",
     "team": "NE",
-    "one_qb": 442,
-    "superflex": 341
+    "one_qb": 567,
+    "superflex": 446
   },
-  "Malachi Fields": {
+  "Tank Dell": {
     "pos": "WR",
-    "team": "NYG",
-    "one_qb": 438,
-    "superflex": 340
+    "team": "HOU",
+    "one_qb": 551,
+    "superflex": 124
   },
-  "RJ Harvey": {
-    "pos": "RB",
-    "team": "DEN",
-    "one_qb": 425,
-    "superflex": 341
-  },
-  "Chig Okonkwo": {
-    "pos": "TE",
+  "Stefon Diggs": {
+    "pos": "WR",
     "team": "WAS",
-    "one_qb": 418,
-    "superflex": 317
+    "one_qb": 538,
+    "superflex": 442
   },
-  "2026 Pick 2.04": {
+  "Jakobi Meyers": {
+    "pos": "WR",
+    "team": "JAC",
+    "one_qb": 533,
+    "superflex": 432
+  },
+  "Eli Stowers": {
+    "pos": "TE",
+    "team": "PHI",
+    "one_qb": 533,
+    "superflex": 430
+  },
+  "Rhamondre Stevenson": {
+    "pos": "RB",
+    "team": "NE",
+    "one_qb": 516,
+    "superflex": 417
+  },
+  "2027 Early 2nd": {
     "pos": "PICK",
     "team": "NA",
-    "one_qb": 409,
-    "superflex": 515
+    "one_qb": 506,
+    "superflex": 635
   },
-  "Michael Mayer": {
-    "pos": "TE",
-    "team": "LV",
-    "one_qb": 389,
-    "superflex": 288
+  "2026 Pick 2.03": {
+    "pos": "PICK",
+    "team": "NA",
+    "one_qb": 489,
+    "superflex": 617
   },
   "Tre Tucker": {
     "pos": "WR",
     "team": "LV",
-    "one_qb": 354,
-    "superflex": 287
+    "one_qb": 486,
+    "superflex": 402
   },
-  "Deebo Samuel Sr.": {
+  "Malachi Fields": {
     "pos": "WR",
-    "team": "SF",
-    "one_qb": 354,
-    "superflex": 262
-  },
-  "Ollie Gordon II": {
-    "pos": "RB",
-    "team": "MIA",
-    "one_qb": 348,
-    "superflex": 290
-  },
-  "Jacory Croskey-Merritt": {
-    "pos": "RB",
-    "team": "WAS",
-    "one_qb": 348,
-    "superflex": 283
-  },
-  "2026 Pick 2.05": {
-    "pos": "PICK",
-    "team": "NA",
-    "one_qb": 348,
-    "superflex": 441
-  },
-  "Wan'Dale Robinson": {
-    "pos": "WR",
-    "team": "TEN",
-    "one_qb": 345,
-    "superflex": 270
+    "team": "NYG",
+    "one_qb": 474,
+    "superflex": 371
   },
   "Tre' Harris": {
     "pos": "WR",
     "team": "LAC",
-    "one_qb": 329,
-    "superflex": 264
+    "one_qb": 461,
+    "superflex": 389
   },
-  "David Montgomery": {
-    "pos": "RB",
-    "team": "HOU",
-    "one_qb": 320,
-    "superflex": 259
-  },
-  "Malik Washington": {
+  "Deebo Samuel Sr.": {
     "pos": "WR",
-    "team": "MIA",
-    "one_qb": 318,
-    "superflex": 234
+    "team": "SF",
+    "one_qb": 446,
+    "superflex": 343
   },
-  "Mike Washington Jr.": {
+  "RJ Harvey": {
     "pos": "RB",
+    "team": "DEN",
+    "one_qb": 438,
+    "superflex": 358
+  },
+  "Romeo Doubs": {
+    "pos": "WR",
+    "team": "NE",
+    "one_qb": 418,
+    "superflex": 353
+  },
+  "2026 Pick 2.04": {
+    "pos": "PICK",
+    "team": "NA",
+    "one_qb": 415,
+    "superflex": 529
+  },
+  "Michael Mayer": {
+    "pos": "TE",
     "team": "LV",
-    "one_qb": 315,
-    "superflex": 261
+    "one_qb": 415,
+    "superflex": 330
+  },
+  "Chig Okonkwo": {
+    "pos": "TE",
+    "team": "WAS",
+    "one_qb": 413,
+    "superflex": 338
   },
   "Ted Hurst III": {
     "pos": "WR",
     "team": "TB",
-    "one_qb": 314,
-    "superflex": 249
+    "one_qb": 382,
+    "superflex": 311
   },
-  "Kaelon Black": {
-    "pos": "RB",
-    "team": "SF",
-    "one_qb": 313,
-    "superflex": 256
+  "Wan'Dale Robinson": {
+    "pos": "WR",
+    "team": "TEN",
+    "one_qb": 371,
+    "superflex": 297
   },
-  "Sam Darnold": {
-    "pos": "QB",
-    "team": "SEA",
-    "one_qb": 313,
-    "superflex": 1366
-  },
-  "Baker Mayfield": {
-    "pos": "QB",
-    "team": "TB",
-    "one_qb": 304,
-    "superflex": 1353
-  },
-  "Rico Dowdle": {
-    "pos": "RB",
-    "team": "PIT",
-    "one_qb": 303,
-    "superflex": 238
-  },
-  "2026 Pick 2.06": {
+  "2026 Pick 2.05": {
     "pos": "PICK",
     "team": "NA",
-    "one_qb": 297,
-    "superflex": 379
-  },
-  "Travis Kelce": {
-    "pos": "TE",
-    "team": "KC",
-    "one_qb": 290,
-    "superflex": 228
+    "one_qb": 354,
+    "superflex": 454
   },
   "Quentin Johnston": {
     "pos": "WR",
     "team": "LAC",
-    "one_qb": 288,
-    "superflex": 219
+    "one_qb": 349,
+    "superflex": 275
+  },
+  "Sam Darnold": {
+    "pos": "QB",
+    "team": "SEA",
+    "one_qb": 346,
+    "superflex": 1366
+  },
+  "Jacory Croskey-Merritt": {
+    "pos": "RB",
+    "team": "WAS",
+    "one_qb": 334,
+    "superflex": 280
   },
   "Ricky Pearsall": {
     "pos": "WR",
     "team": "SF",
-    "one_qb": 288,
-    "superflex": 208
+    "one_qb": 333,
+    "superflex": 261
   },
-  "Oronde Gadsden II": {
+  "Rico Dowdle": {
+    "pos": "RB",
+    "team": "PIT",
+    "one_qb": 327,
+    "superflex": 265
+  },
+  "Baker Mayfield": {
+    "pos": "QB",
+    "team": "TB",
+    "one_qb": 318,
+    "superflex": 1369
+  },
+  "2026 Pick 2.06": {
+    "pos": "PICK",
+    "team": "NA",
+    "one_qb": 302,
+    "superflex": 391
+  },
+  "Mike Washington Jr.": {
+    "pos": "RB",
+    "team": "LV",
+    "one_qb": 299,
+    "superflex": 258
+  },
+  "Ty Simpson": {
+    "pos": "QB",
+    "team": "LAR",
+    "one_qb": 285,
+    "superflex": 955
+  },
+  "Travis Kelce": {
     "pos": "TE",
-    "team": "LAC",
-    "one_qb": 283,
-    "superflex": 223
+    "team": "KC",
+    "one_qb": 277,
+    "superflex": 232
+  },
+  "Ryan Flournoy": {
+    "pos": "WR",
+    "team": "DAL",
+    "one_qb": 275,
+    "superflex": 228
+  },
+  "David Montgomery": {
+    "pos": "RB",
+    "team": "HOU",
+    "one_qb": 273,
+    "superflex": 234
   },
   "Jayden Reed": {
     "pos": "WR",
     "team": "GB",
-    "one_qb": 273,
-    "superflex": 211
-  },
-  "Tyler Allgeier": {
-    "pos": "RB",
-    "team": "ARI",
     "one_qb": 270,
-    "superflex": 218
+    "superflex": 228
   },
   "2027 2nd": {
     "pos": "PICK",
     "team": "NA",
-    "one_qb": 266,
-    "superflex": 340
+    "one_qb": 270,
+    "superflex": 350
+  },
+  "Courtland Sutton": {
+    "pos": "WR",
+    "team": "DEN",
+    "one_qb": 267,
+    "superflex": 205
   },
   "2027 Mid 2nd": {
     "pos": "PICK",
     "team": "NA",
-    "one_qb": 261,
-    "superflex": 335
+    "one_qb": 266,
+    "superflex": 345
+  },
+  "Malik Washington": {
+    "pos": "WR",
+    "team": "MIA",
+    "one_qb": 264,
+    "superflex": 215
+  },
+  "Oronde Gadsden II": {
+    "pos": "TE",
+    "team": "LAC",
+    "one_qb": 262,
+    "superflex": 218
   },
   "2026 Pick 2.07": {
     "pos": "PICK",
     "team": "NA",
-    "one_qb": 254,
-    "superflex": 327
+    "one_qb": 259,
+    "superflex": 337
+  },
+  "Tyler Allgeier": {
+    "pos": "RB",
+    "team": "ARI",
+    "one_qb": 256,
+    "superflex": 219
+  },
+  "Michael Penix Jr.": {
+    "pos": "QB",
+    "team": "ATL",
+    "one_qb": 251,
+    "superflex": 1148
   },
   "Dallas Goedert": {
     "pos": "TE",
     "team": "PHI",
-    "one_qb": 253,
-    "superflex": 204
+    "one_qb": 250,
+    "superflex": 211
   },
   "Chris Godwin Jr.": {
     "pos": "WR",
@@ -1127,77 +1139,71 @@
     "one_qb": 250,
     "superflex": 187
   },
-  "Ja'Kobi Lane": {
-    "pos": "WR",
-    "team": "BAL",
-    "one_qb": 249,
-    "superflex": 198
+  "Ollie Gordon II": {
+    "pos": "RB",
+    "team": "MIA",
+    "one_qb": 243,
+    "superflex": 214
   },
-  "Michael Penix Jr.": {
-    "pos": "QB",
-    "team": "ATL",
-    "one_qb": 249,
-    "superflex": 1126
-  },
-  "Courtland Sutton": {
-    "pos": "WR",
-    "team": "DEN",
-    "one_qb": 246,
-    "superflex": 185
-  },
-  "J.J. McCarthy": {
-    "pos": "QB",
-    "team": "NYG",
-    "one_qb": 239,
-    "superflex": 962
-  },
-  "Ryan Flournoy": {
-    "pos": "WR",
-    "team": "DAL",
-    "one_qb": 235,
-    "superflex": 187
-  },
-  "Travis Hunter": {
-    "pos": "WR",
-    "team": "JAC",
-    "one_qb": 232,
-    "superflex": 183
+  "Kaelon Black": {
+    "pos": "RB",
+    "team": "SF",
+    "one_qb": 240,
+    "superflex": 207
   },
   "Jake Ferguson": {
     "pos": "TE",
     "team": "DAL",
-    "one_qb": 221,
-    "superflex": 169
+    "one_qb": 235,
+    "superflex": 186
+  },
+  "Malik Willis": {
+    "pos": "QB",
+    "team": "MIA",
+    "one_qb": 230,
+    "superflex": 1040
+  },
+  "Matthew Stafford": {
+    "pos": "QB",
+    "team": "LAR",
+    "one_qb": 226,
+    "superflex": 733
   },
   "2026 Pick 2.08": {
     "pos": "PICK",
     "team": "NA",
-    "one_qb": 218,
-    "superflex": 283
+    "one_qb": 223,
+    "superflex": 292
+  },
+  "Kenny Gainwell": {
+    "pos": "RB",
+    "team": "TB",
+    "one_qb": 221,
+    "superflex": 190
+  },
+  "Dylan Sampson": {
+    "pos": "RB",
+    "team": "CLE",
+    "one_qb": 219,
+    "superflex": 183
   },
   "2028 2nd": {
     "pos": "PICK",
     "team": "NA",
+    "one_qb": 216,
+    "superflex": 280
+  },
+  "Ja'Kobi Lane": {
+    "pos": "WR",
+    "team": "BAL",
+    "one_qb": 215,
+    "superflex": 186
+  },
+  "AJ Barner": {
+    "pos": "TE",
+    "team": "SEA",
     "one_qb": 212,
-    "superflex": 272
-  },
-  "Woody Marks": {
-    "pos": "RB",
-    "team": "HOU",
-    "one_qb": 209,
-    "superflex": 165
-  },
-  "Ty Simpson": {
-    "pos": "QB",
-    "team": "LAR",
-    "one_qb": 204,
-    "superflex": 762
-  },
-  "Jordan Mason": {
-    "pos": "RB",
-    "team": "MIN",
-    "one_qb": 204,
-    "superflex": 167
+    "superflex": 182
   },
   "Juwan Johnson": {
     "pos": "TE",
@@ -1211,59 +1217,71 @@
     "one_qb": 202,
     "superflex": 168
   },
-  "Aaron Jones Sr.": {
-    "pos": "RB",
-    "team": "MIN",
-    "one_qb": 199,
-    "superflex": 161
-  },
-  "Kenny Gainwell": {
-    "pos": "RB",
-    "team": "TB",
-    "one_qb": 198,
-    "superflex": 158
-  },
-  "Malik Willis": {
+  "J.J. McCarthy": {
     "pos": "QB",
-    "team": "MIA",
-    "one_qb": 196,
-    "superflex": 918
+    "team": "NYG",
+    "one_qb": 201,
+    "superflex": 938
+  },
+  "Woody Marks": {
+    "pos": "RB",
+    "team": "HOU",
+    "one_qb": 198,
+    "superflex": 167
   },
   "Josh Cameron": {
     "pos": "WR",
     "team": "JAC",
-    "one_qb": 196,
-    "superflex": 145
+    "one_qb": 198,
+    "superflex": 166
+  },
+  "Travis Hunter": {
+    "pos": "WR",
+    "team": "JAC",
+    "one_qb": 193,
+    "superflex": 154
+  },
+  "Jordan Mason": {
+    "pos": "RB",
+    "team": "MIN",
+    "one_qb": 192,
+    "superflex": 171
+  },
+  "Aaron Jones Sr.": {
+    "pos": "RB",
+    "team": "MIN",
+    "one_qb": 192,
+    "superflex": 165
   },
   "2026 Pick 2.09": {
     "pos": "PICK",
     "team": "NA",
-    "one_qb": 188,
-    "superflex": 245
+    "one_qb": 192,
+    "superflex": 253
   },
-  "Matthew Stafford": {
-    "pos": "QB",
-    "team": "LAR",
-    "one_qb": 185,
-    "superflex": 782
-  },
-  "Dylan Sampson": {
-    "pos": "RB",
-    "team": "CLE",
-    "one_qb": 185,
-    "superflex": 149
-  },
-  "AJ Barner": {
-    "pos": "TE",
-    "team": "SEA",
-    "one_qb": 184,
+  "Keon Coleman": {
+    "pos": "WR",
+    "team": "BUF",
+    "one_qb": 178,
     "superflex": 155
   },
   "Rachaad White": {
     "pos": "RB",
     "team": "WAS",
-    "one_qb": 176,
-    "superflex": 149
+    "one_qb": 173,
+    "superflex": 147
+  },
+  "Jaylin Noel": {
+    "pos": "WR",
+    "team": "HOU",
+    "one_qb": 172,
+    "superflex": 140
+  },
+  "Pat Freiermuth": {
+    "pos": "TE",
+    "team": "PIT",
+    "one_qb": 172,
+    "superflex": 145
   },
   "Tyreek Hill": {
     "pos": "WR",
@@ -1274,32 +1292,32 @@
   "2026 Pick 2.10": {
     "pos": "PICK",
     "team": "NA",
-    "one_qb": 162,
-    "superflex": 213
-  },
-  "Keon Coleman": {
-    "pos": "WR",
-    "team": "BUF",
-    "one_qb": 161,
-    "superflex": 134
+    "one_qb": 166,
+    "superflex": 220
   },
   "Chris Rodriguez Jr.": {
     "pos": "RB",
     "team": "JAC",
-    "one_qb": 160,
-    "superflex": 131
+    "one_qb": 153,
+    "superflex": 135
   },
-  "Pat Freiermuth": {
-    "pos": "TE",
-    "team": "PIT",
-    "one_qb": 158,
-    "superflex": 123
+  "Dontayvion Wicks": {
+    "pos": "WR",
+    "team": "PHI",
+    "one_qb": 148,
+    "superflex": 128
   },
   "2027 Late 2nd": {
     "pos": "PICK",
     "team": "NA",
+    "one_qb": 147,
+    "superflex": 195
+  },
+  "2026 Pick 2.11": {
+    "pos": "PICK",
+    "team": "NA",
     "one_qb": 144,
-    "superflex": 189
+    "superflex": 192
   },
   "Isaac TeSlaa": {
     "pos": "WR",
@@ -1313,11 +1331,11 @@
     "one_qb": 142,
     "superflex": 110
   },
-  "2026 Pick 2.11": {
-    "pos": "PICK",
-    "team": "NA",
-    "one_qb": 141,
-    "superflex": 185
+  "Mason Taylor": {
+    "pos": "TE",
+    "team": "NYJ",
+    "one_qb": 138,
+    "superflex": 124
   },
   "Darnell Washington": {
     "pos": "TE",
@@ -1325,77 +1343,77 @@
     "one_qb": 137,
     "superflex": 105
   },
-  "Brandon Aiyuk": {
-    "pos": "WR",
-    "team": "WAS",
-    "one_qb": 137,
-    "superflex": 113
-  },
-  "Dontayvion Wicks": {
-    "pos": "WR",
-    "team": "PHI",
-    "one_qb": 129,
-    "superflex": 103
-  },
   "Shedeur Sanders": {
     "pos": "QB",
     "team": "CLE",
-    "one_qb": 126,
-    "superflex": 608
-  },
-  "2026 Pick 2.12": {
-    "pos": "PICK",
-    "team": "NA",
-    "one_qb": 122,
-    "superflex": 162
+    "one_qb": 135,
+    "superflex": 606
   },
   "Gunnar Helm": {
     "pos": "TE",
     "team": "TEN",
-    "one_qb": 122,
-    "superflex": 104
+    "one_qb": 131,
+    "superflex": 116
   },
-  "Jaylin Noel": {
-    "pos": "WR",
-    "team": "HOU",
-    "one_qb": 118,
-    "superflex": 96
+  "2026 Pick 2.12": {
+    "pos": "PICK",
+    "team": "NA",
+    "one_qb": 125,
+    "superflex": 168
+  },
+  "Mark Andrews": {
+    "pos": "TE",
+    "team": "BAL",
+    "one_qb": 121,
+    "superflex": 101
   },
   "Hunter Henry": {
     "pos": "TE",
     "team": "NE",
     "one_qb": 117,
-    "superflex": 93
-  },
-  "Mark Andrews": {
-    "pos": "TE",
-    "team": "BAL",
-    "one_qb": 116,
-    "superflex": 94
-  },
-  "2026 Pick 3.01": {
-    "pos": "PICK",
-    "team": "NA",
-    "one_qb": 106,
-    "superflex": 142
+    "superflex": 101
   },
   "Kirk Cousins": {
     "pos": "QB",
     "team": "MIN",
-    "one_qb": 103,
-    "superflex": 536
+    "one_qb": 115,
+    "superflex": 501
   },
-  "Nicholas Singleton": {
-    "pos": "RB",
-    "team": "TEN",
-    "one_qb": 101,
-    "superflex": 86
-  },
-  "Kayshon Boutte": {
+  "DeMario Douglas": {
     "pos": "WR",
-    "team": "HOU",
+    "team": "NE",
+    "one_qb": 113,
+    "superflex": 100
+  },
+  "2026 Pick 3.01": {
+    "pos": "PICK",
+    "team": "NA",
+    "one_qb": 109,
+    "superflex": 147
+  },
+  "Brandon Aiyuk": {
+    "pos": "WR",
+    "team": "WAS",
+    "one_qb": 107,
+    "superflex": 95
+  },
+  "Daniel Jones": {
+    "pos": "QB",
+    "team": "ATL",
+    "one_qb": 106,
+    "superflex": 918
+  },
+  "Elic Ayomanor": {
+    "pos": "WR",
+    "team": "TEN",
+    "one_qb": 102,
+    "superflex": 98
+  },
+  "Devaughn Vele": {
+    "pos": "WR",
+    "team": "NO",
     "one_qb": 99,
-    "superflex": 75
+    "superflex": 92
   },
   "Keenan Allen": {
     "pos": "WR",
@@ -1403,11 +1421,17 @@
     "one_qb": 98,
     "superflex": 80
   },
-  "Daniel Jones": {
+  "Mac Jones": {
     "pos": "QB",
-    "team": "ATL",
-    "one_qb": 98,
-    "superflex": 614
+    "team": "SF",
+    "one_qb": 97,
+    "superflex": 311
+  },
+  "2026 Pick 3.02": {
+    "pos": "PICK",
+    "team": "NA",
+    "one_qb": 95,
+    "superflex": 129
   },
   "Tyrone Tracy Jr.": {
     "pos": "RB",
@@ -1421,23 +1445,17 @@
     "one_qb": 94,
     "superflex": 91
   },
-  "2026 Pick 3.02": {
-    "pos": "PICK",
-    "team": "NA",
-    "one_qb": 93,
-    "superflex": 124
-  },
-  "Mac Jones": {
-    "pos": "QB",
-    "team": "SF",
-    "one_qb": 93,
-    "superflex": 301
-  },
   "Jerry Jeudy": {
     "pos": "WR",
     "team": "CLE",
     "one_qb": 92,
     "superflex": 83
+  },
+  "Kayshon Boutte": {
+    "pos": "WR",
+    "team": "HOU",
+    "one_qb": 92,
+    "superflex": 72
   },
   "Kimani Vidal": {
     "pos": "RB",
@@ -1445,17 +1463,17 @@
     "one_qb": 91,
     "superflex": 75
   },
-  "Devaughn Vele": {
-    "pos": "WR",
-    "team": "NO",
-    "one_qb": 89,
-    "superflex": 80
-  },
-  "Brian Robinson Jr.": {
+  "Nicholas Singleton": {
     "pos": "RB",
-    "team": "ATL",
-    "one_qb": 88,
-    "superflex": 82
+    "team": "TEN",
+    "one_qb": 90,
+    "superflex": 81
+  },
+  "Xavier Hutchinson": {
+    "pos": "WR",
+    "team": "HOU",
+    "one_qb": 89,
+    "superflex": 92
   },
   "Max Klare": {
     "pos": "TE",
@@ -1463,59 +1481,29 @@
     "one_qb": 87,
     "superflex": 74
   },
-  "DeMario Douglas": {
-    "pos": "WR",
-    "team": "NE",
-    "one_qb": 87,
-    "superflex": 69
-  },
-  "Elic Ayomanor": {
-    "pos": "WR",
-    "team": "TEN",
-    "one_qb": 85,
-    "superflex": 81
-  },
   "Kyler Murray": {
     "pos": "QB",
     "team": "MIN",
-    "one_qb": 83,
-    "superflex": 1321
+    "one_qb": 86,
+    "superflex": 1550
+  },
+  "Brian Robinson Jr.": {
+    "pos": "RB",
+    "team": "ATL",
+    "one_qb": 85,
+    "superflex": 87
   },
   "2027 Early 3rd": {
     "pos": "PICK",
     "team": "NA",
-    "one_qb": 83,
-    "superflex": 111
-  },
-  "Seth McGowan": {
-    "pos": "RB",
-    "team": "IND",
-    "one_qb": 83,
-    "superflex": 79
+    "one_qb": 85,
+    "superflex": 115
   },
   "2026 Pick 3.03": {
     "pos": "PICK",
     "team": "NA",
-    "one_qb": 82,
-    "superflex": 109
-  },
-  "Kaleb Johnson": {
-    "pos": "RB",
-    "team": "GB",
-    "one_qb": 81,
-    "superflex": 76
-  },
-  "Tank Bigsby": {
-    "pos": "RB",
-    "team": "PHI",
-    "one_qb": 81,
-    "superflex": 66
-  },
-  "Chimere Dike": {
-    "pos": "WR",
-    "team": "TEN",
-    "one_qb": 79,
-    "superflex": 61
+    "one_qb": 83,
+    "superflex": 114
   },
   "Tyjae Spears": {
     "pos": "RB",
@@ -1529,18 +1517,6 @@
     "one_qb": 77,
     "superflex": 64
   },
-  "Jalen McMillan": {
-    "pos": "WR",
-    "team": "TB",
-    "one_qb": 76,
-    "superflex": 67
-  },
-  "Jack Bech": {
-    "pos": "WR",
-    "team": "LV",
-    "one_qb": 75,
-    "superflex": 63
-  },
   "Rashod Bateman": {
     "pos": "WR",
     "team": "BAL",
@@ -1553,35 +1529,53 @@
     "one_qb": 74,
     "superflex": 64
   },
+  "2026 Pick 3.04": {
+    "pos": "PICK",
+    "team": "NA",
+    "one_qb": 73,
+    "superflex": 100
+  },
   "Bryce Lance": {
     "pos": "WR",
     "team": "NO",
     "one_qb": 73,
     "superflex": 62
   },
-  "2026 Pick 3.04": {
+  "Jalen McMillan": {
+    "pos": "WR",
+    "team": "TB",
+    "one_qb": 71,
+    "superflex": 66
+  },
+  "Chimere Dike": {
+    "pos": "WR",
+    "team": "TEN",
+    "one_qb": 71,
+    "superflex": 57
+  },
+  "Kaleb Johnson": {
+    "pos": "RB",
+    "team": "GB",
+    "one_qb": 70,
+    "superflex": 70
+  },
+  "Seth McGowan": {
+    "pos": "RB",
+    "team": "IND",
+    "one_qb": 66,
+    "superflex": 69
+  },
+  "2026 Pick 3.05": {
     "pos": "PICK",
     "team": "NA",
-    "one_qb": 72,
-    "superflex": 97
+    "one_qb": 64,
+    "superflex": 89
   },
-  "Mason Taylor": {
-    "pos": "TE",
-    "team": "NYJ",
-    "one_qb": 67,
-    "superflex": 62
-  },
-  "Zachariah Branch": {
+  "Jack Bech": {
     "pos": "WR",
-    "team": "ATL",
-    "one_qb": 66,
-    "superflex": 53
-  },
-  "Kendrick Bourne": {
-    "pos": "WR",
-    "team": "ARI",
-    "one_qb": 66,
-    "superflex": 44
+    "team": "LV",
+    "one_qb": 64,
+    "superflex": 60
   },
   "Adam Randall": {
     "pos": "RB",
@@ -1589,11 +1583,17 @@
     "one_qb": 64,
     "superflex": 54
   },
-  "2026 Pick 3.05": {
-    "pos": "PICK",
-    "team": "NA",
+  "Tank Bigsby": {
+    "pos": "RB",
+    "team": "PHI",
     "one_qb": 63,
-    "superflex": 85
+    "superflex": 53
+  },
+  "Jacoby Brissett": {
+    "pos": "QB",
+    "team": "BAL",
+    "one_qb": 62,
+    "superflex": 417
   },
   "Ray Davis": {
     "pos": "RB",
@@ -1601,11 +1601,23 @@
     "one_qb": 61,
     "superflex": 58
   },
-  "Xavier Hutchinson": {
-    "pos": "WR",
-    "team": "HOU",
+  "J.K. Dobbins": {
+    "pos": "RB",
+    "team": "JAC",
     "one_qb": 61,
-    "superflex": 63
+    "superflex": 67
+  },
+  "Geno Smith": {
+    "pos": "QB",
+    "team": "NYJ",
+    "one_qb": 60,
+    "superflex": 255
+  },
+  "Roman Wilson": {
+    "pos": "WR",
+    "team": "PIT",
+    "one_qb": 60,
+    "superflex": 73
   },
   "Greg Dulcich": {
     "pos": "TE",
@@ -1613,15 +1625,21 @@
     "one_qb": 57,
     "superflex": 44
   },
-  "Geno Smith": {
-    "pos": "QB",
-    "team": "NYJ",
-    "one_qb": 56,
-    "superflex": 266
-  },
   "2026 Pick 3.06": {
     "pos": "PICK",
     "team": "NA",
+    "one_qb": 57,
+    "superflex": 79
+  },
+  "Tommy Tremble": {
+    "pos": "TE",
+    "team": "CAR",
+    "one_qb": 56,
+    "superflex": 72
+  },
+  "Raheim Sanders": {
+    "pos": "RB",
+    "team": "CLE",
     "one_qb": 56,
     "superflex": 76
   },
@@ -1631,29 +1649,41 @@
     "one_qb": 56,
     "superflex": 45
   },
+  "2027 3rd": {
+    "pos": "PICK",
+    "team": "NA",
+    "one_qb": 52,
+    "superflex": 72
+  },
+  "2027 Mid 3rd": {
+    "pos": "PICK",
+    "team": "NA",
+    "one_qb": 51,
+    "superflex": 71
+  },
   "Keaton Mitchell": {
     "pos": "RB",
     "team": "LAC",
     "one_qb": 51,
     "superflex": 59
   },
-  "2027 3rd": {
-    "pos": "PICK",
-    "team": "NA",
-    "one_qb": 51,
-    "superflex": 69
-  },
-  "Jauan Jennings": {
+  "Chris Brazzell II": {
     "pos": "WR",
-    "team": "FA",
+    "team": "CAR",
     "one_qb": 50,
-    "superflex": 55
+    "superflex": 63
   },
-  "2027 Mid 3rd": {
+  "2026 Pick 3.07": {
     "pos": "PICK",
     "team": "NA",
     "one_qb": 50,
-    "superflex": 68
+    "superflex": 70
+  },
+  "Marlin Klein": {
+    "pos": "TE",
+    "team": "HOU",
+    "one_qb": 50,
+    "superflex": 72
   },
   "Colby Parkinson": {
     "pos": "TE",
@@ -1661,11 +1691,23 @@
     "one_qb": 50,
     "superflex": 51
   },
-  "2026 Pick 3.07": {
-    "pos": "PICK",
-    "team": "NA",
-    "one_qb": 49,
-    "superflex": 67
+  "Treylon Burks": {
+    "pos": "WR",
+    "team": "WAS",
+    "one_qb": 48,
+    "superflex": 50
+  },
+  "Zachariah Branch": {
+    "pos": "WR",
+    "team": "ATL",
+    "one_qb": 48,
+    "superflex": 40
+  },
+  "Emanuel Wilson": {
+    "pos": "RB",
+    "team": "SEA",
+    "one_qb": 47,
+    "superflex": 57
   },
   "Alvin Kamara": {
     "pos": "RB",
@@ -1679,29 +1721,17 @@
     "one_qb": 46,
     "superflex": 46
   },
-  "Jacoby Brissett": {
-    "pos": "QB",
-    "team": "BAL",
-    "one_qb": 46,
-    "superflex": 387
-  },
   "Cade Otton": {
     "pos": "TE",
     "team": "TB",
     "one_qb": 46,
     "superflex": 50
   },
-  "J.K. Dobbins": {
-    "pos": "RB",
-    "team": "JAC",
-    "one_qb": 45,
-    "superflex": 50
-  },
   "2026 Pick 3.08": {
     "pos": "PICK",
     "team": "NA",
-    "one_qb": 44,
-    "superflex": 60
+    "one_qb": 45,
+    "superflex": 62
   },
   "MarShawn Lloyd": {
     "pos": "RB",
@@ -1713,19 +1743,25 @@
     "pos": "PICK",
     "team": "NA",
     "one_qb": 41,
-    "superflex": 55
+    "superflex": 57
   },
-  "Tez Johnson": {
+  "Deshaun Watson": {
+    "pos": "QB",
+    "team": "CLE",
+    "one_qb": 41,
+    "superflex": 206
+  },
+  "Jauan Jennings": {
     "pos": "WR",
-    "team": "TB",
-    "one_qb": 40,
-    "superflex": 40
+    "team": "FA",
+    "one_qb": 41,
+    "superflex": 50
   },
   "2026 Pick 3.09": {
     "pos": "PICK",
     "team": "NA",
-    "one_qb": 39,
-    "superflex": 54
+    "one_qb": 40,
+    "superflex": 56
   },
   "Kevin Coleman Jr.": {
     "pos": "WR",
@@ -1733,29 +1769,11 @@
     "one_qb": 38,
     "superflex": 31
   },
-  "Emanuel Wilson": {
-    "pos": "RB",
-    "team": "SEA",
-    "one_qb": 36,
-    "superflex": 46
-  },
-  "Darnell Mooney": {
-    "pos": "WR",
-    "team": "NYG",
-    "one_qb": 36,
-    "superflex": 37
-  },
-  "Joe Milton III": {
-    "pos": "QB",
-    "team": "PHI",
-    "one_qb": 36,
-    "superflex": 181
-  },
   "2026 Pick 3.10": {
     "pos": "PICK",
     "team": "NA",
-    "one_qb": 35,
-    "superflex": 48
+    "one_qb": 36,
+    "superflex": 50
   },
   "Elijah Sarratt": {
     "pos": "WR",
@@ -1763,17 +1781,17 @@
     "one_qb": 34,
     "superflex": 34
   },
-  "Carson Beck": {
-    "pos": "QB",
-    "team": "ARI",
-    "one_qb": 33,
-    "superflex": 240
+  "2027 Late 3rd": {
+    "pos": "PICK",
+    "team": "NA",
+    "one_qb": 32,
+    "superflex": 45
   },
-  "Roman Wilson": {
-    "pos": "WR",
-    "team": "PIT",
-    "one_qb": 33,
-    "superflex": 42
+  "2026 Pick 3.11": {
+    "pos": "PICK",
+    "team": "NA",
+    "one_qb": 32,
+    "superflex": 45
   },
   "Samaje Perine": {
     "pos": "RB",
@@ -1781,41 +1799,11 @@
     "one_qb": 32,
     "superflex": 33
   },
-  "Marlin Klein": {
-    "pos": "TE",
-    "team": "HOU",
-    "one_qb": 32,
-    "superflex": 52
-  },
-  "2027 Late 3rd": {
-    "pos": "PICK",
-    "team": "NA",
-    "one_qb": 31,
-    "superflex": 44
-  },
-  "2026 Pick 3.11": {
-    "pos": "PICK",
-    "team": "NA",
-    "one_qb": 31,
-    "superflex": 44
-  },
-  "Deshaun Watson": {
-    "pos": "QB",
-    "team": "CLE",
-    "one_qb": 31,
-    "superflex": 275
-  },
   "Troy Franklin": {
     "pos": "WR",
     "team": "DEN",
     "one_qb": 31,
     "superflex": 43
-  },
-  "Tyquan Thornton": {
-    "pos": "WR",
-    "team": "KC",
-    "one_qb": 31,
-    "superflex": 28
   },
   "Nate Boerkircher": {
     "pos": "TE",
@@ -1829,23 +1817,17 @@
     "one_qb": 29,
     "superflex": 28
   },
+  "2026 Pick 3.12": {
+    "pos": "PICK",
+    "team": "NA",
+    "one_qb": 29,
+    "superflex": 41
+  },
   "Mike Gesicki": {
     "pos": "TE",
     "team": "CIN",
     "one_qb": 28,
     "superflex": 27
-  },
-  "Treylon Burks": {
-    "pos": "WR",
-    "team": "WAS",
-    "one_qb": 28,
-    "superflex": 30
-  },
-  "2026 Pick 3.12": {
-    "pos": "PICK",
-    "team": "NA",
-    "one_qb": 28,
-    "superflex": 39
   },
   "Skyler Bell": {
     "pos": "WR",
@@ -1853,16 +1835,22 @@
     "one_qb": 27,
     "superflex": 28
   },
+  "Darnell Mooney": {
+    "pos": "WR",
+    "team": "NYG",
+    "one_qb": 27,
+    "superflex": 31
+  },
+  "Joe Milton III": {
+    "pos": "QB",
+    "team": "PHI",
+    "one_qb": 27,
+    "superflex": 138
+  },
   "David Njoku": {
     "pos": "TE",
     "team": "LAC",
     "one_qb": 27,
-    "superflex": 35
-  },
-  "Chris Brazzell II": {
-    "pos": "WR",
-    "team": "CAR",
-    "one_qb": 26,
     "superflex": 35
   },
   "Jaylen Wright": {
@@ -1871,17 +1859,17 @@
     "one_qb": 26,
     "superflex": 30
   },
+  "2026 Pick 4.01": {
+    "pos": "PICK",
+    "team": "NA",
+    "one_qb": 26,
+    "superflex": 37
+  },
   "Will Shipley": {
     "pos": "RB",
     "team": "PHI",
     "one_qb": 25,
     "superflex": 33
-  },
-  "2026 Pick 4.01": {
-    "pos": "PICK",
-    "team": "NA",
-    "one_qb": 25,
-    "superflex": 36
   },
   "Cole Payton": {
     "pos": "QB",
@@ -1889,11 +1877,23 @@
     "one_qb": 25,
     "superflex": 2
   },
+  "Carson Beck": {
+    "pos": "QB",
+    "team": "ARI",
+    "one_qb": 25,
+    "superflex": 191
+  },
   "Barion Brown": {
     "pos": "WR",
     "team": "NO",
     "one_qb": 24,
     "superflex": 17
+  },
+  "Jahan Dotson": {
+    "pos": "WR",
+    "team": "ATL",
+    "one_qb": 23,
+    "superflex": 35
   },
   "Sam Roush": {
     "pos": "TE",
@@ -1901,29 +1901,17 @@
     "one_qb": 23,
     "superflex": 22
   },
-  "Raheim Sanders": {
-    "pos": "RB",
-    "team": "CLE",
-    "one_qb": 23,
-    "superflex": 36
-  },
   "2026 Pick 4.02": {
     "pos": "PICK",
     "team": "NA",
     "one_qb": 23,
-    "superflex": 32
+    "superflex": 33
   },
   "Sione Vaki": {
     "pos": "RB",
     "team": "DET",
     "one_qb": 23,
     "superflex": 29
-  },
-  "Drew Allar": {
-    "pos": "QB",
-    "team": "PIT",
-    "one_qb": 23,
-    "superflex": 193
   },
   "2026 Pick 4.03": {
     "pos": "PICK",
@@ -1935,19 +1923,7 @@
     "pos": "PICK",
     "team": "NA",
     "one_qb": 21,
-    "superflex": 29
-  },
-  "Tommy Tremble": {
-    "pos": "TE",
-    "team": "CAR",
-    "one_qb": 21,
-    "superflex": 31
-  },
-  "Drew Lock": {
-    "pos": "QB",
-    "team": "SEA",
-    "one_qb": 20,
-    "superflex": 32
+    "superflex": 30
   },
   "Justice Hill": {
     "pos": "RB",
@@ -1961,17 +1937,17 @@
     "one_qb": 20,
     "superflex": 24
   },
-  "Christian Kirk": {
-    "pos": "WR",
-    "team": "SF",
-    "one_qb": 19,
-    "superflex": 21
-  },
   "2026 Pick 4.04": {
     "pos": "PICK",
     "team": "NA",
     "one_qb": 19,
-    "superflex": 27
+    "superflex": 28
+  },
+  "Audric Estime": {
+    "pos": "RB",
+    "team": "NO",
+    "one_qb": 19,
+    "superflex": 23
   },
   "Kaytron Allen": {
     "pos": "RB",
@@ -1979,11 +1955,23 @@
     "one_qb": 19,
     "superflex": 29
   },
+  "Tyquan Thornton": {
+    "pos": "WR",
+    "team": "KC",
+    "one_qb": 18,
+    "superflex": 19
+  },
   "Bam Knight": {
     "pos": "RB",
     "team": "ARI",
     "one_qb": 18,
     "superflex": 19
+  },
+  "2026 Pick 4.05": {
+    "pos": "PICK",
+    "team": "NA",
+    "one_qb": 17,
+    "superflex": 25
   },
   "Tyson Bagent": {
     "pos": "QB",
@@ -1996,12 +1984,6 @@
     "team": "GB",
     "one_qb": 17,
     "superflex": 18
-  },
-  "2026 Pick 4.05": {
-    "pos": "PICK",
-    "team": "NA",
-    "one_qb": 17,
-    "superflex": 25
   },
   "Colbie Young": {
     "pos": "WR",
@@ -2021,29 +2003,29 @@
     "one_qb": 16,
     "superflex": 20
   },
-  "Jordan James": {
-    "pos": "RB",
-    "team": "SF",
-    "one_qb": 16,
-    "superflex": 23
-  },
   "2026 Pick 4.06": {
     "pos": "PICK",
     "team": "NA",
     "one_qb": 16,
-    "superflex": 23
+    "superflex": 24
   },
-  "Marcus Mariota": {
-    "pos": "QB",
-    "team": "WAS",
+  "Darius Cooper": {
+    "pos": "WR",
+    "team": "PHI",
     "one_qb": 15,
-    "superflex": 67
+    "superflex": 22
   },
   "Marvin Mims Jr.": {
     "pos": "WR",
     "team": "DEN",
     "one_qb": 15,
     "superflex": 24
+  },
+  "Drew Allar": {
+    "pos": "QB",
+    "team": "PIT",
+    "one_qb": 15,
+    "superflex": 4
   },
   "Jalen Milroe": {
     "pos": "QB",
@@ -2057,6 +2039,12 @@
     "one_qb": 15,
     "superflex": 3
   },
+  "Darren Waller": {
+    "pos": "TE",
+    "team": "CAR",
+    "one_qb": 15,
+    "superflex": 29
+  },
   "2027 4th": {
     "pos": "PICK",
     "team": "NA",
@@ -2066,20 +2054,32 @@
   "2026 Pick 4.07": {
     "pos": "PICK",
     "team": "NA",
-    "one_qb": 14,
-    "superflex": 21
+    "one_qb": 15,
+    "superflex": 22
   },
   "2027 Mid 4th": {
     "pos": "PICK",
     "team": "NA",
+    "one_qb": 15,
+    "superflex": 22
+  },
+  "Tez Johnson": {
+    "pos": "WR",
+    "team": "TB",
     "one_qb": 14,
-    "superflex": 21
+    "superflex": 17
   },
   "Sean Tucker": {
     "pos": "RB",
     "team": "TB",
     "one_qb": 14,
     "superflex": 19
+  },
+  "Drew Lock": {
+    "pos": "QB",
+    "team": "SEA",
+    "one_qb": 14,
+    "superflex": 3
   },
   "Dohnte Meyers": {
     "pos": "WR",
@@ -2099,6 +2099,12 @@
     "one_qb": 13,
     "superflex": 18
   },
+  "2026 Pick 4.09": {
+    "pos": "PICK",
+    "team": "NA",
+    "one_qb": 12,
+    "superflex": 19
+  },
   "Trevor Etienne": {
     "pos": "RB",
     "team": "CAR",
@@ -2111,17 +2117,17 @@
     "one_qb": 12,
     "superflex": 18
   },
-  "2026 Pick 4.09": {
-    "pos": "PICK",
-    "team": "NA",
-    "one_qb": 12,
-    "superflex": 19
-  },
   "Devontez Walker": {
     "pos": "WR",
     "team": "BAL",
     "one_qb": 12,
     "superflex": 11
+  },
+  "2028 4th": {
+    "pos": "PICK",
+    "team": "NA",
+    "one_qb": 12,
+    "superflex": 18
   },
   "Tua Tagovailoa": {
     "pos": "QB",
@@ -2129,23 +2135,11 @@
     "one_qb": 12,
     "superflex": 53
   },
-  "2028 4th": {
-    "pos": "PICK",
-    "team": "NA",
-    "one_qb": 12,
-    "superflex": 17
-  },
-  "Jahan Dotson": {
-    "pos": "WR",
-    "team": "ATL",
-    "one_qb": 12,
-    "superflex": 19
-  },
   "2026 Pick 4.10": {
     "pos": "PICK",
     "team": "NA",
-    "one_qb": 11,
-    "superflex": 17
+    "one_qb": 12,
+    "superflex": 18
   },
   "Ty Johnson": {
     "pos": "RB",
@@ -2155,7 +2149,7 @@
   },
   "Darius Slayton": {
     "pos": "WR",
-    "team": "FA",
+    "team": "MIN",
     "one_qb": 11,
     "superflex": 19
   },
@@ -2164,6 +2158,12 @@
     "team": "CHI",
     "one_qb": 11,
     "superflex": 17
+  },
+  "Christian Kirk": {
+    "pos": "WR",
+    "team": "SF",
+    "one_qb": 11,
+    "superflex": 14
   },
   "Isiah Pacheco": {
     "pos": "RB",
@@ -2181,6 +2181,12 @@
     "pos": "PICK",
     "team": "NA",
     "one_qb": 11,
+    "superflex": 17
+  },
+  "2027 Late 4th": {
+    "pos": "PICK",
+    "team": "NA",
+    "one_qb": 11,
     "superflex": 16
   },
   "Elijah Arroyo": {
@@ -2189,11 +2195,11 @@
     "one_qb": 10,
     "superflex": 18
   },
-  "2027 Late 4th": {
-    "pos": "PICK",
-    "team": "NA",
+  "Kendre Miller": {
+    "pos": "RB",
+    "team": "DAL",
     "one_qb": 10,
-    "superflex": 16
+    "superflex": 22
   },
   "Malik Davis": {
     "pos": "RB",
@@ -2206,12 +2212,6 @@
     "team": "NE",
     "one_qb": 10,
     "superflex": 3
-  },
-  "Theo Johnson": {
-    "pos": "TE",
-    "team": "NYG",
-    "one_qb": 10,
-    "superflex": 15
   },
   "Justin Fields": {
     "pos": "QB",
@@ -2235,7 +2235,7 @@
     "pos": "PICK",
     "team": "NA",
     "one_qb": 10,
-    "superflex": 15
+    "superflex": 16
   },
   "Josh Cuevas": {
     "pos": "TE",
@@ -2249,11 +2249,23 @@
     "one_qb": 10,
     "superflex": 10
   },
+  "Harrison Wallace III": {
+    "pos": "WR",
+    "team": "ARI",
+    "one_qb": 10,
+    "superflex": 10
+  },
   "2026 Pick 5.01": {
     "pos": "PICK",
     "team": "NA",
     "one_qb": 9,
-    "superflex": 14
+    "superflex": 15
+  },
+  "Marcus Mariota": {
+    "pos": "QB",
+    "team": "WAS",
+    "one_qb": 9,
+    "superflex": 51
   },
   "Taylen Green": {
     "pos": "QB",
@@ -2267,17 +2279,17 @@
     "one_qb": 9,
     "superflex": 18
   },
+  "2026 Pick 5.02": {
+    "pos": "PICK",
+    "team": "NA",
+    "one_qb": 9,
+    "superflex": 14
+  },
   "Jack Endries": {
     "pos": "TE",
     "team": "CIN",
     "one_qb": 9,
     "superflex": 14
-  },
-  "2026 Pick 5.02": {
-    "pos": "PICK",
-    "team": "NA",
-    "one_qb": 9,
-    "superflex": 13
   },
   "Jameis Winston": {
     "pos": "QB",
@@ -2289,13 +2301,7 @@
     "pos": "QB",
     "team": "TB",
     "one_qb": 8,
-    "superflex": 3
-  },
-  "Hollywood Brown": {
-    "pos": "WR",
-    "team": "FA",
-    "one_qb": 8,
-    "superflex": 8
+    "superflex": 4
   },
   "2026 Pick 5.03": {
     "pos": "PICK",
@@ -2303,23 +2309,29 @@
     "one_qb": 8,
     "superflex": 13
   },
+  "Hollywood Brown": {
+    "pos": "WR",
+    "team": "FA",
+    "one_qb": 8,
+    "superflex": 8
+  },
   "2027 Early 5th": {
     "pos": "PICK",
     "team": "NA",
     "one_qb": 8,
-    "superflex": 12
+    "superflex": 13
+  },
+  "Jordan James": {
+    "pos": "RB",
+    "team": "SF",
+    "one_qb": 8,
+    "superflex": 14
   },
   "Roschon Johnson": {
     "pos": "RB",
     "team": "CHI",
     "one_qb": 8,
     "superflex": 12
-  },
-  "Demarcus Robinson": {
-    "pos": "WR",
-    "team": "SF",
-    "one_qb": 8,
-    "superflex": 8
   },
   "2026 Pick 5.04": {
     "pos": "PICK",
@@ -2345,17 +2357,11 @@
     "one_qb": 7,
     "superflex": 9
   },
-  "Darius Cooper": {
-    "pos": "WR",
-    "team": "PHI",
+  "2026 Pick 5.05": {
+    "pos": "PICK",
+    "team": "NA",
     "one_qb": 7,
     "superflex": 12
-  },
-  "Lan Larison": {
-    "pos": "RB",
-    "team": "NE",
-    "one_qb": 7,
-    "superflex": 7
   },
   "Brashard Smith": {
     "pos": "RB",
@@ -2363,11 +2369,11 @@
     "one_qb": 7,
     "superflex": 9
   },
-  "2026 Pick 5.05": {
-    "pos": "PICK",
-    "team": "NA",
+  "Reggie Virgil": {
+    "pos": "WR",
+    "team": "ARI",
     "one_qb": 7,
-    "superflex": 11
+    "superflex": 7
   },
   "Jordan Watkins": {
     "pos": "WR",
@@ -2375,11 +2381,11 @@
     "one_qb": 7,
     "superflex": 10
   },
-  "Audric Estime": {
-    "pos": "RB",
-    "team": "NO",
+  "2026 Pick 5.06": {
+    "pos": "PICK",
+    "team": "NA",
     "one_qb": 7,
-    "superflex": 9
+    "superflex": 11
   },
   "Efton Chism III": {
     "pos": "WR",
@@ -2387,17 +2393,23 @@
     "one_qb": 7,
     "superflex": 9
   },
-  "2026 Pick 5.06": {
-    "pos": "PICK",
-    "team": "NA",
-    "one_qb": 7,
-    "superflex": 11
-  },
   "Devin Singletary": {
     "pos": "RB",
     "team": "NYG",
     "one_qb": 7,
     "superflex": 12
+  },
+  "2026 Pick 5.07": {
+    "pos": "PICK",
+    "team": "NA",
+    "one_qb": 7,
+    "superflex": 11
+  },
+  "2027 5th": {
+    "pos": "PICK",
+    "team": "NA",
+    "one_qb": 6,
+    "superflex": 10
   },
   "Andrei Iosivas": {
     "pos": "WR",
@@ -2405,7 +2417,7 @@
     "one_qb": 6,
     "superflex": 10
   },
-  "2026 Pick 5.07": {
+  "2027 Mid 5th": {
     "pos": "PICK",
     "team": "NA",
     "one_qb": 6,
@@ -2429,25 +2441,13 @@
     "one_qb": 6,
     "superflex": 14
   },
-  "2027 5th": {
-    "pos": "PICK",
-    "team": "NA",
-    "one_qb": 6,
-    "superflex": 10
-  },
-  "2027 Mid 5th": {
-    "pos": "PICK",
-    "team": "NA",
-    "one_qb": 6,
-    "superflex": 10
-  },
-  "Brycen Tremayne": {
-    "pos": "WR",
-    "team": "CAR",
-    "one_qb": 6,
-    "superflex": 6
-  },
   "2026 Pick 5.08": {
+    "pos": "PICK",
+    "team": "NA",
+    "one_qb": 6,
+    "superflex": 10
+  },
+  "2026 Pick 5.09": {
     "pos": "PICK",
     "team": "NA",
     "one_qb": 6,
@@ -2469,19 +2469,19 @@
     "pos": "QB",
     "team": "MIA",
     "one_qb": 6,
-    "superflex": 2
+    "superflex": 3
+  },
+  "Theo Johnson": {
+    "pos": "TE",
+    "team": "NYG",
+    "one_qb": 6,
+    "superflex": 10
   },
   "George Holani": {
     "pos": "RB",
     "team": "SEA",
     "one_qb": 6,
     "superflex": 13
-  },
-  "2026 Pick 5.09": {
-    "pos": "PICK",
-    "team": "NA",
-    "one_qb": 6,
-    "superflex": 9
   },
   "Xavier Legette": {
     "pos": "WR",
@@ -2494,6 +2494,18 @@
     "team": "NA",
     "one_qb": 6,
     "superflex": 9
+  },
+  "Kendrick Bourne": {
+    "pos": "WR",
+    "team": "ARI",
+    "one_qb": 6,
+    "superflex": 6
+  },
+  "Anthony Gould": {
+    "pos": "WR",
+    "team": "IND",
+    "one_qb": 5,
+    "superflex": 5
   },
   "DJ Giddens": {
     "pos": "RB",
@@ -2511,21 +2523,15 @@
     "pos": "PICK",
     "team": "NA",
     "one_qb": 5,
-    "superflex": 8
+    "superflex": 9
+  },
+  "Simi Fehoko": {
+    "pos": "WR",
+    "team": "ARI",
+    "one_qb": 5,
+    "superflex": 5
   },
   "2027 Late 5th": {
-    "pos": "PICK",
-    "team": "NA",
-    "one_qb": 5,
-    "superflex": 8
-  },
-  "Brenen Thompson": {
-    "pos": "WR",
-    "team": "LAC",
-    "one_qb": 5,
-    "superflex": 10
-  },
-  "2026 Pick 5.12": {
     "pos": "PICK",
     "team": "NA",
     "one_qb": 5,
@@ -2537,11 +2543,29 @@
     "one_qb": 5,
     "superflex": 8
   },
-  "Darren Waller": {
-    "pos": "TE",
+  "2026 Pick 5.12": {
+    "pos": "PICK",
+    "team": "NA",
+    "one_qb": 5,
+    "superflex": 8
+  },
+  "John Metchie III": {
+    "pos": "WR",
     "team": "CAR",
     "one_qb": 5,
-    "superflex": 13
+    "superflex": 4
+  },
+  "Myles Price": {
+    "pos": "WR",
+    "team": "MIN",
+    "one_qb": 5,
+    "superflex": 5
+  },
+  "Brenen Thompson": {
+    "pos": "WR",
+    "team": "LAC",
+    "one_qb": 5,
+    "superflex": 10
   },
   "Riley Leonard": {
     "pos": "QB",
@@ -2549,11 +2573,17 @@
     "one_qb": 5,
     "superflex": 2
   },
-  "Aaron Rodgers": {
-    "pos": "QB",
-    "team": "FA",
+  "Isaiah Williams": {
+    "pos": "WR",
+    "team": "NYJ",
     "one_qb": 5,
-    "superflex": 4
+    "superflex": 5
+  },
+  "Zavion Thomas": {
+    "pos": "WR",
+    "team": "CHI",
+    "one_qb": 5,
+    "superflex": 5
   },
   "Calvin Austin III": {
     "pos": "WR",
@@ -2561,15 +2591,27 @@
     "one_qb": 5,
     "superflex": 5
   },
-  "Kendre Miller": {
-    "pos": "RB",
-    "team": "DAL",
+  "Brycen Tremayne": {
+    "pos": "WR",
+    "team": "CAR",
     "one_qb": 5,
-    "superflex": 12
+    "superflex": 5
   },
   "Jalen Tolbert": {
     "pos": "WR",
     "team": "MIA",
+    "one_qb": 5,
+    "superflex": 5
+  },
+  "Mitchell Evans": {
+    "pos": "TE",
+    "team": "CAR",
+    "one_qb": 5,
+    "superflex": 6
+  },
+  "Xavier Restrepo": {
+    "pos": "WR",
+    "team": "TEN",
     "one_qb": 5,
     "superflex": 5
   },
@@ -2579,15 +2621,33 @@
     "one_qb": 5,
     "superflex": 4
   },
+  "Austin Ekeler": {
+    "pos": "RB",
+    "team": "WAS",
+    "one_qb": 4,
+    "superflex": 4
+  },
+  "Davis Mills": {
+    "pos": "QB",
+    "team": "HOU",
+    "one_qb": 4,
+    "superflex": 3
+  },
   "KeAndre Lambert-Smith": {
     "pos": "WR",
     "team": "LAC",
     "one_qb": 4,
     "superflex": 4
   },
-  "Cody White": {
+  "Luke McCaffrey": {
     "pos": "WR",
-    "team": "MIN",
+    "team": "WAS",
+    "one_qb": 4,
+    "superflex": 4
+  },
+  "Eli Heidenreich": {
+    "pos": "RB",
+    "team": "PIT",
     "one_qb": 4,
     "superflex": 4
   },
@@ -2595,7 +2655,25 @@
     "pos": "QB",
     "team": "NO",
     "one_qb": 4,
-    "superflex": 2
+    "superflex": 4
+  },
+  "Tyler Huntley": {
+    "pos": "QB",
+    "team": "BAL",
+    "one_qb": 4,
+    "superflex": 3
+  },
+  "Gardner Minshew II": {
+    "pos": "QB",
+    "team": "ARI",
+    "one_qb": 4,
+    "superflex": 3
+  },
+  "Jake Browning": {
+    "pos": "QB",
+    "team": "LAC",
+    "one_qb": 4,
+    "superflex": 3
   },
   "Jake Tonges": {
     "pos": "TE",
@@ -2607,7 +2685,7 @@
     "pos": "QB",
     "team": "JAC",
     "one_qb": 4,
-    "superflex": 3
+    "superflex": 2
   },
   "Jordan Whittington": {
     "pos": "WR",
@@ -2615,15 +2693,21 @@
     "one_qb": 4,
     "superflex": 4
   },
-  "John Metchie III": {
-    "pos": "WR",
-    "team": "CAR",
+  "Dillon Gabriel": {
+    "pos": "QB",
+    "team": "CLE",
+    "one_qb": 4,
+    "superflex": 3
+  },
+  "CJ Donaldson": {
+    "pos": "RB",
+    "team": "NO",
     "one_qb": 4,
     "superflex": 4
   },
-  "Eli Heidenreich": {
-    "pos": "RB",
-    "team": "PIT",
+  "Malachi Corley": {
+    "pos": "WR",
+    "team": "CLE",
     "one_qb": 4,
     "superflex": 4
   },
@@ -2633,9 +2717,33 @@
     "one_qb": 4,
     "superflex": 7
   },
-  "Austin Ekeler": {
-    "pos": "RB",
-    "team": "WAS",
+  "Cody White": {
+    "pos": "WR",
+    "team": "MIN",
+    "one_qb": 4,
+    "superflex": 4
+  },
+  "Trey Lance": {
+    "pos": "QB",
+    "team": "LAC",
+    "one_qb": 4,
+    "superflex": 3
+  },
+  "Kedon Slovis": {
+    "pos": "QB",
+    "team": "ARI",
+    "one_qb": 4,
+    "superflex": 3
+  },
+  "Olamide Zaccheaus": {
+    "pos": "WR",
+    "team": "ATL",
+    "one_qb": 4,
+    "superflex": 4
+  },
+  "Elijah Higgins": {
+    "pos": "TE",
+    "team": "ARI",
     "one_qb": 4,
     "superflex": 4
   },
@@ -2645,9 +2753,9 @@
     "one_qb": 4,
     "superflex": 4
   },
-  "Davis Mills": {
-    "pos": "QB",
-    "team": "HOU",
+  "Tutu Atwell": {
+    "pos": "WR",
+    "team": "LAR",
     "one_qb": 3,
     "superflex": 3
   },
@@ -2675,51 +2783,27 @@
     "one_qb": 3,
     "superflex": 10
   },
-  "Brevyn Spann-Ford": {
+  "Skyy Moore": {
+    "pos": "WR",
+    "team": "GB",
+    "one_qb": 3,
+    "superflex": 3
+  },
+  "Luke Schoonmaker": {
     "pos": "TE",
     "team": "DAL",
     "one_qb": 3,
-    "superflex": 5
+    "superflex": 4
   },
-  "Harrison Wallace III": {
-    "pos": "WR",
-    "team": "ARI",
+  "Ja'Tavion Sanders": {
+    "pos": "TE",
+    "team": "CAR",
     "one_qb": 3,
-    "superflex": 3
+    "superflex": 4
   },
-  "Luke McCaffrey": {
-    "pos": "WR",
-    "team": "WAS",
-    "one_qb": 3,
-    "superflex": 3
-  },
-  "Tutu Atwell": {
-    "pos": "WR",
-    "team": "LAR",
-    "one_qb": 3,
-    "superflex": 3
-  },
-  "Isaiah Bond": {
-    "pos": "WR",
-    "team": "CLE",
-    "one_qb": 3,
-    "superflex": 5
-  },
-  "Trey Lance": {
+  "DJ Uiagalelei": {
     "pos": "QB",
     "team": "LAC",
-    "one_qb": 3,
-    "superflex": 2
-  },
-  "Zavion Thomas": {
-    "pos": "WR",
-    "team": "CHI",
-    "one_qb": 3,
-    "superflex": 3
-  },
-  "Najee Harris": {
-    "pos": "RB",
-    "team": "FA",
     "one_qb": 3,
     "superflex": 3
   },
@@ -2729,9 +2813,69 @@
     "one_qb": 3,
     "superflex": 3
   },
-  "Anthony Gould": {
+  "LeQuint Allen Jr.": {
+    "pos": "RB",
+    "team": "JAC",
+    "one_qb": 3,
+    "superflex": 3
+  },
+  "Garrett Nussmeier": {
+    "pos": "QB",
+    "team": "KC",
+    "one_qb": 3,
+    "superflex": 2
+  },
+  "Luke Musgrave": {
+    "pos": "TE",
+    "team": "GB",
+    "one_qb": 3,
+    "superflex": 4
+  },
+  "Sam Ehlinger": {
+    "pos": "QB",
+    "team": "DEN",
+    "one_qb": 3,
+    "superflex": 2
+  },
+  "Ameer Abdullah": {
+    "pos": "RB",
+    "team": "JAC",
+    "one_qb": 3,
+    "superflex": 3
+  },
+  "Aidan O'Connell": {
+    "pos": "QB",
+    "team": "LV",
+    "one_qb": 3,
+    "superflex": 2
+  },
+  "Isaiah Bond": {
     "pos": "WR",
-    "team": "IND",
+    "team": "CLE",
+    "one_qb": 3,
+    "superflex": 5
+  },
+  "Ben Sinnott": {
+    "pos": "TE",
+    "team": "WAS",
+    "one_qb": 3,
+    "superflex": 6
+  },
+  "Graham Mertz": {
+    "pos": "QB",
+    "team": "HOU",
+    "one_qb": 3,
+    "superflex": 2
+  },
+  "Carson Wentz": {
+    "pos": "QB",
+    "team": "MIN",
+    "one_qb": 3,
+    "superflex": 2
+  },
+  "Jam Miller": {
+    "pos": "RB",
+    "team": "ATL",
     "one_qb": 3,
     "superflex": 3
   },
@@ -2747,21 +2891,15 @@
     "one_qb": 3,
     "superflex": 6
   },
-  "LeQuint Allen Jr.": {
+  "Dylan Laube": {
     "pos": "RB",
-    "team": "JAC",
+    "team": "LV",
     "one_qb": 3,
     "superflex": 3
   },
-  "Gardner Minshew II": {
-    "pos": "QB",
-    "team": "ARI",
-    "one_qb": 3,
-    "superflex": 2
-  },
-  "Myles Price": {
-    "pos": "WR",
-    "team": "MIN",
+  "Najee Harris": {
+    "pos": "RB",
+    "team": "FA",
     "one_qb": 3,
     "superflex": 3
   },
@@ -2771,41 +2909,65 @@
     "one_qb": 3,
     "superflex": 6
   },
-  "Garrett Nussmeier": {
-    "pos": "QB",
-    "team": "KC",
+  "Brevyn Spann-Ford": {
+    "pos": "TE",
+    "team": "DAL",
     "one_qb": 3,
-    "superflex": 2
+    "superflex": 4
   },
-  "Xavier Restrepo": {
+  "Ashton Dulin": {
     "pos": "WR",
-    "team": "TEN",
+    "team": "IND",
     "one_qb": 3,
     "superflex": 3
   },
-  "CJ Donaldson": {
-    "pos": "RB",
-    "team": "NO",
-    "one_qb": 3,
-    "superflex": 3
-  },
-  "Jam Miller": {
-    "pos": "RB",
-    "team": "ATL",
-    "one_qb": 3,
-    "superflex": 3
-  },
-  "Dylan Laube": {
-    "pos": "RB",
-    "team": "LV",
-    "one_qb": 3,
-    "superflex": 3
-  },
-  "Sam Ehlinger": {
+  "Sam Howell": {
     "pos": "QB",
-    "team": "DEN",
+    "team": "DAL",
     "one_qb": 3,
     "superflex": 2
+  },
+  "Will Howard": {
+    "pos": "QB",
+    "team": "PIT",
+    "one_qb": 3,
+    "superflex": 2
+  },
+  "Cade Stover": {
+    "pos": "TE",
+    "team": "HOU",
+    "one_qb": 3,
+    "superflex": 4
+  },
+  "Gavin Bartholomew": {
+    "pos": "TE",
+    "team": "MIN",
+    "one_qb": 3,
+    "superflex": 4
+  },
+  "Brady Cook": {
+    "pos": "QB",
+    "team": "MIA",
+    "one_qb": 3,
+    "superflex": 2
+  },
+  "Jalen Brooks": {
+    "pos": "WR",
+    "team": "ARI",
+    "one_qb": 3,
+    "superflex": 3
+  },
+  "Emari Demercado": {
+    "pos": "RB",
+    "team": "HOU",
+    "one_qb": 3,
+    "superflex": 3
+  },
+  "Kareem Hunt": {
+    "pos": "RB",
+    "team": "FA",
+    "one_qb": 3,
+    "superflex": 3
   },
   "Jake Bobo": {
     "pos": "WR",
@@ -2813,35 +2975,29 @@
     "one_qb": 3,
     "superflex": 3
   },
-  "Devin Neal": {
-    "pos": "RB",
-    "team": "WAS",
-    "one_qb": 3,
-    "superflex": 3
-  },
-  "Ameer Abdullah": {
-    "pos": "RB",
-    "team": "JAC",
-    "one_qb": 3,
-    "superflex": 3
-  },
-  "Ben Sinnott": {
-    "pos": "TE",
-    "team": "WAS",
-    "one_qb": 3,
-    "superflex": 6
-  },
-  "Mitchell Evans": {
-    "pos": "TE",
-    "team": "CAR",
-    "one_qb": 3,
-    "superflex": 6
-  },
-  "Dillon Gabriel": {
+  "Jack Strand": {
     "pos": "QB",
-    "team": "CLE",
+    "team": "ATL",
     "one_qb": 3,
     "superflex": 2
+  },
+  "Athan Kaliakmanis": {
+    "pos": "QB",
+    "team": "WAS",
+    "one_qb": 3,
+    "superflex": 2
+  },
+  "Blake Whiteheart": {
+    "pos": "TE",
+    "team": "CLE",
+    "one_qb": 3,
+    "superflex": 3
+  },
+  "Tip Reiman": {
+    "pos": "TE",
+    "team": "ARI",
+    "one_qb": 3,
+    "superflex": 3
   },
   "Jaylin Lane": {
     "pos": "WR",
@@ -2855,35 +3011,29 @@
     "one_qb": 3,
     "superflex": 9
   },
-  "Joe Flacco": {
+  "Cam Miller": {
     "pos": "QB",
-    "team": "CIN",
+    "team": "GB",
     "one_qb": 3,
     "superflex": 2
-  },
-  "Reggie Virgil": {
-    "pos": "WR",
-    "team": "ARI",
-    "one_qb": 3,
-    "superflex": 3
-  },
-  "Isaac Guerendo": {
-    "pos": "RB",
-    "team": "SF",
-    "one_qb": 3,
-    "superflex": 3
   },
   "Jaleel McLaughlin": {
     "pos": "RB",
-    "team": "FA",
+    "team": "LAC",
     "one_qb": 3,
     "superflex": 3
   },
-  "Andy Dalton": {
-    "pos": "QB",
-    "team": "ATL",
+  "Roman Hemby": {
+    "pos": "RB",
+    "team": "LV",
     "one_qb": 3,
-    "superflex": 2
+    "superflex": 3
+  },
+  "Brevin Jordan": {
+    "pos": "TE",
+    "team": "HOU",
+    "one_qb": 3,
+    "superflex": 3
   },
   "Jacob Cowing": {
     "pos": "WR",
@@ -2891,81 +3041,39 @@
     "one_qb": 3,
     "superflex": 3
   },
-  "Kareem Hunt": {
+  "Haynes King": {
+    "pos": "QB",
+    "team": "CAR",
+    "one_qb": 3,
+    "superflex": 2
+  },
+  "Behren Morton": {
+    "pos": "QB",
+    "team": "NE",
+    "one_qb": 3,
+    "superflex": 2
+  },
+  "Isaac Guerendo": {
     "pos": "RB",
-    "team": "FA",
+    "team": "SF",
     "one_qb": 3,
     "superflex": 3
   },
-  "Thomas Fidone II": {
+  "Foster Moreau": {
     "pos": "TE",
-    "team": "NYG",
-    "one_qb": 3,
-    "superflex": 4
-  },
-  "Ja'Tavion Sanders": {
-    "pos": "TE",
-    "team": "CAR",
-    "one_qb": 3,
-    "superflex": 4
-  },
-  "Emari Demercado": {
-    "pos": "RB",
     "team": "HOU",
     "one_qb": 3,
     "superflex": 3
   },
-  "Tyler Huntley": {
+  "Andy Dalton": {
     "pos": "QB",
-    "team": "BAL",
-    "one_qb": 3,
-    "superflex": 2
-  },
-  "Isaiah Williams": {
-    "pos": "WR",
-    "team": "NYJ",
-    "one_qb": 3,
-    "superflex": 3
-  },
-  "Roman Hemby": {
-    "pos": "RB",
-    "team": "LV",
+    "team": "ATL",
     "one_qb": 2,
     "superflex": 2
   },
-  "Will Howard": {
+  "Zach Wilson": {
     "pos": "QB",
-    "team": "PIT",
-    "one_qb": 2,
-    "superflex": 2
-  },
-  "KaVontae Turpin": {
-    "pos": "WR",
-    "team": "DAL",
-    "one_qb": 2,
-    "superflex": 2
-  },
-  "Jonnu Smith": {
-    "pos": "TE",
-    "team": "GB",
-    "one_qb": 2,
-    "superflex": 3
-  },
-  "Blake Whiteheart": {
-    "pos": "TE",
-    "team": "CLE",
-    "one_qb": 2,
-    "superflex": 3
-  },
-  "Sam Howell": {
-    "pos": "QB",
-    "team": "DAL",
-    "one_qb": 2,
-    "superflex": 2
-  },
-  "J. Michael Sturdivant": {
-    "pos": "WR",
-    "team": "GB",
+    "team": "NO",
     "one_qb": 2,
     "superflex": 2
   },
@@ -2975,53 +3083,17 @@
     "one_qb": 2,
     "superflex": 2
   },
-  "Jerome Ford": {
-    "pos": "RB",
-    "team": "ARI",
-    "one_qb": 2,
-    "superflex": 2
-  },
-  "Kenny Pickett": {
-    "pos": "QB",
-    "team": "CAR",
-    "one_qb": 2,
-    "superflex": 2
-  },
-  "J'Mari Taylor": {
-    "pos": "RB",
-    "team": "JAC",
-    "one_qb": 2,
-    "superflex": 2
-  },
-  "Jack Strand": {
-    "pos": "QB",
-    "team": "ATL",
-    "one_qb": 2,
-    "superflex": 2
-  },
-  "Joshua Palmer": {
+  "Laquon Treadwell": {
     "pos": "WR",
-    "team": "BUF",
+    "team": "IND",
     "one_qb": 2,
     "superflex": 2
   },
-  "Elijah Higgins": {
-    "pos": "TE",
-    "team": "ARI",
-    "one_qb": 2,
-    "superflex": 4
-  },
-  "Jarquez Hunter": {
-    "pos": "RB",
-    "team": "FA",
+  "KaVontae Turpin": {
+    "pos": "WR",
+    "team": "DAL",
     "one_qb": 2,
     "superflex": 2
-  },
-  "Luke Musgrave": {
-    "pos": "TE",
-    "team": "GB",
-    "one_qb": 2,
-    "superflex": 4
   },
   "Joe Fagnano": {
     "pos": "QB",
@@ -3029,153 +3101,33 @@
     "one_qb": 2,
     "superflex": 2
   },
-  "Haynes King": {
-    "pos": "QB",
-    "team": "CAR",
-    "one_qb": 2,
-    "superflex": 2
-  },
-  "Justin Joly": {
-    "pos": "TE",
-    "team": "MIA",
-    "one_qb": 2,
-    "superflex": 3
-  },
-  "Dallen Bentley": {
-    "pos": "TE",
-    "team": "DEN",
-    "one_qb": 2,
-    "superflex": 3
-  },
-  "Jalen Brooks": {
-    "pos": "WR",
-    "team": "ARI",
-    "one_qb": 2,
-    "superflex": 2
-  },
-  "Jared Wiley": {
-    "pos": "TE",
-    "team": "KC",
-    "one_qb": 2,
-    "superflex": 3
-  },
   "Bauer Sharp": {
     "pos": "TE",
     "team": "TB",
     "one_qb": 2,
     "superflex": 3
   },
-  "Zach Wilson": {
+  "Kurtis Rourke": {
     "pos": "QB",
-    "team": "NO",
+    "team": "SF",
     "one_qb": 2,
     "superflex": 2
   },
-  "Olamide Zaccheaus": {
+  "Dyami Brown": {
     "pos": "WR",
-    "team": "ATL",
-    "one_qb": 2,
-    "superflex": 2
-  },
-  "Joe Mixon": {
-    "pos": "RB",
-    "team": "SEA",
-    "one_qb": 2,
-    "superflex": 2
-  },
-  "Joshua Dobbs": {
-    "pos": "QB",
-    "team": "DET",
-    "one_qb": 2,
-    "superflex": 2
-  },
-  "Luke Schoonmaker": {
-    "pos": "TE",
-    "team": "DAL",
-    "one_qb": 2,
-    "superflex": 3
-  },
-  "Carson Wentz": {
-    "pos": "QB",
-    "team": "MIN",
-    "one_qb": 2,
-    "superflex": 1
-  },
-  "Cade Stover": {
-    "pos": "TE",
-    "team": "HOU",
-    "one_qb": 2,
-    "superflex": 3
-  },
-  "Lil'Jordan Humphrey": {
-    "pos": "WR",
-    "team": "DEN",
-    "one_qb": 2,
-    "superflex": 2
-  },
-  "Elijah Mitchell": {
-    "pos": "RB",
-    "team": "FA",
-    "one_qb": 2,
-    "superflex": 2
-  },
-  "Michael Trigg": {
-    "pos": "TE",
-    "team": "DAL",
-    "one_qb": 2,
-    "superflex": 3
-  },
-  "Joe Royer": {
-    "pos": "TE",
-    "team": "CLE",
-    "one_qb": 2,
-    "superflex": 3
-  },
-  "Tyler Badie": {
-    "pos": "RB",
-    "team": "DEN",
-    "one_qb": 2,
-    "superflex": 2
-  },
-  "Aidan O'Connell": {
-    "pos": "QB",
-    "team": "LV",
-    "one_qb": 2,
-    "superflex": 1
-  },
-  "Tylan Wallace": {
-    "pos": "WR",
-    "team": "CLE",
-    "one_qb": 2,
-    "superflex": 2
-  },
-  "Davis Allen": {
-    "pos": "TE",
-    "team": "LAR",
-    "one_qb": 2,
-    "superflex": 7
-  },
-  "Jeremy McNichols": {
-    "pos": "RB",
     "team": "WAS",
     "one_qb": 2,
     "superflex": 2
   },
-  "Hunter Long": {
-    "pos": "TE",
-    "team": "ARI",
-    "one_qb": 2,
-    "superflex": 3
-  },
-  "Will Levis": {
-    "pos": "QB",
-    "team": "NYJ",
-    "one_qb": 2,
-    "superflex": 1
-  },
-  "Kaden Wetjen": {
+  "J. Michael Sturdivant": {
     "pos": "WR",
-    "team": "PIT",
+    "team": "GB",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Joe Flacco": {
+    "pos": "QB",
+    "team": "CIN",
     "one_qb": 2,
     "superflex": 2
   },
@@ -3185,15 +3137,21 @@
     "one_qb": 2,
     "superflex": 3
   },
-  "Brady Cook": {
-    "pos": "QB",
-    "team": "MIA",
+  "Austin Hooper": {
+    "pos": "TE",
+    "team": "ATL",
     "one_qb": 2,
-    "superflex": 1
+    "superflex": 3
   },
-  "Tim Patrick": {
-    "pos": "WR",
-    "team": "NYJ",
+  "Dallen Bentley": {
+    "pos": "TE",
+    "team": "DEN",
+    "one_qb": 2,
+    "superflex": 3
+  },
+  "Kenny Pickett": {
+    "pos": "QB",
+    "team": "CAR",
     "one_qb": 2,
     "superflex": 2
   },
@@ -3201,17 +3159,53 @@
     "pos": "QB",
     "team": "DEN",
     "one_qb": 2,
-    "superflex": 1
+    "superflex": 2
   },
-  "Foster Moreau": {
+  "Nate Adkins": {
     "pos": "TE",
-    "team": "HOU",
+    "team": "DEN",
     "one_qb": 2,
     "superflex": 3
   },
-  "Brandin Cooks": {
+  "Joe Royer": {
+    "pos": "TE",
+    "team": "CLE",
+    "one_qb": 2,
+    "superflex": 3
+  },
+  "Joshua Palmer": {
     "pos": "WR",
-    "team": "SF",
+    "team": "BUF",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Will Levis": {
+    "pos": "QB",
+    "team": "NYJ",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Justin Joly": {
+    "pos": "TE",
+    "team": "MIA",
+    "one_qb": 2,
+    "superflex": 3
+  },
+  "Davis Allen": {
+    "pos": "TE",
+    "team": "LAR",
+    "one_qb": 2,
+    "superflex": 7
+  },
+  "Kyle Trask": {
+    "pos": "QB",
+    "team": "DAL",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Jarquez Hunter": {
+    "pos": "RB",
+    "team": "FA",
     "one_qb": 2,
     "superflex": 2
   },
@@ -3221,9 +3215,51 @@
     "one_qb": 2,
     "superflex": 3
   },
-  "Quintin Morris": {
-    "pos": "TE",
+  "J'Mari Taylor": {
+    "pos": "RB",
     "team": "JAC",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Tyler Goodson": {
+    "pos": "RB",
+    "team": "DAL",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Elijah Mitchell": {
+    "pos": "RB",
+    "team": "FA",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Tyler Badie": {
+    "pos": "RB",
+    "team": "DEN",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Joshua Dobbs": {
+    "pos": "QB",
+    "team": "DET",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Max Brosmer": {
+    "pos": "QB",
+    "team": "MIN",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Pierre Strong Jr.": {
+    "pos": "RB",
+    "team": "PIT",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Brock Wright": {
+    "pos": "TE",
+    "team": "DET",
     "one_qb": 2,
     "superflex": 3
   },
@@ -3231,11 +3267,71 @@
     "pos": "QB",
     "team": "TEN",
     "one_qb": 2,
+    "superflex": 2
+  },
+  "Matthew Caldwell": {
+    "pos": "QB",
+    "team": "LAR",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Jeremy McNichols": {
+    "pos": "RB",
+    "team": "WAS",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Jonnu Smith": {
+    "pos": "TE",
+    "team": "GB",
+    "one_qb": 2,
+    "superflex": 3
+  },
+  "Daniel Bellinger": {
+    "pos": "TE",
+    "team": "TEN",
+    "one_qb": 2,
+    "superflex": 3
+  },
+  "Demarcus Robinson": {
+    "pos": "WR",
+    "team": "SF",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Will Kacmarek": {
+    "pos": "TE",
+    "team": "MIA",
+    "one_qb": 2,
+    "superflex": 3
+  },
+  "Quintin Morris": {
+    "pos": "TE",
+    "team": "JAC",
+    "one_qb": 2,
+    "superflex": 3
+  },
+  "Lil'Jordan Humphrey": {
+    "pos": "WR",
+    "team": "DEN",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Tylan Wallace": {
+    "pos": "WR",
+    "team": "CLE",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Nick Mullens": {
+    "pos": "QB",
+    "team": "SEA",
+    "one_qb": 2,
     "superflex": 1
   },
-  "Ashton Dulin": {
-    "pos": "WR",
-    "team": "IND",
+  "Josh Oliver": {
+    "pos": "TE",
+    "team": "MIN",
     "one_qb": 2,
     "superflex": 2
   },
@@ -3251,21 +3347,27 @@
     "one_qb": 2,
     "superflex": 2
   },
-  "Tyrod Taylor": {
-    "pos": "QB",
-    "team": "GB",
-    "one_qb": 2,
-    "superflex": 1
-  },
-  "Ben Skowronek": {
+  "Kaden Wetjen": {
     "pos": "WR",
     "team": "PIT",
     "one_qb": 2,
     "superflex": 2
   },
-  "Jawhar Jordan": {
+  "Devin Neal": {
     "pos": "RB",
-    "team": "HOU",
+    "team": "WAS",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Jerome Ford": {
+    "pos": "RB",
+    "team": "ARI",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Mo Alie-Cox": {
+    "pos": "TE",
+    "team": "IND",
     "one_qb": 2,
     "superflex": 2
   },
@@ -3275,9 +3377,33 @@
     "one_qb": 2,
     "superflex": 1
   },
-  "Devin Duvernay": {
+  "Jawhar Jordan": {
+    "pos": "RB",
+    "team": "HOU",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Tim Patrick": {
     "pos": "WR",
-    "team": "BAL",
+    "team": "NYJ",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Tyrod Taylor": {
+    "pos": "QB",
+    "team": "GB",
+    "one_qb": 2,
+    "superflex": 1
+  },
+  "Stetson Bennett IV": {
+    "pos": "QB",
+    "team": "LAR",
+    "one_qb": 2,
+    "superflex": 1
+  },
+  "Kylen Granson": {
+    "pos": "TE",
+    "team": "TEN",
     "one_qb": 2,
     "superflex": 2
   },
@@ -3299,35 +3425,23 @@
     "one_qb": 2,
     "superflex": 2
   },
-  "Austin Hooper": {
-    "pos": "TE",
-    "team": "ATL",
-    "one_qb": 2,
-    "superflex": 2
-  },
-  "Behren Morton": {
-    "pos": "QB",
-    "team": "NE",
-    "one_qb": 2,
-    "superflex": 1
-  },
-  "Jonathan Mingo": {
+  "Brandin Cooks": {
     "pos": "WR",
-    "team": "DAL",
-    "one_qb": 2,
-    "superflex": 2
-  },
-  "Kurtis Rourke": {
-    "pos": "QB",
     "team": "SF",
     "one_qb": 2,
-    "superflex": 1
+    "superflex": 2
   },
-  "Chris Moore": {
-    "pos": "WR",
-    "team": "BAL",
+  "Jeremy Ruckert": {
+    "pos": "TE",
+    "team": "NYJ",
     "one_qb": 2,
     "superflex": 2
+  },
+  "Case Keenum": {
+    "pos": "QB",
+    "team": "CHI",
+    "one_qb": 2,
+    "superflex": 1
   },
   "Jaydn Ott": {
     "pos": "RB",
@@ -3341,27 +3455,15 @@
     "one_qb": 2,
     "superflex": 2
   },
+  "Ben Skowronek": {
+    "pos": "WR",
+    "team": "PIT",
+    "one_qb": 2,
+    "superflex": 2
+  },
   "DeeJay Dallas": {
     "pos": "RB",
     "team": "MIN",
-    "one_qb": 2,
-    "superflex": 2
-  },
-  "Brevin Jordan": {
-    "pos": "TE",
-    "team": "HOU",
-    "one_qb": 2,
-    "superflex": 2
-  },
-  "Stetson Bennett IV": {
-    "pos": "QB",
-    "team": "LAR",
-    "one_qb": 2,
-    "superflex": 1
-  },
-  "Cedric Tillman": {
-    "pos": "WR",
-    "team": "NO",
     "one_qb": 2,
     "superflex": 2
   },
@@ -3371,33 +3473,9 @@
     "one_qb": 2,
     "superflex": 2
   },
-  "Zach Ertz": {
-    "pos": "TE",
-    "team": "PHI",
-    "one_qb": 2,
-    "superflex": 2
-  },
-  "Josh Whyle": {
-    "pos": "TE",
-    "team": "GB",
-    "one_qb": 2,
-    "superflex": 2
-  },
-  "Harrison Bryant": {
-    "pos": "TE",
-    "team": "IND",
-    "one_qb": 2,
-    "superflex": 2
-  },
-  "Case Keenum": {
-    "pos": "QB",
-    "team": "CHI",
-    "one_qb": 2,
-    "superflex": 1
-  },
-  "Greg Dortch": {
+  "Devin Duvernay": {
     "pos": "WR",
-    "team": "BUF",
+    "team": "BAL",
     "one_qb": 2,
     "superflex": 2
   },
@@ -3407,15 +3485,33 @@
     "one_qb": 2,
     "superflex": 2
   },
-  "Tyren Montgomery": {
+  "Jonathan Mingo": {
     "pos": "WR",
-    "team": "TEN",
+    "team": "DAL",
     "one_qb": 2,
     "superflex": 2
   },
-  "Tyler Goodson": {
+  "Josh Johnson": {
+    "pos": "QB",
+    "team": "ARI",
+    "one_qb": 2,
+    "superflex": 1
+  },
+  "Drew Sample": {
+    "pos": "TE",
+    "team": "CIN",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Luke Farrell": {
+    "pos": "TE",
+    "team": "SF",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Joe Mixon": {
     "pos": "RB",
-    "team": "DAL",
+    "team": "SEA",
     "one_qb": 2,
     "superflex": 2
   },
@@ -3425,17 +3521,89 @@
     "one_qb": 2,
     "superflex": 2
   },
-  "John Michael Gyllenborg": {
+  "Zach Ertz": {
     "pos": "TE",
-    "team": "KC",
+    "team": "PHI",
     "one_qb": 2,
     "superflex": 2
   },
-  "Kylen Granson": {
+  "Chris Moore": {
+    "pos": "WR",
+    "team": "BAL",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Jelani Woods": {
     "pos": "TE",
+    "team": "NYJ",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Antonio Gibson": {
+    "pos": "RB",
+    "team": "FA",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Cedric Tillman": {
+    "pos": "WR",
+    "team": "NO",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Julius Chestnut": {
+    "pos": "RB",
     "team": "TEN",
     "one_qb": 2,
     "superflex": 2
+  },
+  "Rasheen Ali": {
+    "pos": "RB",
+    "team": "BAL",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Tyler Conklin": {
+    "pos": "TE",
+    "team": "DET",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Phil Mafah": {
+    "pos": "RB",
+    "team": "NYG",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Greg Dortch": {
+    "pos": "WR",
+    "team": "BUF",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Damien Martinez": {
+    "pos": "RB",
+    "team": "FA",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Tyren Montgomery": {
+    "pos": "WR",
+    "team": "TEN",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Josh Whyle": {
+    "pos": "TE",
+    "team": "GB",
+    "one_qb": 2,
+    "superflex": 2
+  },
+  "Hassan Haskins": {
+    "pos": "RB",
+    "team": "CLE",
+    "one_qb": 1,
+    "superflex": 1
   },
   "Theo Wease Jr.": {
     "pos": "WR",
@@ -3443,53 +3611,17 @@
     "one_qb": 1,
     "superflex": 1
   },
-  "Antonio Gibson": {
+  "Stone Smartt": {
+    "pos": "TE",
+    "team": "NO",
+    "one_qb": 1,
+    "superflex": 2
+  },
+  "Miles Sanders": {
     "pos": "RB",
     "team": "FA",
     "one_qb": 1,
     "superflex": 1
-  },
-  "Carsen Ryan": {
-    "pos": "TE",
-    "team": "CLE",
-    "one_qb": 1,
-    "superflex": 2
-  },
-  "Daniel Bellinger": {
-    "pos": "TE",
-    "team": "TEN",
-    "one_qb": 1,
-    "superflex": 2
-  },
-  "Pierre Strong Jr.": {
-    "pos": "RB",
-    "team": "PIT",
-    "one_qb": 1,
-    "superflex": 1
-  },
-  "Julius Chestnut": {
-    "pos": "RB",
-    "team": "TEN",
-    "one_qb": 1,
-    "superflex": 1
-  },
-  "Rasheen Ali": {
-    "pos": "RB",
-    "team": "BAL",
-    "one_qb": 1,
-    "superflex": 1
-  },
-  "Josh Oliver": {
-    "pos": "TE",
-    "team": "MIN",
-    "one_qb": 1,
-    "superflex": 2
-  },
-  "Jeremy Ruckert": {
-    "pos": "TE",
-    "team": "NYJ",
-    "one_qb": 1,
-    "superflex": 2
   },
   "Mitch Tinsley": {
     "pos": "WR",
@@ -3497,27 +3629,9 @@
     "one_qb": 1,
     "superflex": 1
   },
-  "Phil Mafah": {
-    "pos": "RB",
-    "team": "NYG",
-    "one_qb": 1,
-    "superflex": 1
-  },
-  "Will Kacmarek": {
+  "Durham Smythe": {
     "pos": "TE",
-    "team": "MIA",
-    "one_qb": 1,
-    "superflex": 2
-  },
-  "Jelani Woods": {
-    "pos": "TE",
-    "team": "NYJ",
-    "one_qb": 1,
-    "superflex": 2
-  },
-  "Tyler Conklin": {
-    "pos": "TE",
-    "team": "DET",
+    "team": "BAL",
     "one_qb": 1,
     "superflex": 2
   },
@@ -3527,43 +3641,37 @@
     "one_qb": 1,
     "superflex": 1
   },
-  "Damien Martinez": {
-    "pos": "RB",
-    "team": "FA",
-    "one_qb": 1,
-    "superflex": 1
-  },
-  "Brock Wright": {
+  "Drew Ogletree": {
     "pos": "TE",
-    "team": "DET",
-    "one_qb": 1,
-    "superflex": 2
-  },
-  "Dyami Brown": {
-    "pos": "WR",
-    "team": "WAS",
-    "one_qb": 1,
-    "superflex": 1
-  },
-  "Hassan Haskins": {
-    "pos": "RB",
-    "team": "CLE",
-    "one_qb": 1,
-    "superflex": 1
-  },
-  "Tanner Hudson": {
-    "pos": "TE",
-    "team": "CIN",
-    "one_qb": 1,
-    "superflex": 2
-  },
-  "Laquon Treadwell": {
-    "pos": "WR",
     "team": "IND",
     "one_qb": 1,
+    "superflex": 2
+  },
+  "Zamir White": {
+    "pos": "RB",
+    "team": "NO",
+    "one_qb": 1,
     "superflex": 1
   },
-  "Miles Sanders": {
+  "Will Mallory": {
+    "pos": "TE",
+    "team": "IND",
+    "one_qb": 1,
+    "superflex": 2
+  },
+  "Raheem Mostert": {
+    "pos": "RB",
+    "team": "LV",
+    "one_qb": 1,
+    "superflex": 1
+  },
+  "Payne Durham": {
+    "pos": "TE",
+    "team": "TB",
+    "one_qb": 1,
+    "superflex": 2
+  },
+  "Cam Akers": {
     "pos": "RB",
     "team": "FA",
     "one_qb": 1,
@@ -3575,35 +3683,11 @@
     "one_qb": 1,
     "superflex": 1
   },
-  "Luke Farrell": {
+  "Carsen Ryan": {
     "pos": "TE",
-    "team": "SF",
+    "team": "CLE",
     "one_qb": 1,
     "superflex": 2
-  },
-  "Zamir White": {
-    "pos": "RB",
-    "team": "NO",
-    "one_qb": 1,
-    "superflex": 1
-  },
-  "Raheem Mostert": {
-    "pos": "RB",
-    "team": "LV",
-    "one_qb": 1,
-    "superflex": 1
-  },
-  "Stone Smartt": {
-    "pos": "TE",
-    "team": "NO",
-    "one_qb": 1,
-    "superflex": 2
-  },
-  "Cam Akers": {
-    "pos": "RB",
-    "team": "FA",
-    "one_qb": 1,
-    "superflex": 1
   },
   "Patrick Taylor Jr.": {
     "pos": "RB",
@@ -3623,15 +3707,9 @@
     "one_qb": 1,
     "superflex": 1
   },
-  "Lucas Krull": {
+  "Seydou Traore": {
     "pos": "TE",
-    "team": "DEN",
-    "one_qb": 1,
-    "superflex": 2
-  },
-  "Mo Alie-Cox": {
-    "pos": "TE",
-    "team": "IND",
+    "team": "MIA",
     "one_qb": 1,
     "superflex": 2
   },
@@ -3640,12 +3718,6 @@
     "team": "FA",
     "one_qb": 1,
     "superflex": 1
-  },
-  "Moliki Matavao": {
-    "pos": "TE",
-    "team": "NO",
-    "one_qb": 1,
-    "superflex": 2
   },
   "Ronnie Rivers": {
     "pos": "RB",
@@ -3659,45 +3731,15 @@
     "one_qb": 1,
     "superflex": 1
   },
-  "Drew Ogletree": {
-    "pos": "TE",
-    "team": "IND",
-    "one_qb": 1,
-    "superflex": 2
-  },
-  "Payne Durham": {
-    "pos": "TE",
-    "team": "TB",
-    "one_qb": 1,
-    "superflex": 2
-  },
-  "Tip Reiman": {
-    "pos": "TE",
-    "team": "ARI",
-    "one_qb": 1,
-    "superflex": 2
-  },
-  "Seydou Traore": {
-    "pos": "TE",
-    "team": "MIA",
-    "one_qb": 1,
-    "superflex": 2
-  },
-  "Caleb Lohner": {
-    "pos": "TE",
-    "team": "DEN",
-    "one_qb": 1,
-    "superflex": 2
-  },
-  "Eric Gray": {
-    "pos": "RB",
-    "team": "IND",
-    "one_qb": 1,
-    "superflex": 1
-  },
   "Riley Nowakowski": {
     "pos": "TE",
     "team": "PIT",
+    "one_qb": 1,
+    "superflex": 1
+  },
+  "Eric Gray": {
+    "pos": "RB",
+    "team": "FA",
     "one_qb": 1,
     "superflex": 1
   },
@@ -3713,33 +3755,9 @@
     "one_qb": 1,
     "superflex": 1
   },
-  "Durham Smythe": {
-    "pos": "TE",
-    "team": "BAL",
-    "one_qb": 1,
-    "superflex": 1
-  },
-  "Will Mallory": {
-    "pos": "TE",
-    "team": "IND",
-    "one_qb": 1,
-    "superflex": 1
-  },
   "Dare Ogunbowale": {
     "pos": "RB",
     "team": "FA",
-    "one_qb": 1,
-    "superflex": 1
-  },
-  "Jackson Hawes": {
-    "pos": "TE",
-    "team": "BUF",
-    "one_qb": 1,
-    "superflex": 1
-  },
-  "Drew Sample": {
-    "pos": "TE",
-    "team": "CIN",
     "one_qb": 1,
     "superflex": 1
   },
@@ -3755,21 +3773,9 @@
     "one_qb": 1,
     "superflex": 1
   },
-  "Johnny Mundt": {
-    "pos": "TE",
-    "team": "PHI",
-    "one_qb": 1,
-    "superflex": 1
-  },
   "Salvon Ahmed": {
     "pos": "RB",
     "team": "CHI",
-    "one_qb": 1,
-    "superflex": 1
-  },
-  "Charlie Woerner": {
-    "pos": "TE",
-    "team": "ATL",
     "one_qb": 1,
     "superflex": 1
   },
@@ -3779,27 +3785,9 @@
     "one_qb": 1,
     "superflex": 1
   },
-  "Eric Saubert": {
-    "pos": "TE",
-    "team": "SEA",
-    "one_qb": 1,
-    "superflex": 1
-  },
-  "John Bates": {
-    "pos": "TE",
-    "team": "WAS",
-    "one_qb": 1,
-    "superflex": 1
-  },
   "Deneric Prince": {
     "pos": "RB",
     "team": "FA",
-    "one_qb": 1,
-    "superflex": 1
-  },
-  "Julian Hill": {
-    "pos": "TE",
-    "team": "NE",
     "one_qb": 1,
     "superflex": 1
   },
@@ -3811,7 +3799,7 @@
   },
   "Sincere McCormick": {
     "pos": "RB",
-    "team": "SF",
+    "team": "FA",
     "one_qb": 1,
     "superflex": 1
   },
@@ -3827,21 +3815,9 @@
     "one_qb": 1,
     "superflex": 1
   },
-  "Jack Stoll": {
-    "pos": "TE",
-    "team": "LAR",
-    "one_qb": 1,
-    "superflex": 1
-  },
   "Carson Steele": {
     "pos": "RB",
     "team": "PHI",
-    "one_qb": 1,
-    "superflex": 1
-  },
-  "James Mitchell": {
-    "pos": "TE",
-    "team": "DAL",
     "one_qb": 1,
     "superflex": 1
   },
@@ -3851,33 +3827,15 @@
     "one_qb": 1,
     "superflex": 1
   },
-  "Connor Heyward": {
-    "pos": "TE",
-    "team": "LV",
-    "one_qb": 1,
-    "superflex": 1
-  },
   "Trey Sermon": {
     "pos": "RB",
     "team": "ATL",
     "one_qb": 1,
     "superflex": 1
   },
-  "Ian Thomas": {
-    "pos": "TE",
-    "team": "LV",
-    "one_qb": 1,
-    "superflex": 1
-  },
   "Clyde Edwards-Helaire": {
     "pos": "RB",
     "team": "FA",
-    "one_qb": 1,
-    "superflex": 1
-  },
-  "Teagan Quitoriano": {
-    "pos": "TE",
-    "team": "ARI",
     "one_qb": 1,
     "superflex": 1
   },
@@ -3944,20 +3902,20 @@
   "Jashaun Corbin": {
     "pos": "RB",
     "team": "DAL",
-    "one_qb": 0,
-    "superflex": 0
+    "one_qb": 1,
+    "superflex": 1
   },
   "Nyheim Miller-Hines": {
     "pos": "RB",
     "team": "FA",
-    "one_qb": 0,
-    "superflex": 0
+    "one_qb": 1,
+    "superflex": 1
   },
   "Jermar Jefferson": {
     "pos": "RB",
     "team": "FA",
-    "one_qb": 0,
-    "superflex": 0
+    "one_qb": 1,
+    "superflex": 1
   },
   "Israel Abanikanda": {
     "pos": "RB",
@@ -3998,103 +3956,103 @@
   "2026 Pick 1.13": {
     "pos": "PICK",
     "team": "",
-    "superflex": 829,
+    "superflex": 846,
     "generatedPickValue": true,
     "pickValueMethod": "source-curve interpolation",
-    "one_qb": 674
+    "one_qb": 683
   },
   "2026 Pick 1.14": {
     "pos": "PICK",
     "team": "",
-    "superflex": 700,
+    "superflex": 717,
     "generatedPickValue": true,
     "pickValueMethod": "source-curve interpolation",
-    "one_qb": 564
+    "one_qb": 573
   },
   "2026 Pick 1.15": {
     "pos": "PICK",
     "team": "",
-    "superflex": 592,
+    "superflex": 608,
     "generatedPickValue": true,
     "pickValueMethod": "source-curve interpolation",
-    "one_qb": 472
+    "one_qb": 481
   },
   "2026 Pick 1.16": {
     "pos": "PICK",
     "team": "",
-    "superflex": 540,
+    "superflex": 549,
     "generatedPickValue": true,
     "pickValueMethod": "source-curve interpolation",
-    "one_qb": 443
+    "one_qb": 448
   },
   "2026 Pick 2.13": {
     "pos": "PICK",
     "team": "",
-    "superflex": 142,
+    "superflex": 147,
     "generatedPickValue": true,
     "pickValueMethod": "source-curve interpolation",
-    "one_qb": 106
+    "one_qb": 109
   },
   "2026 Pick 2.14": {
     "pos": "PICK",
     "team": "",
-    "superflex": 124,
+    "superflex": 129,
     "generatedPickValue": true,
     "pickValueMethod": "source-curve interpolation",
-    "one_qb": 91
+    "one_qb": 94
   },
   "2026 Pick 2.15": {
     "pos": "PICK",
     "team": "",
-    "superflex": 109,
+    "superflex": 113,
     "generatedPickValue": true,
     "pickValueMethod": "source-curve interpolation",
-    "one_qb": 79
+    "one_qb": 82
   },
   "2026 Pick 2.16": {
     "pos": "PICK",
     "team": "",
-    "superflex": 95,
+    "superflex": 98,
     "generatedPickValue": true,
     "pickValueMethod": "source-curve interpolation",
-    "one_qb": 68
+    "one_qb": 71
   },
   "2026 Pick 3.13": {
     "pos": "PICK",
     "team": "",
-    "superflex": 35,
+    "superflex": 37,
     "generatedPickValue": true,
     "pickValueMethod": "source-curve interpolation",
-    "one_qb": 25
+    "one_qb": 26
   },
   "2026 Pick 3.14": {
+    "pos": "PICK",
+    "team": "",
+    "superflex": 34,
+    "generatedPickValue": true,
+    "pickValueMethod": "source-curve interpolation",
+    "one_qb": 24
+  },
+  "2026 Pick 3.15": {
     "pos": "PICK",
     "team": "",
     "superflex": 31,
     "generatedPickValue": true,
     "pickValueMethod": "source-curve interpolation",
-    "one_qb": 23
-  },
-  "2026 Pick 3.15": {
-    "pos": "PICK",
-    "team": "",
-    "superflex": 27,
-    "generatedPickValue": true,
-    "pickValueMethod": "source-curve interpolation",
-    "one_qb": 21
+    "one_qb": 22
   },
   "2026 Pick 3.16": {
     "pos": "PICK",
     "team": "",
-    "superflex": 24,
+    "superflex": 28,
     "generatedPickValue": true,
     "pickValueMethod": "source-curve interpolation",
-    "one_qb": 19
+    "one_qb": 20
   },
   "2026 Pick 4.13": {
     "pos": "PICK",
     "team": "",
-    "superflex": 14,
+    "superflex": 15,
     "generatedPickValue": true,
     "pickValueMethod": "source-curve interpolation",
     "one_qb": 9
@@ -4102,7 +4060,7 @@
   "2026 Pick 4.14": {
     "pos": "PICK",
     "team": "",
-    "superflex": 13,
+    "superflex": 14,
     "generatedPickValue": true,
     "pickValueMethod": "source-curve interpolation",
     "one_qb": 8
@@ -4110,7 +4068,7 @@
   "2026 Pick 4.15": {
     "pos": "PICK",
     "team": "",
-    "superflex": 12,
+    "superflex": 13,
     "generatedPickValue": true,
     "pickValueMethod": "source-curve interpolation",
     "one_qb": 8
@@ -4118,7 +4076,7 @@
   "2026 Pick 4.16": {
     "pos": "PICK",
     "team": "",
-    "superflex": 12,
+    "superflex": 13,
     "generatedPickValue": true,
     "pickValueMethod": "source-curve interpolation",
     "one_qb": 7
@@ -4126,7 +4084,7 @@
   "2026 Pick 5.13": {
     "pos": "PICK",
     "team": "",
-    "superflex": 8,
+    "superflex": 7,
     "generatedPickValue": true,
     "pickValueMethod": "source-curve interpolation",
     "one_qb": 5
@@ -4134,7 +4092,7 @@
   "2026 Pick 5.14": {
     "pos": "PICK",
     "team": "",
-    "superflex": 8,
+    "superflex": 6,
     "generatedPickValue": true,
     "pickValueMethod": "source-curve interpolation",
     "one_qb": 5
@@ -4142,7 +4100,7 @@
   "2026 Pick 5.15": {
     "pos": "PICK",
     "team": "",
-    "superflex": 8,
+    "superflex": 6,
     "generatedPickValue": true,
     "pickValueMethod": "source-curve interpolation",
     "one_qb": 5
@@ -4150,7 +4108,7 @@
   "2026 Pick 5.16": {
     "pos": "PICK",
     "team": "",
-    "superflex": 8,
+    "superflex": 5,
     "generatedPickValue": true,
     "pickValueMethod": "source-curve interpolation",
     "one_qb": 5
