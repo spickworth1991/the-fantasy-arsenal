@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T05:08:40.181Z",
+  "generatedAt": "2026-12-27T05:09:03.445Z",
   "season": 2026,
   "evidenceThroughWeek": 16,
   "methodology": "Chronological weekly replay. Each player-week is calibrated using completed weeks strictly before it; only players recording an offensive snap are evaluated. Publication requires MAE and RMSE improvement overall and in at least 60% of eligible completed weeks.",
@@ -22,39 +22,39 @@
     16
   ],
   "incumbent": {
-    "sample": 3708,
-    "mae": 5.6636,
-    "rmse": 7.8044,
-    "averageProjected": 8.7309,
-    "averageActual": 9.3982
+    "sample": 3761,
+    "mae": 5.6953,
+    "rmse": 7.8506,
+    "averageProjected": 8.763,
+    "averageActual": 9.3866
   },
   "calibrated": {
-    "sample": 3708,
-    "mae": 5.6907,
-    "rmse": 7.7042,
-    "averageProjected": 9.1363,
-    "averageActual": 9.3982
+    "sample": 3761,
+    "mae": 5.7148,
+    "rmse": 7.7342,
+    "averageProjected": 9.1561,
+    "averageActual": 9.3866
   },
   "byPosition": {
     "QB": {
       "incumbent": {
-        "sample": 432,
-        "mae": 7.2409,
-        "rmse": 9.1802,
-        "averageProjected": 15.3501,
-        "averageActual": 16.4942
+        "sample": 438,
+        "mae": 7.2691,
+        "rmse": 9.201,
+        "averageProjected": 15.4036,
+        "averageActual": 16.4693
       },
       "calibrated": {
-        "sample": 432,
-        "mae": 7.148,
-        "rmse": 9.0956,
-        "averageProjected": 14.367,
-        "averageActual": 16.4942
+        "sample": 438,
+        "mae": 7.1554,
+        "rmse": 9.0866,
+        "averageProjected": 14.3831,
+        "averageActual": 16.4693
       },
       "calibration": {
-        "slope": 0.59932,
+        "slope": 0.58715,
         "intercept": 4,
-        "sample": 432
+        "sample": 438
       },
       "stability": {
         "eligibleWeeks": [
@@ -343,23 +343,23 @@
     },
     "RB": {
       "incumbent": {
-        "sample": 914,
-        "mae": 5.8984,
-        "rmse": 8.4097,
-        "averageProjected": 8.7705,
-        "averageActual": 10.3735
+        "sample": 927,
+        "mae": 5.9062,
+        "rmse": 8.3982,
+        "averageProjected": 8.7877,
+        "averageActual": 10.3573
       },
       "calibrated": {
-        "sample": 914,
-        "mae": 5.995,
-        "rmse": 8.2383,
-        "averageProjected": 9.954,
-        "averageActual": 10.3735
+        "sample": 927,
+        "mae": 6.0002,
+        "rmse": 8.2261,
+        "averageProjected": 9.9674,
+        "averageActual": 10.3573
       },
       "calibration": {
-        "slope": 0.81488,
-        "intercept": 2.74265,
-        "sample": 914
+        "slope": 0.80838,
+        "intercept": 2.76543,
+        "sample": 927
       },
       "stability": {
         "eligibleWeeks": [
@@ -632,37 +632,56 @@
               "averageProjected": 11.0854,
               "averageActual": 10.0062
             }
+          },
+          {
+            "week": 16,
+            "sample": 17,
+            "incumbent": {
+              "sample": 17,
+              "mae": 5.8015,
+              "rmse": 6.9011,
+              "averageProjected": 10.5887,
+              "averageActual": 9.3176
+            },
+            "calibrated": {
+              "sample": 17,
+              "mae": 5.6967,
+              "rmse": 6.6935,
+              "averageProjected": 11.3944,
+              "averageActual": 9.3176
+            }
           }
         ],
         "improvedWeeks": [
           4,
           6,
-          7
+          7,
+          16
         ],
-        "improvedWeekCount": 3,
-        "requiredWeeks": 9,
+        "improvedWeekCount": 4,
+        "requiredWeeks": 10,
         "passed": false
       }
     },
     "WR": {
       "incumbent": {
-        "sample": 1461,
-        "mae": 5.9352,
-        "rmse": 8.1349,
-        "averageProjected": 8.287,
-        "averageActual": 8.9453
+        "sample": 1482,
+        "mae": 5.9884,
+        "rmse": 8.2284,
+        "averageProjected": 8.3201,
+        "averageActual": 8.949
       },
       "calibrated": {
-        "sample": 1461,
-        "mae": 5.9794,
-        "rmse": 8.041,
-        "averageProjected": 8.8551,
-        "averageActual": 8.9453
+        "sample": 1482,
+        "mae": 6.0249,
+        "rmse": 8.1104,
+        "averageProjected": 8.8768,
+        "averageActual": 8.949
       },
       "calibration": {
-        "slope": 0.76023,
-        "intercept": 2.2485,
-        "sample": 1461
+        "slope": 0.73101,
+        "intercept": 2.43685,
+        "sample": 1482
       },
       "stability": {
         "eligibleWeeks": [
@@ -935,37 +954,56 @@
               "averageProjected": 10.5006,
               "averageActual": 8.9011
             }
+          },
+          {
+            "week": 16,
+            "sample": 27,
+            "incumbent": {
+              "sample": 27,
+              "mae": 9.4442,
+              "rmse": 12.6215,
+              "averageProjected": 11.6939,
+              "averageActual": 8.6837
+            },
+            "calibrated": {
+              "sample": 27,
+              "mae": 8.7532,
+              "rmse": 11.3414,
+              "averageProjected": 11.2112,
+              "averageActual": 8.6837
+            }
           }
         ],
         "improvedWeeks": [
           10,
           14,
-          15
+          15,
+          16
         ],
-        "improvedWeekCount": 3,
-        "requiredWeeks": 9,
+        "improvedWeekCount": 4,
+        "requiredWeeks": 10,
         "passed": false
       }
     },
     "TE": {
       "incumbent": {
-        "sample": 901,
-        "mae": 4.2287,
-        "rmse": 5.5861,
-        "averageProjected": 6.2369,
-        "averageActual": 5.7407
+        "sample": 914,
+        "mae": 4.2518,
+        "rmse": 5.6326,
+        "averageProjected": 6.2738,
+        "averageActual": 5.7176
       },
       "calibrated": {
-        "sample": 901,
-        "mae": 4.2154,
-        "rmse": 5.56,
-        "averageProjected": 6.2547,
-        "averageActual": 5.7407
+        "sample": 914,
+        "mae": 4.2324,
+        "rmse": 5.5937,
+        "averageProjected": 6.2813,
+        "averageActual": 5.7176
       },
       "calibration": {
-        "slope": 0.88759,
-        "intercept": 0.17417,
-        "sample": 901
+        "slope": 0.85952,
+        "intercept": 0.27642,
+        "sample": 914
       },
       "stability": {
         "eligibleWeeks": [
@@ -1238,6 +1276,24 @@
               "averageProjected": 6.0303,
               "averageActual": 5.3309
             }
+          },
+          {
+            "week": 16,
+            "sample": 19,
+            "incumbent": {
+              "sample": 19,
+              "mae": 6.4987,
+              "rmse": 8.6263,
+              "averageProjected": 8.6663,
+              "averageActual": 3.6316
+            },
+            "calibrated": {
+              "sample": 19,
+              "mae": 5.9973,
+              "rmse": 7.884,
+              "averageProjected": 7.9768,
+              "averageActual": 3.6316
+            }
           }
         ],
         "improvedWeeks": [
@@ -1246,20 +1302,21 @@
           12,
           13,
           14,
-          15
+          15,
+          16
         ],
-        "improvedWeekCount": 6,
-        "requiredWeeks": 9,
+        "improvedWeekCount": 7,
+        "requiredWeeks": 10,
         "passed": false
       }
     }
   },
   "deployed": {
-    "sample": 3708,
-    "mae": 5.6636,
-    "rmse": 7.8044,
-    "averageProjected": 8.7309,
-    "averageActual": 9.3982
+    "sample": 3761,
+    "mae": 5.6953,
+    "rmse": 7.8506,
+    "averageProjected": 8.763,
+    "averageActual": 9.3866
   },
   "deployment": {
     "published": false,
