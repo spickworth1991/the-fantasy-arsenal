@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-27T20:43:13.599Z",
+  "generatedAt": "2026-12-27T23:05:35.014Z",
   "methodology": "Latest frozen pre-kickoff prediction per exact offer. Alternate lines share one player-game-market evaluation group and receive equal group weight.",
   "overall": {
-    "observations": 9432,
+    "observations": 9498,
     "settled": 6919,
     "groups": 1928,
     "correct": 4783,
@@ -674,7 +674,7 @@
     }
   },
   "highEstimatedChance": {
-    "observations": 1520,
+    "observations": 1517,
     "settled": 1134,
     "groups": 840,
     "correct": 961,
@@ -687,7 +687,7 @@
     "marketGap": 0.0164,
     "brierScore": 0.1435
   },
-  "pending": 2513,
+  "pending": 2579,
   "pushes": 0,
   "voids": 0
 }
