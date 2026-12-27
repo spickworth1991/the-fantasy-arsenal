@@ -41,7 +41,7 @@ function scoreDraftKings(line = {}, position = "") {
     + (Number(line.rec_yd || 0) >= 100 ? 3 : 0);
 }
 
-function opportunityAdjustedLine(line = {}, opportunity = {}, position = "") {
+function opportunityAdjustedLine(line = {}, opportunity = {}, position = "", historyStats = {}) {
   const adjusted = { ...line };
   const rescale = (volumeKey, target, related) => {
     const current = Number(line[volumeKey] || 0), desired = Number(target);
@@ -58,6 +58,35 @@ function opportunityAdjustedLine(line = {}, opportunity = {}, position = "") {
   } else if (["RB", "WR", "TE"].includes(position)) {
     rescale("rush_att", opportunity.projected_carries, ["rush_yd", "rush_td"]);
     rescale("rec_tgt", opportunity.projected_targets, ["rec", "rec_yd", "rec_td"]);
+    // A target-volume correction is not useful if it preserves a clearly broken
+    // efficiency forecast. Stabilize the per-target line with the player's
+    // completed in-season sample. The cap keeps recent results from replacing
+    // the forward model, while a small/absent sample leaves the model untouched.
+    const historicalTargets = Number(historyStats.rec_tgt || 0);
+    const projectedTargets = Number(adjusted.rec_tgt || 0);
+    if (historicalTargets >= 20 && projectedTargets > 0) {
+      const historyWeight = Math.min(.8, historicalTargets / 100);
+      const blendRate = (modelValue, historicalValue, low, high) => {
+        const model = Number(modelValue);
+        const historical = Number(historicalValue);
+        if (!Number.isFinite(model) || !Number.isFinite(historical)) return model;
+        return Math.max(low, Math.min(high, model * (1 - historyWeight) + historical * historyWeight));
+      };
+      const modelTargets = Math.max(.01, Number(line.rec_tgt || projectedTargets));
+      const catchRate = blendRate(Number(line.rec || 0) / modelTargets, Number(historyStats.rec || 0) / historicalTargets, .35, .9);
+      const yardsPerTarget = blendRate(Number(line.rec_yd || 0) / modelTargets, Number(historyStats.rec_yd || 0) / historicalTargets, 3, 13);
+      const touchdownsPerTarget = blendRate(Number(line.rec_td || 0) / modelTargets, Number(historyStats.rec_td || 0) / historicalTargets, 0, .12);
+      adjusted.rec = projectedTargets * catchRate;
+      adjusted.rec_yd = projectedTargets * yardsPerTarget;
+      adjusted.rec_td = projectedTargets * touchdownsPerTarget;
+      adjusted.efficiency_stabilization = {
+        history_targets: historicalTargets,
+        history_weight: round(historyWeight),
+        catch_rate: round(catchRate),
+        yards_per_target: round(yardsPerTarget),
+        touchdowns_per_target: round(touchdownsPerTarget, 4),
+      };
+    }
   }
   return adjusted;
 }
@@ -83,7 +112,8 @@ const marketByTeam = new Map();
 for (const player of sourcePlayers) {
   const week = (player.weeks || []).find((entry) => Number(entry.week) === forecastWeek && !entry.completed && !entry.bye);
   if (!week) continue;
-  const adjustedStatLine = opportunityAdjustedLine(week.stat_line || {}, week.opportunity_projection || {}, player.position);
+  const playerHistory = historyByPlayerId.get(String(player.player_id));
+  const adjustedStatLine = opportunityAdjustedLine(week.stat_line || {}, week.opportunity_projection || {}, player.position, playerHistory?.stats || {});
   const rawStatProjection = scoreDraftKings(week.stat_line || {}, player.position);
   const incumbentProjection = scoreDraftKings(adjustedStatLine, player.position);
   const calibratedProjection = calibrate(incumbentProjection, player.position);
@@ -92,7 +122,7 @@ for (const player of sourcePlayers) {
   const qbMarketFactor = player.position === "QB" && week.market?.implied_points != null
     ? Math.max(.8, Math.min(1.25, Number(week.market.implied_points) / 22)) : 1;
   const projection = calibratedProjection * qbMarketFactor;
-  const completedDkScores = Object.entries(historyByPlayerId.get(String(player.player_id))?.weekly_stats || {})
+  const completedDkScores = Object.entries(playerHistory?.weekly_stats || {})
     .filter(([weekNumber, stats]) => Number(weekNumber) < forecastWeek && Number(stats?.gp ?? stats?.gms_active ?? 0) > 0)
     .sort((left, right) => Number(left[0]) - Number(right[0]))
     .map(([, stats]) => scoreDraftKings(stats, player.position));
