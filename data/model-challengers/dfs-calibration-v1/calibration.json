@@ -1,32 +1,32 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T17:36:30.049Z",
+  "generatedAt": "2026-12-28T05:09:12.811Z",
   "modelVersion": "dfs-calibration-v1",
   "evidenceThroughWeek": 16,
   "published": false,
   "positions": {
     "QB": {
-      "slope": 0.58715,
+      "slope": 0.59373,
       "intercept": 4,
-      "sample": 438,
+      "sample": 444,
       "published": false
     },
     "RB": {
-      "slope": 0.80838,
-      "intercept": 2.76543,
-      "sample": 927,
+      "slope": 0.80239,
+      "intercept": 2.81938,
+      "sample": 937,
       "published": false
     },
     "WR": {
-      "slope": 0.73101,
-      "intercept": 2.43685,
-      "sample": 1482,
+      "slope": 0.7247,
+      "intercept": 2.47121,
+      "sample": 1490,
       "published": false
     },
     "TE": {
-      "slope": 0.85952,
-      "intercept": 0.27642,
-      "sample": 914,
+      "slope": 0.86021,
+      "intercept": 0.26873,
+      "sample": 923,
       "published": false
     }
   }
