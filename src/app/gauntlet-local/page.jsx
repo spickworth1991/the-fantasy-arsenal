@@ -2,7 +2,9 @@ import { readFile } from "node:fs/promises";
 import Papa from "papaparse";
 import { notFound } from "next/navigation";
 
-export const dynamic = "force-dynamic";
+// Production prerenders the not-found branch, keeping the Node-only local
+// dashboard out of Cloudflare's dynamic routes.
+export const dynamic = "force-static";
 export const runtime = "nodejs";
 
 const sheetUrl = "https://docs.google.com/spreadsheets/d/167I0A7RcXSwUZ0eHbJs5PF6mcke7ZnrKoCu-J37-Z7k/export?format=csv&gid=1677147952";
