@@ -1,6 +1,20 @@
 /* eslint-disable no-restricted-globals */
 
 const clamp = (value, minimum, maximum) => Math.max(minimum, Math.min(maximum, value));
+const decimalOdds = (odds) => {
+  const value = Number(odds);
+  if (!Number.isFinite(value) || value === 0) return null;
+  return value > 0 ? 1 + value / 100 : 1 + 100 / Math.abs(value);
+};
+const estimatedMultiplier = (legs) => {
+  const prices = legs.map((leg) => decimalOdds(leg.sportsbookOdds));
+  return prices.every((price) => price !== null) ? prices.reduce((product, price) => product * price, 1) : null;
+};
+const compatible = (legs) => new Set(legs.map((leg) => leg.playerId)).size === legs.length;
+const containsBlockedPair = (legs, pairs = []) => {
+  const ids = new Set(legs.map((leg) => leg.id));
+  return pairs.some((pair) => pair.length === 2 && pair.every((id) => ids.has(id)));
+};
 const hashSeed = (value) => {
   let seed = 2166136261;
   for (const character of String(value)) seed = Math.imul(seed ^ character.charCodeAt(0), 16777619);
@@ -56,7 +70,10 @@ function legUtility(leg) {
   const probability = clamp(Number(leg.probability), 0.001, 0.999);
   const implied = clamp(Number(leg.impliedProbability) || probability, 0.001, 0.999);
   const valueRatio = clamp(probability / implied, 0.75, 1.5);
-  return Math.log(probability) + 3 * Math.log(valueRatio);
+  const projection = Number(leg.projection);
+  const ratio = projection > 0 ? Number(leg.line) / projection : 1;
+  const linePreference = leg.direction === "over" && ratio < 1 ? -Math.abs(ratio - .8) * .5 : -.3;
+  return Math.log(probability) + 3 * Math.log(valueRatio) + 0.25 * Math.log(decimalOdds(leg.sportsbookOdds) || 1) + linePreference;
 }
 
 function cholesky(matrix) {
@@ -139,16 +156,18 @@ function selectDistinctTickets(candidates, limit, size) {
   return selected;
 }
 
-function buildForSize(pool, size, lockedIds, excludedIds, model, seed, alternatives) {
+function buildForSize(pool, size, lockedIds, excludedIds, model, seed, alternatives, minimumMultiplier, mode, blockedPairs) {
   const locked = pool.filter((row) => lockedIds.includes(row.id));
-  if (locked.length > size || new Set(locked.map((row) => row.playerId)).size !== locked.length) return [];
+  if (locked.length !== lockedIds.length || locked.length > size || !compatible(locked) || containsBlockedPair(locked, blockedPairs) || (mode === "same" && new Set(locked.map((leg) => leg.gameKey)).size > 1)) return [];
   const candidates = pool.filter((row) => !excludedIds.includes(row.id) && !lockedIds.includes(row.id));
   let beam = [{ legs: locked, players: new Set(locked.map((row) => row.playerId)), ...quickScore(locked, model) }];
   while (beam[0]?.legs.length < size) {
     const next = [];
     for (const state of beam) for (const candidate of candidates) {
-      if (state.players.has(candidate.playerId) || state.legs.some((leg) => leg.id === candidate.id)) continue;
+      if (state.players.has(candidate.playerId) || (mode === "same" && state.legs.length && state.legs[0].gameKey !== candidate.gameKey)) continue;
+      if (mode === "multi" && state.legs.length === size - 1 && state.legs.every((leg) => leg.gameKey === candidate.gameKey)) continue;
       const legs = [...state.legs, candidate];
+      if (containsBlockedPair(legs, blockedPairs)) continue;
       let score = state.score + legUtility(candidate);
       let unsupported = state.unsupported;
       for (const leg of state.legs) {
@@ -178,17 +197,17 @@ function buildForSize(pool, size, lockedIds, excludedIds, model, seed, alternati
       supported: simulation.supported, dependencySample: simulation.dependencySample,
       evidenceScore, valueScore: state.legs.reduce((sum, leg) => sum + Number(leg.expectedValue || 0), 0) / state.legs.length,
       optimizerScore: state.score, gameCounts, maxLegsInGame: Math.max(...Object.values(gameCounts)),
+      estimatedMultiplier: estimatedMultiplier(state.legs), ticketMode: mode,
     };
-  }).filter((ticket) => ticket.supported && Number.isFinite(ticket.probability))
+  }).filter((ticket) => ticket.estimatedMultiplier >= minimumMultiplier && (mode !== "multi" || (Object.keys(ticket.gameCounts).length > 1 && ticket.maxLegsInGame > 1)))
     .sort((a, b) => b.optimizerScore - a.optimizerScore || b.probability - a.probability || b.evidenceScore - a.evidenceScore);
   return selectDistinctTickets(scored, alternatives, size);
 }
 
-function rescoreTicket(ticket, replacement, replacedLegId, model, seed) {
+function rescoreTicket(ticket, replacement, replacedLegId, model, seed, blockedPairs) {
   const legs = ticket.legs.map((leg) => leg.id === replacedLegId ? replacement : leg);
-  if (new Set(legs.map((leg) => leg.playerId)).size !== legs.length) return null;
+  if (!compatible(legs) || containsBlockedPair(legs, blockedPairs)) return null;
   const simulation = simulateTicket(legs, model, seed);
-  if (!simulation.supported || !Number.isFinite(simulation.probability)) return null;
   const signature = legs.map((leg) => leg.id).sort().join("-");
   const gameCounts = legs.reduce((counts, leg) => ({ ...counts, [leg.gameKey]: (counts[leg.gameKey] || 0) + 1 }), {});
   return {
@@ -203,17 +222,18 @@ function rescoreTicket(ticket, replacement, replacedLegId, model, seed) {
     valueScore: legs.reduce((sum, leg) => sum + Number(leg.expectedValue || 0), 0) / legs.length,
     gameCounts,
     maxLegsInGame: Math.max(...Object.values(gameCounts)),
+    estimatedMultiplier: estimatedMultiplier(legs),
   };
 }
 
 self.onmessage = (event) => {
   if (event.data?.type === "rescore") {
-    const { ticket, replacement, replacedLegId, dependencyModel, seed, requestId } = event.data;
-    self.postMessage({ type: "rescored", requestId, ticket: rescoreTicket(ticket, replacement, replacedLegId, dependencyModel, seed) });
+    const { ticket, replacement, replacedLegId, dependencyModel, seed, requestId, blockedPairs } = event.data;
+    self.postMessage({ type: "rescored", requestId, ticket: rescoreTicket(ticket, replacement, replacedLegId, dependencyModel, seed, blockedPairs) });
     return;
   }
-  const { predictions, selectedGames, enabledMarkets, minimumProbability, minimumEvidence, minLegs, maxLegs, lockedIds, excludedIds, dependencyModel, seed } = event.data;
-  const eligible = predictions.filter((row) => selectedGames.includes(row.gameKey) && enabledMarkets.includes(row.market) && Number(row.probability) >= minimumProbability && Number(row.evidenceScore) >= minimumEvidence && Date.parse(row.kickoff) > Date.now())
+  const { predictions, selectedGames, enabledMarkets, minimumProbability, minimumEvidence, minLegs, maxLegs, lockedIds, excludedIds, dependencyModel, seed, minimumMultiplier = 2, blockedPairs = [] } = event.data;
+  const eligible = predictions.filter((row) => selectedGames.includes(row.gameKey) && enabledMarkets.includes(row.market) && row.direction === "over" && Number(row.projection) > 0 && Number(row.line) < Number(row.projection) && Number(row.line) >= Number(row.projection) * .6 && decimalOdds(row.sportsbookOdds) !== null && Number(row.probability) >= minimumProbability && Number(row.evidenceScore) >= minimumEvidence && Date.parse(row.kickoff) > Date.now())
     .sort((left, right) => legUtility(right) - legUtility(left) || Number(right.evidenceScore) - Number(left.evidenceScore));
   const perPlayer = new Map();
   const pool = eligible.filter((row) => {
@@ -222,8 +242,29 @@ self.onmessage = (event) => {
     perPlayer.set(row.playerId, count + 1);
     return true;
   }).slice(0, 120);
-  const sizes = minLegs === maxLegs ? [minLegs] : [...new Set([minLegs, Math.round((minLegs + maxLegs) / 2), maxLegs])];
-  const alternatives = minLegs === maxLegs ? 3 : 1;
-  const tickets = sizes.flatMap((size) => buildForSize(pool, size, lockedIds, excludedIds, dependencyModel, seed, alternatives));
-  self.postMessage({ tickets, eligibleCount: eligible.length, searchPoolCount: pool.length, sizes, shortfalls: sizes.filter((size) => new Set(pool.map((row) => row.playerId)).size < size || lockedIds.length > size) });
+  const minimum = clamp(Math.floor(Number(minLegs) || 1), 1, 20);
+  const maximum = clamp(Math.floor(Number(maxLegs) || 20), minimum, 20);
+  const sizes = minimum === maximum ? [minimum] : [...new Set([minimum, Math.round((minimum + maximum) / 2), maximum])];
+  const alternatives = minimum === maximum ? 3 : 1;
+  const modes = new Set(pool.map((row) => row.gameKey)).size > 1 ? ["same", "multi"] : ["same"];
+  const tickets = modes.flatMap((mode) => {
+    const byGame = new Map();
+    for (const row of pool) {
+      if (!byGame.has(row.gameKey)) byGame.set(row.gameKey, new Set());
+      byGame.get(row.gameKey).add(row.playerId);
+    }
+    const available = mode === "same" ? Math.max(0, ...[...byGame.values()].map((players) => players.size)) : new Set(pool.map((row) => row.playerId)).size;
+    const ceiling = Math.min(maximum, available);
+    if (ceiling < minimum) return [];
+    let largest = [];
+    let largestSize = ceiling;
+    while (largestSize >= minimum && !largest.length) {
+      largest = buildForSize(pool, largestSize, lockedIds, excludedIds, dependencyModel, seed, alternatives, minimumMultiplier, mode, blockedPairs);
+      if (!largest.length) largestSize -= 1;
+    }
+    if (!largest.length) return [];
+    const comparisonSizes = [...new Set([minimum, Math.round((minimum + largestSize) / 2)])].filter((size) => size < largestSize);
+    return [...comparisonSizes.flatMap((size) => buildForSize(pool, size, lockedIds, excludedIds, dependencyModel, seed, alternatives, minimumMultiplier, mode, blockedPairs)), ...largest];
+  });
+  self.postMessage({ tickets, eligibleCount: eligible.length, searchPoolCount: pool.length, sizes, shortfalls: new Set(pool.map((row) => row.playerId)).size < minimum ? [minimum] : [] });
 };

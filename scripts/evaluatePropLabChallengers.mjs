@@ -4,7 +4,7 @@ import { gunzipSync } from "node:zlib";
 
 const root = process.cwd();
 const clamp = (v, lo = 0.01, hi = 0.99) => Math.max(lo, Math.min(hi, Number(v)));
-const num = (v) => Number.isFinite(Number(v)) ? Number(v) : null;
+const num = (v) => v == null || v === "" ? null : Number.isFinite(Number(v)) ? Number(v) : null;
 const round = (v, p = 4) => Number(Number(v || 0).toFixed(p));
 const readJson = (file, fallback = null) => { try { return JSON.parse(fs.readFileSync(file, "utf8")); } catch { return fallback; } };
 const readArchive = (file) => { try { const b = fs.readFileSync(file); return JSON.parse(file.endsWith(".gz") ? gunzipSync(b) : b); } catch { return null; } };
@@ -24,9 +24,9 @@ function accuracyRows() {
     const data = readJson(path.join(directory, file), {});
     const unique = new Map();
     for (const row of data.player_results || []) {
-      if (!row.stat_line || !row.actual_stat_line || row.lens !== "safe_expected") continue;
-      const key = `${row.week}:${row.player_id}:${row.scoring}`;
-      if (!unique.has(key) || row.scoring === "ppr") unique.set(key, row);
+      if (!row.stat_line || !row.actual_stat_line || row.lens !== "safe_expected" || row.scoring !== "ppr") continue;
+      const key = `${row.week}:${row.player_id}`;
+      if (!unique.has(key)) unique.set(key, row);
     }
     rows.push(...unique.values());
   }
@@ -41,8 +41,14 @@ function frozenOffers() {
     const dir = path.join(directory, season);
     if (!fs.statSync(dir).isDirectory()) continue;
     for (const file of fs.readdirSync(dir).filter((x) => x.endsWith(".json") || x.endsWith(".json.gz"))) {
-      for (const row of readArchive(path.join(dir, file))?.predictions || []) {
-        if (Date.parse(row.capturedAt) >= Date.parse(row.kickoff)) continue;
+      const board = readArchive(path.join(dir, file));
+      for (const row of board?.predictions || []) {
+        const kickoff = Date.parse(row.kickoff);
+        const captured = Date.parse(row.capturedAt);
+        const generated = Date.parse(board.generatedAt || row.capturedAt);
+        const modelGenerated = Date.parse(row.modelGeneratedAt || board.modelGeneratedAt || row.capturedAt);
+        if (Number(row.season) !== 2026 || ![kickoff, captured, generated, modelGenerated].every(Number.isFinite)
+          || captured >= kickoff || generated >= kickoff || modelGenerated >= kickoff) continue;
         const key = `${row.season}:${row.week}:${row.playerId}:${row.statKey}:${row.direction}:${row.line}`;
         if (!latest.has(key) || Date.parse(row.capturedAt) > Date.parse(latest.get(key).capturedAt)) latest.set(key, row);
       }
@@ -159,7 +165,9 @@ const offers = frozenOffers().map((row) => {
   const outcome = actual === Number(row.line) ? null : (row.direction === "over" ? actual > Number(row.line) : actual < Number(row.line)) ? 1 : 0;
   if (outcome == null) return null;
   const residual = residualProbability(row, accuracy);
-  return { ...row, outcome, actual, incumbent: Number(row.probability), residual: residual?.probability ?? null, residualSample: residual?.sample || 0, adjustedProjection: residual?.projection ?? row.projection, marketProbability: implied(row.sportsbookOdds), cell: `${row.market}|${row.direction}` };
+  const incumbent = num(row.incumbentProbability);
+  if (incumbent == null || num(row.probability) == null || !num(row.sportsbookOdds)) return null;
+  return { ...row, outcome, actual, incumbent, published: Number(row.probability), residual: residual?.probability ?? null, residualSample: residual?.sample || 0, adjustedProjection: residual?.projection ?? row.projection, marketProbability: implied(row.sportsbookOdds), cell: `${row.market}|${row.direction}` };
 }).filter(Boolean).sort((a, b) => Number(a.week) - Number(b.week));
 
 for (const row of offers) {
@@ -182,11 +190,12 @@ const arms = {
   marketCalibrationV1: metrics(offers, "calibration"),
   combinedV1: metrics(offers, "combined"),
 };
-const armKeys = { incumbent: "incumbent", residualDistributionV2: "residual", marketCalibrationV1: "calibration", combinedV1: "combined" };
+const publishedProbability = metrics(offers, "published");
+const armKeys = { incumbent: "incumbent", published: "published", residualDistributionV2: "residual", marketCalibrationV1: "calibration", combinedV1: "combined" };
 const highChance = Object.fromEntries(Object.entries(armKeys).map(([arm, key]) => [arm, {
-  at80: selectionMetrics(offers, key, .8), at85: selectionMetrics(offers, key, .85), at90: selectionMetrics(offers, key, .9),
+  at80: selectionMetrics(offers, key, .8), at85: selectionMetrics(offers, key, .85), at90: selectionMetrics(offers, key, .9), at95: selectionMetrics(offers, key, .95),
 }]));
-const byDirection = Object.fromEntries(["over", "under"].map((direction) => [direction, Object.fromEntries(Object.keys(arms).map((arm) => [arm, metrics(offers.filter((r) => r.direction === direction), arm === "residualDistributionV2" ? "residual" : arm === "marketCalibrationV1" ? "calibration" : arm === "combinedV1" ? "combined" : "incumbent")]))]));
+const byDirection = Object.fromEntries(["over", "under"].map((direction) => [direction, Object.fromEntries(Object.entries(armKeys).map(([arm, key]) => [arm, metrics(offers.filter((r) => r.direction === direction), key)]))]));
 const completedWeeks = [...new Set(offers.map((r) => Number(r.week)))].sort((a, b) => a - b);
 const incumbent = arms.incumbent;
 const weekly = Object.fromEntries(completedWeeks.map((week) => [week, Object.fromEntries(Object.entries(armKeys).map(([arm, key]) => [arm, metrics(offers.filter((row) => Number(row.week) === week), key)]))]));
@@ -197,9 +206,15 @@ const candidateGate = Object.fromEntries(Object.keys(arms).filter((arm) => arm !
     const candidate = weekly[week][arm], baseline = weekly[week].incumbent;
     return candidate.groups >= 20 && candidate.brier < baseline.brier && candidate.logLoss < baseline.logLoss;
   });
-  const passed = completedWeeks.length >= 4 && overall.brier < incumbent.brier && overall.logLoss < incumbent.logLoss
-    && overall.calibrationError < incumbent.calibrationError && stableWeeks.length >= minimumStableWeeks;
-  return [arm, { passed, stableWeeks, stableWeekCount: stableWeeks.length, requiredStableWeeks: minimumStableWeeks }];
+  // The residual challengers use player-specific pools, bias correction and
+  // reliability adjustments that the live scorer does not reproduce. Their
+  // replay metrics therefore cannot authorize deploying the different live formula.
+  const deploymentParity = arm === "marketCalibrationV1";
+  const passed = deploymentParity && completedWeeks.length >= 4 && overall.brier < incumbent.brier && overall.logLoss < incumbent.logLoss
+    && overall.calibrationError < incumbent.calibrationError
+    && overall.brier < publishedProbability.brier && overall.logLoss < publishedProbability.logLoss
+    && overall.calibrationError < publishedProbability.calibrationError && stableWeeks.length >= minimumStableWeeks;
+  return [arm, { passed, deploymentParity, stableWeeks, stableWeekCount: stableWeeks.length, requiredStableWeeks: minimumStableWeeks }];
 }));
 const bestArm = Object.entries(arms).filter(([arm, m]) => arm === "incumbent" || candidateGate[arm]?.passed)
   .sort((a, b) => a[1].brier - b[1].brier || a[1].logLoss - b[1].logLoss)[0]?.[0] || "incumbent";
@@ -212,10 +227,22 @@ const promotion = {
   ],
   bestArm, candidateGate,
 };
-const output = { generatedAt: new Date().toISOString(), methodology: "Chronological weekly replay. Every target offer is scored using only frozen projection errors and settled offers from earlier weeks. Alternate lines are equally weighted within player-game-market groups. Promotion requires aggregate Brier, log-loss, and calibration improvement plus Brier and log-loss improvement in at least 60% of completed weeks.", completedWeeks, statProjectionRows: accuracy.length, settledOffers: offers.length, arms, weekly, highChance, byDirection, promotion };
+const output = { generatedAt: new Date().toISOString(), methodology: "Chronological weekly replay using frozen raw incumbent probabilities; archived offers without a raw incumbent are excluded. Published probabilities are reported separately on the same offers. Training uses only prior-week results. Alternate lines are equally weighted within player-game-market groups. Promotion requires matching live-scoring behavior, aggregate Brier, log-loss, and calibration improvement versus both raw and published probabilities, plus Brier and log-loss improvement in at least 60% of completed weeks.", completedWeeks, statProjectionRows: accuracy.length, settledOffers: offers.length, arms, publishedProbability, weekly, highChance, byDirection, promotion };
+if (process.argv.includes("--report-only")) {
+  console.log(JSON.stringify(output, null, 2));
+  process.exit(0);
+}
 const outDir = path.join(root, "data", "model-challengers", "prop-lab-v2");
 fs.mkdirSync(outDir, { recursive: true });
 fs.writeFileSync(path.join(outDir, "report.json"), `${JSON.stringify(output, null, 2)}\n`);
+if (completedWeeks.length < 4) {
+  console.warn("Too few weeks with archived raw probabilities to retrain; preserving the existing calibration artifact.");
+  process.exit(0);
+}
+if (promotion.status !== "eligible_for_review") {
+  console.log("No candidate passed the comparison with published probabilities; preserving the existing calibration artifact.");
+  process.exit(0);
+}
 const training = weightedRows(offers.filter((r) => num(r.residual) != null));
 const calibrationWeights = Object.fromEntries(["over", "under"].map((direction) => {
   const rows = training.filter((r) => r.direction === direction);

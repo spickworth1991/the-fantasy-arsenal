@@ -35,10 +35,13 @@ export function normalizeProjectedStatLine({
   for (const field of fields) {
     if (!Object.prototype.hasOwnProperty.call(rawLine, field)) continue;
     const raw = finite(rawLine[field]);
-    normalized[field] =
-      contract === "rest_of_season"
-        ? (raw / sourceGames) * scheduled
-        : (Math.max(0, raw - finite(actualLine[field])) / remaining) * scheduled;
+    if (contract === "rest_of_season") {
+      normalized[field] = (raw / sourceGames) * scheduled;
+    } else {
+      // Full-season totals can be stale and do not reliably encode a remaining
+      // forecast. Use their per-game pace instead of subtracting actuals.
+      normalized[field] = (Math.max(0, raw) / sourceGames) * scheduled;
+    }
   }
   return normalized;
 }

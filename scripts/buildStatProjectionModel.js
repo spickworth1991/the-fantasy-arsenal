@@ -34,7 +34,7 @@ const compactProjectionFile = path.join(
   "public",
   `projections_thefantasyarsenal_model_${season}.json`,
 );
-const MODEL_VERSION = "arsenal-stat-v3.3";
+const MODEL_VERSION = "arsenal-stat-v3.4";
 const MODEL_SCHEMA = 13;
 const FEATURE_VERSION = "arsenal-features-v3.1";
 const MODEL_BUILD_HASH = crypto
@@ -3149,7 +3149,7 @@ const modeledPlayers = base.rows
           ),
         ),
         weighting:
-          "contract-normalized remaining-game pace with adaptive field-level agreement weighting",
+          "full-season per-game pace and rest-of-season per-game pace with adaptive field-level agreement weighting",
       },
       regression,
       volatility: {

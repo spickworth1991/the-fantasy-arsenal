@@ -36,6 +36,7 @@ backup.zip
 !/scripts/evaluateProjectionChallenger.js
 !/scripts/evaluateAllProjectionChallengers.js
 !/scripts/evaluatePropLabChallengers.mjs
+!/scripts/evaluatePropTickets.mjs
 !/scripts/propLabShadowModel.js
 !/scripts/capturePositionModelLab.mjs
 !/scripts/evaluatePositionModelLab.mjs
@@ -52,6 +53,9 @@ backup.zip
 !/scripts/evaluatePropLab.js
 !/scripts/buildDfsContext.js
 !/scripts/evaluateDfsModel.mjs
+!/scripts/evaluateDfsArchive.mjs
+!/scripts/evaluateDfsLineups.mjs
+!/scripts/replayV34Frozen.mjs
 !/scripts/buildBallsvilleLeagueDirectory.js
 !/scripts/updateBallsvilleLeaderboardRecords.js
 !/scripts/lib/
