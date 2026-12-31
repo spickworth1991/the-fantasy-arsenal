@@ -113,7 +113,13 @@ for (const player of sourcePlayers) {
   const week = (player.weeks || []).find((entry) => Number(entry.week) === forecastWeek && !entry.completed && !entry.bye);
   if (!week) continue;
   const playerHistory = historyByPlayerId.get(String(player.player_id));
-  const adjustedStatLine = opportunityAdjustedLine(week.stat_line || {}, week.opportunity_projection || {}, player.position, playerHistory?.stats || {});
+  const priorStats = Object.entries(playerHistory?.weekly_stats || {})
+    .filter(([weekNumber, stats]) => Number(weekNumber) < forecastWeek && Number(stats?.gp ?? stats?.gms_active ?? 0) > 0)
+    .reduce((totals, [, stats]) => {
+      for (const key of ["rec_tgt", "rec", "rec_yd", "rec_td"]) totals[key] = (totals[key] || 0) + Number(stats[key] || 0);
+      return totals;
+    }, {});
+  const adjustedStatLine = opportunityAdjustedLine(week.stat_line || {}, week.opportunity_projection || {}, player.position, priorStats);
   const rawStatProjection = scoreDraftKings(week.stat_line || {}, player.position);
   const incumbentProjection = scoreDraftKings(adjustedStatLine, player.position);
   const calibratedProjection = calibrate(incumbentProjection, player.position);
