@@ -3,6 +3,7 @@ import path from "node:path";
 import crypto from "node:crypto";
 import { gzipSync } from "node:zlib";
 import { loadPropLabShadowArtifact, scorePropLabShadows } from "./propLabShadowModel.js";
+import { nflSeasonForDate } from "./lib/nflSeason.mjs";
 
 export const PROP_MARKETS = {
   player_pass_yds: { stat: "pass_yd", label: "Passing yards", positions: ["QB"] },
@@ -182,7 +183,7 @@ function offerRows(snapshot) {
   return rows;
 }
 
-export function buildPropBoard({ root = process.cwd(), season = new Date().getUTCFullYear(), archive = true } = {}) {
+export function buildPropBoard({ root = process.cwd(), season = nflSeasonForDate(), archive = true } = {}) {
   const snapshotFile = path.join(root, "public", "data", "odds", "nfl-props-snapshot.json");
   const snapshot = readJson(snapshotFile);
   if (!snapshot) throw new Error("Saved sportsbook snapshot is unavailable.");

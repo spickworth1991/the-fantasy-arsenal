@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T23:38:13.776Z",
+  "generatedAt": "2027-01-01T00:38:15.911Z",
   "methodology": "Chronological weekly replay using frozen raw incumbent probabilities; archived offers without a raw incumbent are excluded. Published probabilities are reported separately on the same offers. Training uses only prior-week results. Alternate lines are equally weighted within player-game-market groups. Promotion requires matching live-scoring behavior, aggregate Brier, log-loss, and calibration improvement versus both raw and published probabilities, plus Brier and log-loss improvement in at least 60% of completed weeks.",
   "completedWeeks": [
     14,
